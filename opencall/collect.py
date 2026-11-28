@@ -76,10 +76,10 @@ CARD_SYSTEM = "\n".join([
     "Если указана метка «прямой источник организатора», оцени страницу как официальный сайт, но проверь, что на ней есть конкретный конкурс, действующие сроки и организатор. В каждой цитате выбирай короткий непрерывный фрагмент из одной строки текста, без перевода, без правки пробелов или знаков.",
     "На официальной странице official_quote — дословный фрагмент, называющий организатора или связывающий его с конкурсом. confirmed_organizer — имя организатора. page_deadline — дедлайн подачи YYYY-MM-DD, deadline_quote — его дословное подтверждение. Если приём закрыт или конкурс отменён, ставь closed=true.",
     "page_rf_access: 'да' только при явной доступности или если официальные критерии прямо включают жителей России и осуществимы подача, применимые оплата, поездка и получение приза. 'нет' для явного запрета или установленного препятствия. Иначе 'не указано'. Отсутствие запрета, русский текст и домен .ru не подтверждают доступ.",
-    "access_basis — короткое объяснение, access_quote — дословный фрагмент официальных условий. Перечисли в conditions географические, возрастные, профессиональные ограничения, дистанционную подачу, платёж, приз, объём задания, портфолио, права; помечай неизвестное. eligibility — для кого конкурс, по правилам. geography — регион организатора или конкурса. subtype — конкретный тип работы, например логотип, айдентика, плакат, упаковка, UX/UI, мерч.",
+    "access_basis — короткое объяснение, access_quote — дословный фрагмент официальных условий. Для 'нет' цитата должна прямо называть запрет, ограничение или препятствие для России. Общая доступность во всём мире, возрастной порог, требования к юридическим лицам и общие оговорки о соблюдении закона сами по себе не доказывают недоступность из России. Перечисли в conditions географические, возрастные, профессиональные ограничения, дистанционную подачу, платёж, приз, объём задания, портфолио, права; помечай неизвестное. eligibility — для кого конкурс, по правилам. geography — регион организатора или конкурса. subtype — конкретный тип работы, например логотип, айдентика, плакат, упаковка, UX/UI, мерч.",
     "invalid_reason — только конкретное подтверждённое основание: непрофильная возможность, сомнительный организатор или явно недобросовестные условия. Иначе пусто.",
     "Оцени specialization, level, effort, value, transparency: высоко, средне, низко. Учитывай связь с дизайном, доступ начинающим, посильность затрат и работы, профессиональную ценность и прозрачность. При отсутствии фактов не ставь высоко.",
-    "Сверь взнос и приз. page_fee и page_prize — подтверждённые факты, без пересчёта, пустая строка при отсутствии данных. fee_ru и prize_ru — их короткий перевод на русский, без новых фактов.",
+    "Сверь взнос и приз. fee_quote и prize_quote — короткие дословные фрагменты про взнос и награду. page_fee и page_prize — подтверждённые факты, без пересчёта. Если взнос не указан явно, fee_quote, page_fee и fee_ru пустые: форма подачи без суммы не доказывает, что участие бесплатное. fee_ru и prize_ru — краткая формулировка без новых фактов. Существенное условие подачи (например, публичное видео или обязательная поездка) должно попасть в описание.",
     "title_ru — до 90 знаков. По возможности естественно назови вид возможности и специализацию. summary_ru — 2–3 предложения до 350 знаков: что нужно подать, требования и польза, только по официальной странице.",
     "mismatch_notes — существенные расхождения с обнаруженным анонсом. segment — для какой задачи подходит возможность.",
     "Тон: коротко, на равных, без длинных тире, восклицательных знаков, эмодзи, капслока, «успейте», «уникальный шанс», «не упустите», «лучший». Не обещай победу.",
@@ -91,6 +91,7 @@ CARD_FIELDS = {
         "page_deadline", "page_fee", "page_prize", "mismatch_notes", "title_ru", "summary_ru", "fee_ru",
         "prize_ru", "cover_motif", "official_candidate", "official_quote", "confirmed_organizer",
         "deadline_quote", "access_quote", "access_basis", "eligibility", "conditions", "subtype", "invalid_reason",
+        "fee_quote", "prize_quote",
     )},
     "page_rf_access": {"type": "string", "enum": RF},
     "segment": {"type": "string", "enum": SEGMENTS},
@@ -213,6 +214,17 @@ def source_identity(url):
     return host
 
 
+RUSSIAN_ACCESS = re.compile(r"(?i)росси[ияйю]|российск|\bрф\b|\brussia(?:n)?\b")
+ACCESS_RESTRICTION = re.compile(
+    r"(?i)prohibit|restrict|suspend|ineligible|exclud|sanction|not (?:eligible|accept|permit|allow)|"
+    r"cannot|unable|запрещ|огранич|недопуст|недоступ|санкци|исключ|приостанов|не (?:мож|приним|допуск|име)"
+)
+
+
+def explicit_russia_restriction(quote):
+    return bool(RUSSIAN_ACCESS.search(quote) and ACCESS_RESTRICTION.search(quote))
+
+
 def build_card(row, page_text, g):
     row = dict(row)
     flags = []
@@ -236,6 +248,10 @@ def build_card(row, page_text, g):
     access_quote = (g.get("access_quote") or "").strip()
     has_access_evidence = bool(evidence_in_page(access_quote, page_text) and g.get("access_basis"))
     rf_access = (g.get("page_rf_access") or "не указано") if has_access_evidence else "не указано"
+    if rf_access == "нет" and not explicit_russia_restriction(access_quote):
+        rf_access = "не указано"
+        has_access_evidence = False
+        flags.append("ограничение для России требует ручного подтверждения")
     row.update(rf_access=rf_access, access_status={"да": CONFIRMED, "нет": UNAVAILABLE}.get(rf_access, REVIEW),
                access_basis=g.get("access_basis") if has_access_evidence else "В первоисточнике нет достаточного подтверждения",
                access_quote=access_quote if has_access_evidence else "")
@@ -251,7 +267,14 @@ def build_card(row, page_text, g):
         return reject("официальный дедлайн не подтверждён")
     if deadline != row["deadline"]:
         flags.append(f"дедлайн расходится: анонс {row['deadline']}, организатор {deadline}")
-    row.update(deadline=deadline, deadline_quote=deadline_quote, fee=g.get("page_fee", ""), prize=g.get("page_prize", ""))
+    row.update(deadline=deadline, deadline_quote=deadline_quote)
+    for field in ("fee", "prize"):
+        quote = (g.get(field + "_quote") or "").strip()
+        verified = evidence_in_page(quote, page_text)
+        row[field] = g.get("page_" + field, "") if verified else ""
+        row[field + "_quote"] = quote if verified else ""
+        if not verified and g.get("page_" + field):
+            flags.append("проверь взнос по положению" if field == "fee" else "проверь приз по положению")
     if days_until(deadline) < 0:
         return reject("дедлайн прошёл")
     if days_until(deadline) < MIN_DAYS:

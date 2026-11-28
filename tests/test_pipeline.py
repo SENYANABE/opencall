@@ -66,14 +66,16 @@ def example_selection():
     return to_gen[0]
 
 
-ORGANIZER_PAGE = "Музей проводит конкурс. Участвуют жители России. Приём до указанной даты."
+ORGANIZER_PAGE = ("Музей проводит конкурс. Участвуют жители России. Приём до указанной даты. "
+                  "Приз 100 000 ₽. Взнос: бесплатно. Зарегистрированные в России не допускаются.")
 CARD_HTML = "<html><body><p>" + ORGANIZER_PAGE + "</p></body></html>"
 GEN = dict(page_deadline=plus(30), page_fee="бесплатно", page_prize="100 000 ₽", page_rf_access="да", mismatch_notes="",
            title_ru="Конкурс плакатов «Город»", summary_ru="Музей ищет плакаты о городе. Нужно прислать до трёх работ.",
            fee_ru="бесплатно", prize_ru="100 000 ₽", segment="набрать кейсы", geography="Россия",
            eligibility="студенты и начинающие", official=True, official_quote="Музей проводит конкурс",
            confirmed_organizer="Музей", access_quote="Участвуют жители России", access_basis="Доступно жителям России",
-           deadline_quote="Приём до указанной даты", specialization="высоко", level="высоко", effort="высоко",
+           deadline_quote="Приём до указанной даты", fee_quote="Взнос: бесплатно", prize_quote="Приз 100 000 ₽",
+           specialization="высоко", level="высоко", effort="высоко",
            value="средне", transparency="высоко")
 
 def example_card():
@@ -86,7 +88,7 @@ def example_card():
     bad = collect.build_card(row, ORGANIZER_PAGE, dict(GEN, summary_ru="Успейте подать!"))
     assert bad["status"] == "отбраковано_авто" and "стоп-лист" in bad["reason"]
     assert collect.build_card(row, ORGANIZER_PAGE, None)["reason"] == "ошибка генерации"
-    paid = collect.build_card(row, ORGANIZER_PAGE, dict(GEN, page_fee="100 €"))
+    paid = collect.build_card(row, ORGANIZER_PAGE + " Взнос 100 €.", dict(GEN, page_fee="100 €", fee_quote="Взнос 100 €"))
     assert "платное участие" in paid["flags"]
     free = collect.build_card(row, ORGANIZER_PAGE, dict(GEN, page_fee="0"))
     assert "платное" not in free["flags"]
@@ -95,7 +97,10 @@ def example_card():
     assert card["kind"] == "card" and card["cover_motif"] == ""
     unknown = collect.build_card(row, ORGANIZER_PAGE, dict(GEN, access_quote="цитаты нет"))
     assert unknown["access_status"] == "требует уточнения" and unknown["rf_access"] == "не указано"
-    assert collect.build_card(row, ORGANIZER_PAGE, dict(GEN, page_rf_access="нет"))["reason"] == "недоступно из России"
+    assert collect.build_card(row, ORGANIZER_PAGE, dict(GEN, page_rf_access="нет"))["access_status"] == "требует уточнения"
+    denied = dict(GEN, page_rf_access="нет", access_quote="Зарегистрированные в России не допускаются")
+    assert collect.build_card(row, ORGANIZER_PAGE, denied)["reason"] == "недоступно из России"
+    assert "Взнос: не указан" in collect.build_card(row, ORGANIZER_PAGE, dict(GEN, fee_quote=""))["post_text"]
     assert collect.build_card(row, ORGANIZER_PAGE, dict(GEN, official=False))["status"] == "отбраковано_авто"
     assert collect.build_card(row, ORGANIZER_PAGE, dict(GEN, deadline_quote=""))["status"] == "отбраковано_авто"
     discovered = collect.make_card(
