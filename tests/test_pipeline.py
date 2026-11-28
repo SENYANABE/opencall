@@ -226,6 +226,9 @@ def test_covers_and_formats():
     assert list(formats.scheduled_formats(friday)) == ["digest"]
     monday = datetime(2026, 11, 30, 9, 0, tzinfo=lib.MSK)
     assert list(formats.scheduled_formats(monday)) == ["collection"]
+    first = datetime(2026, 12, 1, 10, 59, tzinfo=lib.MSK)
+    assert list(formats.scheduled_formats(first)) == []
+    assert list(formats.scheduled_formats(first.replace(hour=11, minute=0))) == ["poll"]
     key = formats.period_key("digest", friday.date(), None)
     assert formats.known_issue([dict(d, collected_at="2026-12-04 10:00")], "digest", key) is not None
 
