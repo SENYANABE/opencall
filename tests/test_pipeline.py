@@ -90,7 +90,7 @@ def example_card():
     assert collect.build_card(row, ORGANIZER_PAGE, None)["reason"] == "ошибка генерации"
     paid = collect.build_card(row, ORGANIZER_PAGE + " Взнос 100 €.", dict(GEN, page_fee="100 €", fee_quote="Взнос 100 €"))
     assert "платное участие" in paid["flags"]
-    free = collect.build_card(row, ORGANIZER_PAGE, dict(GEN, page_fee="0"))
+    free = collect.build_card(row, ORGANIZER_PAGE + " Взнос 0 ₽.", dict(GEN, page_fee="0", fee_quote="0 ₽", fee_ru="0 ₽"))
     assert "платное" not in free["flags"]
     for b in sum(drafts.editor_markup(card)["inline_keyboard"], []):
         assert len(b["callback_data"].encode()) <= 64
@@ -101,6 +101,12 @@ def example_card():
     denied = dict(GEN, page_rf_access="нет", access_quote="Зарегистрированные в России не допускаются")
     assert collect.build_card(row, ORGANIZER_PAGE, denied)["reason"] == "недоступно из России"
     assert "Взнос: не указан" in collect.build_card(row, ORGANIZER_PAGE, dict(GEN, fee_quote=""))["post_text"]
+    converted = collect.build_card(row, ORGANIZER_PAGE + " Entry fee: 280 USD.",
+                                   dict(GEN, page_fee="280 USD", fee_quote="Entry fee: 280 USD", fee_ru="17 000 ₽"))
+    assert "Взнос: 280 USD" in converted["post_text"] and "17 000" not in converted["post_text"]
+    unsupported = collect.build_card(row, ORGANIZER_PAGE + " Payment: 9 December.",
+                                     dict(GEN, page_fee="11 000 ₽", fee_quote="Payment: 9 December"))
+    assert "Взнос: не указан" in unsupported["post_text"]
     assert collect.build_card(row, ORGANIZER_PAGE, dict(GEN, official=False))["status"] == "отбраковано_авто"
     assert collect.build_card(row, ORGANIZER_PAGE, dict(GEN, deadline_quote=""))["status"] == "отбраковано_авто"
     discovered = collect.make_card(

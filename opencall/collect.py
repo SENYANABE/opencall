@@ -80,7 +80,7 @@ CARD_SYSTEM = "\n".join([
     "invalid_reason — только конкретное подтверждённое основание: непрофильная возможность, сомнительный организатор или явно недобросовестные условия. Иначе пусто.",
     "Оцени specialization, level, effort, value, transparency: высоко, средне, низко. Учитывай связь с дизайном, доступ начинающим, посильность затрат и работы, профессиональную ценность и прозрачность. При отсутствии фактов не ставь высоко.",
     "Сверь взнос и приз. fee_quote и prize_quote — короткие дословные фрагменты про взнос и награду. page_fee и page_prize — подтверждённые факты, без пересчёта. Если взнос не указан явно, fee_quote, page_fee и fee_ru пустые: форма подачи без суммы не доказывает, что участие бесплатное. fee_ru и prize_ru — краткая формулировка без новых фактов. Существенное условие подачи (например, публичное видео или обязательная поездка) должно попасть в описание.",
-    "title_ru — до 90 знаков. По возможности естественно назови вид возможности и специализацию. summary_ru — 2–3 предложения до 350 знаков: что нужно подать, требования и польза, только по официальной странице.",
+    "title_ru — до 90 знаков. По возможности естественно назови вид возможности и специализацию. summary_ru — 2–3 предложения до 350 знаков: что нужно подать и какие существенные требования, только по официальной странице. Срок, взнос и приз уже выводятся отдельными полями.",
     "mismatch_notes — существенные расхождения с обнаруженным анонсом. segment — для какой задачи подходит возможность.",
     "Тон: коротко, на равных, без длинных тире, восклицательных знаков, эмодзи, капслока, «успейте», «уникальный шанс», «не упустите», «лучший». Не обещай победу.",
     "cover_motif: по-английски, 8-15 слов: один главный предмет-метафора для обложки этой возможности, который можно сделать из хрома и матового стекла (например, a frosted glass loom weaving glowing threads; an abstract glass award statuette on a chrome pedestal). Только предмет, без фона и освещения. Без текста, людей, логотипов и флагов.",
@@ -225,6 +225,20 @@ def explicit_russia_restriction(quote):
     return bool(RUSSIAN_ACCESS.search(quote) and ACCESS_RESTRICTION.search(quote))
 
 
+NUMBERS = re.compile(r"\d+(?:[ \u00a0\u202f]\d{3})*(?:[.,]\d+)?")
+CURRENCIES = (r"₽|\brub\b|руб", r"€|\beur\b|евро", r"£|\bgbp\b|фунт", r"\$|\busd\b|доллар")
+FREE = re.compile(r"бесплат|без взнос|нет взноса|free|no fee|no entry fee|no application fee|^\s*0\s*$", re.I)
+
+
+def quantities_supported(value, quote):
+    def numbers(text):
+        return {re.sub(r"\s+", "", part).replace(",", ".") for part in NUMBERS.findall(text)}
+
+    return numbers(value) <= numbers(quote) and all(
+        not re.search(symbol, value, re.I) or re.search(symbol, quote, re.I) for symbol in CURRENCIES
+    )
+
+
 def build_card(row, page_text, g):
     row = dict(row)
     flags = []
@@ -268,12 +282,21 @@ def build_card(row, page_text, g):
     if deadline != row["deadline"]:
         flags.append(f"дедлайн расходится: анонс {row['deadline']}, организатор {deadline}")
     row.update(deadline=deadline, deadline_quote=deadline_quote)
+    localized = {}
     for field in ("fee", "prize"):
         quote = (g.get(field + "_quote") or "").strip()
-        verified = evidence_in_page(quote, page_text)
-        row[field] = g.get("page_" + field, "") if verified else ""
+        value = g.get("page_" + field) or ""
+        verified = evidence_in_page(quote, page_text) and quantities_supported(value, quote)
+        if field == "fee" and FREE.search(value) and not FREE.search(quote):
+            verified = False
+        row[field] = value if verified else ""
         row[field + "_quote"] = quote if verified else ""
-        if not verified and g.get("page_" + field):
+        translated = g.get(field + "_ru") or ""
+        translation_supported = quantities_supported(translated, quote)
+        if field == "fee" and FREE.search(translated) and not FREE.search(quote):
+            translation_supported = False
+        localized[field] = (translated or value) if verified and translation_supported else row[field]
+        if value and not verified:
             flags.append("проверь взнос по положению" if field == "fee" else "проверь приз по положению")
     if days_until(deadline) < 0:
         return reject("дедлайн прошёл")
@@ -288,8 +311,8 @@ def build_card(row, page_text, g):
         return reject("релевантность ниже порога")
     row["selection_reason"] = f"Первоисточник подтверждён, релевантность {row['score']}/100, доступ {row['access_status']}"
 
-    fee_text = (g.get("fee_ru") or row["fee"]) if row["fee"] else "не указан"
-    prize_text = (g.get("prize_ru") or row["prize"]) if row["prize"] else "не указан"
+    fee_text = (localized["fee"] if row["fee"] else "") or "не указан"
+    prize_text = (localized["prize"] if row["prize"] else "") or "не указан"
     if row["fee"] and not re.search(r"(?i)бесплат|free|no fee|без взнос|^\s*(нет|0)\s*$", row["fee"]):
         flags.append("платное участие: проверь, не конкурс ли ради взноса")
 
