@@ -4,7 +4,7 @@
 
 | Материал | Черновик |
 | --- | --- |
-| Редакционный анонс | [Текст](announcement.json) и [обложка 4:5](../../style/editorial/update-1.1.jpg) |
+| Редакционный анонс | [Текст](announcement.json) и [обложка 4:5](../../style/editorial/update-1.1-editorial.jpg) |
 | Первая тематическая подборка | [Дизайн-конкурсы от российских брендов](collection.json) и [обложка](../../style/editorial/collection-1.1.jpg) |
 | Опрос о барьерах участия | [Вопрос и варианты](launch-poll.json) |
 | Навигация | [Черновик закрепа](navigation.md) и [варианты профиля](../seo-geo.md#профиль-и-навигация) |

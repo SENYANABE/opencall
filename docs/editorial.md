@@ -39,6 +39,6 @@
 - Подборки — крупный тематический заголовок, число по фактическому составу и дата актуальности. [Образец](../style/editorial/collection-1.1.jpg).
 - Дедлайны — диапазон дат. Если материала мало, достаточно нативного текста с группировкой по дням. [Образец](../style/editorial/deadlines-example.jpg).
 - Кейсы — реальные конкурсные работы с авторством. Без разрешения на размещение ведём читателя по ссылке на работу. Опросы собираются средствами Telegram. Для статистики используем график только с проверенными данными.
-- Апдейты — контрастный фон и крупный номер версии. [Обложка 1.1](../style/editorial/update-1.1.jpg).
+- Апдейты — контрастный фон и крупный номер версии. [Обложка 1.1](../style/editorial/update-1.1-editorial.jpg).
 
 Пересборка обложек: `python style/editorial/render.py --unbounded /path/Unbounded-Bold.ttf --manrope /path/Manrope-Bold.ttf`. Шрифты доступны в [Google Fonts: Unbounded](https://fonts.google.com/specimen/Unbounded) и [Google Fonts: Manrope](https://fonts.google.com/specimen/Manrope).
