@@ -11,7 +11,8 @@ from pathlib import Path
 from covers import generate_cover
 from drafts import preview_text, send_draft, visible_len
 from editorial import CONFIG, CONFIRMED, evidence_in_page
-from lib import LOG_FIELDS, MSK, ROOT, openai_json, esc, fetch_page, fmt_date_ru, html_to_text, is_iso, now_msk, read_csv, short_id, tg, write_csv
+from lib import (LOG_FIELDS, MONTHS_RU, MSK, ROOT, esc, fetch_page, fmt_date_ru, html_to_text, is_iso, now_msk,
+                 openai_json, read_csv, short_id, tg, write_csv)
 from stats import write_stats
 
 FORMATS = CONFIG["formats"]
@@ -87,7 +88,8 @@ def build_collection(rows, theme=None, today=None, check=None):
     if len(items) < FORMATS["collection"]["minimum_items"]:
         return None
     title = f"{title}: {MONTHS[today.month - 1]} {today.year}"
-    lines = [f"<b>{title}</b>", "", f"Данные на {fmt_date_ru(today.isoformat())} {today.year} года.", ""]
+    date_label = f"{today.day} {MONTHS_RU[today.month - 1]} {today.year}"
+    lines = [f"<b>{title}</b>", "", f"Данные на {date_label} года.", ""]
     for row in items:
         lines.append(f'· <a href="{esc(row["post_link"])}">{card_title(row)}</a>, до {fmt_date_ru(row["deadline"])}')
     lines.extend(["", "#подборка"])
@@ -127,12 +129,15 @@ def build_nav(bot="нашему боту", rows=()):
     for kind, label in labels.items():
         if FORMATS[kind]["enabled"]:
             lines.append(f'<a href="{esc(latest[kind])}">{label}</a>' if kind in latest else f"{label} {tags[kind]}".strip())
+    bot_label = (f'<a href="https://t.me/{esc(bot[1:])}">{esc(bot)}</a>'
+                 if re.fullmatch(r"@[A-Za-z0-9_]+", bot) else esc(bot))
     lines += [
         "", "<b>Поиск по тегам</b>",
         "Тип: #конкурс #грант #премия #резиденция #тендер",
         "Направление: #графдизайн #иллюстрация #uxui #архитектура_интерьер #упаковка",
         "География: #россия #международный", "",
-        f"Нашли конкурс? Пришлите ссылку {esc(bot)}. Редакция проверит условия.",
+        f"Нашли конкурс? Пришлите ссылку нашему боту {bot_label}. Редакция проверит условия."
+        if bot.startswith("@") else "Нашли конкурс? Пришлите ссылку нашему боту. Редакция проверит условия.",
     ]
     return new_row("nav", "\n".join(lines), title="ОПЕНКОЛЛ: конкурсы для дизайнеров")
 
