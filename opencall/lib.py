@@ -136,12 +136,16 @@ def fetch_page(url, timeout=25, *, include_url=False):
 
 def openai_json(system, user, schema_name, schema, temperature=0.0):
     """Запрос к OpenAI с жёсткой JSON-схемой. Возвращает (dict | None, ошибка)."""
+    model = os.environ.get("OPENAI_MODEL") or "gpt-6-luna"
     body = {
-        "model": os.environ.get("OPENAI_MODEL") or "gpt-4.1-mini",
-        "temperature": temperature,
+        "model": model,
         "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}],
         "response_format": {"type": "json_schema", "json_schema": {"name": schema_name, "strict": True, "schema": schema}},
     }
+    if model == "gpt-6-luna" or model.startswith("gpt-6-luna-"):
+        body["reasoning_effort"] = "low"
+    else:
+        body["temperature"] = temperature
     for attempt in range(3):
         try:
             r = requests.post("https://api.openai.com/v1/chat/completions", json=body, timeout=180,

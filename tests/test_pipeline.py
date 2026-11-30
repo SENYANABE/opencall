@@ -42,6 +42,23 @@ def op(title, url, days, **kw):
     return d
 
 
+def test_text_model_parameters():
+    response = type("Response", (), {"status_code": 200, "json": lambda self: {
+        "choices": [{"message": {"content": '{"ok":true}'}}]}})()
+    schema = {"type": "object", "properties": {"ok": {"type": "boolean"}},
+              "required": ["ok"], "additionalProperties": False}
+    with patch.dict(os.environ, {"OPENAI_API_KEY": "test", "OPENAI_MODEL": ""}), patch.object(
+            lib.requests, "post", return_value=response) as post:
+        assert lib.openai_json("system", "user", "check", schema, temperature=0.3) == ({"ok": True}, "")
+        body = post.call_args.kwargs["json"]
+        assert body["model"] == "gpt-6-luna" and body["reasoning_effort"] == "low"
+        assert "temperature" not in body
+        os.environ["OPENAI_MODEL"] = "gpt-4.1-mini"
+        lib.openai_json("system", "user", "check", schema, temperature=0.3)
+        body = post.call_args.kwargs["json"]
+        assert body["temperature"] == 0.3 and "reasoning_effort" not in body
+
+
 def test_html():
     t = lib.html_to_text(HTML, "https://t.me/s/chan")
     assert "[https://t.me/post/1]" in t and "«Город»" in t and "var a" not in t
@@ -325,6 +342,7 @@ def card_title_ok(d):
 
 
 if __name__ == "__main__":
+    test_text_model_parameters()
     test_follow_and_ru_priority()
     test_queue()
     test_audience()

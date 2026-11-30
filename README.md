@@ -79,7 +79,7 @@ sources.csv ─► Сбор ─► Извлечение (LLM) ─► Отбор 
 | `TG_EDITOR_CHAT_ID` | chat_id редактора (число) |
 | `TG_CHANNEL_ID` | Username канала с собакой, например `@opencall_design` |
 
-Необязательно, вкладка **Variables**: `OPENAI_MODEL` (по умолчанию `gpt-4.1-mini`), `OPENAI_IMAGE_MODEL` (по умолчанию `gpt-image-1-mini`).
+Необязательно, вкладка **Variables**: `OPENAI_MODEL` (по умолчанию `gpt-6-luna`), `OPENAI_IMAGE_MODEL` (по умолчанию `gpt-image-1-mini`).
 
 Бот должен быть админом канала с правом публикации.
 
