@@ -2,7 +2,7 @@
 import argparse
 from pathlib import Path
 
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFont, ImageOps
 
 SIZE = (1080, 1350)
 INK, BLUE, WHITE, PALE = "#0A1A44", "#1F4BFF", "#FFFFFF", "#EEF3FF"
@@ -33,16 +33,17 @@ def render(directory, display, body):
     image.save(directory / "update-1.1.jpg", quality=94, optimize=True)
 
     image, draw = frame(PALE)
-    type_at(draw, (82, 87), "ОПЕНКОЛЛ", display, 44, BLUE)
-    draw.line((82, 185, 998, 185), fill=RULE, width=2)
-    type_at(draw, (78, 293), "Дизайн-", display, 118, INK)
-    type_at(draw, (78, 447), "конкурсы", display, 110, INK)
-    type_at(draw, (82, 614), "от российских брендов", body, 63, INK)
-    draw.rectangle((82, 845, 998, 1178), fill=BLUE)
-    type_at(draw, (119, 891), "02", display, 142, WHITE)
-    type_at(draw, (122, 1085), "конкурса", body, 47, WHITE)
-    type_at(draw, (82, 1225), "Декабрь 2026", body, 34, INK)
-    image.save(directory / "collection-1.1.jpg", quality=94, optimize=True)
+    type_at(draw, (82, 109), "ОПЕНКОЛЛ", display, 58, BLUE)
+    art = Path(__file__).resolve().parents[1] / "refs" / "3.jpg"
+    with Image.open(art) as source:
+        panel = ImageOps.fit(source.convert("RGB"), (570, 602), Image.Resampling.LANCZOS)
+    image.paste(panel, (510, 499))
+    type_at(draw, (78, 352), "Конкурсы", display, 88, INK)
+    type_at(draw, (82, 502), "от российских", body, 55, INK)
+    type_at(draw, (82, 570), "брендов", body, 55, INK)
+    draw.line((82, 1169, 998, 1169), fill=RULE, width=2)
+    type_at(draw, (82, 1202), "Декабрь 2026", body, 42, "#40527C")
+    image.save(directory / "collection-1.1.jpg", quality=96, optimize=True, subsampling=0)
 
     image, draw = frame(WHITE)
     type_at(draw, (82, 87), "ОПЕНКОЛЛ", display, 44, BLUE)
