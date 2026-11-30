@@ -79,7 +79,7 @@ def _request(model, prompt, refs):
 
 def generate_cover(row, motif=""):
     """Возвращает (относительный путь к файлу | "", ошибка). Сначала по референсам, при сбое без них."""
-    model = os.environ.get("OPENAI_IMAGE_MODEL") or "gpt-image-1-mini"
+    model = os.environ.get("OPENAI_IMAGE_MODEL") or "gpt-image-2.6-flare"
     prompt = cover_prompt(row, motif)
     errors = []
     attempts = [_refs(), []] if _refs() else [[]]
