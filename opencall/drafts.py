@@ -7,7 +7,9 @@ from lib import ROOT, esc, tg, tg_photo
 
 CAPTION_LIMIT = 1024  # лимит подписи к фото в Телеграме
 
-KIND_LABEL = {"card": "Карточка", "digest": "Дайджест дедлайнов", "poll": "Опрос", "nav": "Навигация (закреп)"}
+KIND_LABEL = {"card": "Карточка", "digest": "Дайджест дедлайнов", "poll": "Опрос", "nav": "Навигация",
+              "collection": "Подборка", "case": "Разбор победителя", "stats": "Статистика", "guide": "Практика",
+              "update": "Редакционный апдейт", "tenders": "Тендеры", "subscriber": "История подписчика"}
 
 
 def visible_len(html_text):
@@ -39,8 +41,11 @@ def image_path(row):
 
 def editor_markup(row):
     rid = row["id"]
-    kb = [[{"text": "В очередь", "callback_data": f"que:{rid}"},
-           {"text": "Опубликовать сейчас", "callback_data": f"pub:{rid}"}]]
+    review = row.get("access_status") == "требует уточнения"
+    queue_label = "Условия сверены · в очередь" if review else "В очередь"
+    publish_label = "Условия сверены · опубликовать" if review else "Опубликовать сейчас"
+    kb = [[{"text": queue_label, "callback_data": f"que:{rid}"},
+           {"text": publish_label, "callback_data": f"pub:{rid}"}]]
     if row.get("kind", "card") == "card":
         if image_path(row):
             kb.append([{"text": "В очередь без обложки", "callback_data": f"quetxt:{rid}"},
@@ -70,17 +75,26 @@ def send_draft(row, chat_id=None, send=tg, send_photo=tg_photo):
     service = [f"<b>{KIND_LABEL.get(kind, kind)} · черновик {esc(row['id'])}</b>"]
     if kind == "card":
         service.append(f"Источник: {esc(row.get('source_name'))} (уровень {esc(row.get('source_level') or '?')})")
+        if row.get("access_basis"):
+            service.append("Доступ из России: " + esc(row["access_basis"][:350]))
+        if row.get("conditions"):
+            service.append("Условия: " + esc(row["conditions"][:700]))
     service.append(f"Флаги: {esc(row.get('flags') or 'нет')}")
     img = image_path(row)
+    text = "\n".join(service) + "\n\n- - - - - - - - - -\n\n" + preview_text(row)
+    markup = editor_markup(row)
+    if img and visible_len(text) <= CAPTION_LIMIT:
+        return send_photo(chat_id, img, caption=text, parse_mode="HTML", reply_markup=markup)
     if img:
         send_photo(chat_id, img, caption=f"Обложка к черновику {row['id']}")
-    text = "\n".join(service) + "\n\n- - - - - - - - - -\n\n" + preview_text(row)
-    return send("sendMessage", chat_id=chat_id, text=text, parse_mode="HTML", reply_markup=editor_markup(row),
+    return send("sendMessage", chat_id=chat_id, text=text, parse_mode="HTML", reply_markup=markup,
                 link_preview_options={"is_disabled": True})
 
 
 def publish(row, with_image=True, send=tg, send_photo=tg_photo):
     """Публикует в канал. Возвращает ответ Телеграма."""
+    if os.environ.get("OPENCALL_DRY_RUN") == "1":
+        return {"ok": False, "description": "Пробный режим: публикация отключена"}
     channel = os.environ["TG_CHANNEL_ID"]
     kind = row.get("kind") or "card"
     if kind == "poll":
