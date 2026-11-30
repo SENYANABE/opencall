@@ -1,11 +1,11 @@
-id,collected_at,run_id,source_name,source_level,url,title,organizer,type,deadline,fee,prize,rf_access,specializations,status,reason,flags,post_text,moderated_at,published_at,message_id,post_link,kind,image,cover_motif,scheduled_at,queue_mode,editor_chat_id,editor_message_id
-oc6fc459e4,2026-11-17 20:42,run_202611172041,On the Move: open calls,B,https://on-the-move.org/news/european-commission-culture-compass-europe-survey-2026,European Commission: Culture Compass for Europe Survey 2026,European Commission,стажировка,2027-01-15,,,не указано,,отбраковано_авто,не про дизайн,,,,,,,,,,,,,
-oc6da12ab5,2026-11-17 20:42,run_202611172041,On the Move: open calls,B,https://on-the-move.org/news/zmina-resilience-co-creation-funding-international-cooperation-projects-call-2-ukraine,ZMINA: Resilience Co-creation Funding of International Cooperation Projects Call #2 Ukraine–Creative Europe Countries,ZMINA,премия,2026-12-04,,,не указано,,отбраковано_авто,не про дизайн,,,,,,,,,,,,,
-oc78abe815,2026-11-17 20:42,run_202611172041,On the Move: open calls,B,https://on-the-move.org/news/theatertreffen-2027-international-forum-theatre-professionals-germany,Theatertreffen: 2027 International Forum for Theatre Professionals (Germany),Theatertreffen,конкурс,2026-11-26,,,не указано,,отбраковано_авто,не про дизайн,,,,,,,,,,,,,
-oc38410782,2026-11-17 20:42,run_202611172041,On the Move: open calls,B,https://on-the-move.org/news/grafenegg-festival-ink-still-wet-composer-conductor-workshops-2027-usa-austria,"Grafenegg Festival: Ink Still Wet Composer Conductor Workshops 2027 (USA, Austria)",Grafenegg Festival,тендер,2026-11-25,,,не указано,,отбраковано_авто,не про дизайн,,,,,,,,,,,,,
-oce5b89534,2026-11-17 20:42,run_202611172041,On the Move: open calls,B,https://on-the-move.org/news/artemis-2027-academy-choir-singers-ukraine-lithuania-latvia-estonia-poland-latvia-lithuania,"ARTEMIS: 2027 Academy for Choir Singers from Ukraine, Lithuania, Latvia, Estonia, Poland (Latvia, Lithuania)",ARTEMIS,тендер,2026-12-04,,,не указано,,отбраковано_авто,не про дизайн,,,,,,,,,,,,,
-oc833b7432,2026-11-17 20:42,run_202611172041,On the Move: open calls,B,https://on-the-move.org/news/turba-festival-2027-call-south-american-performing-artists-argentina,TURBA Festival: 2027 Call for South American Performing Artists (Argentina),TURBA Festival,премия,2026-11-30,,,не указано,,отбраковано_авто,не про дизайн,,,,,,,,,,,,,
-oc4998e547,2026-11-17 20:42,run_202611172041,On the Move: open calls,B,https://on-the-move.org/news/royal-drawing-school-don-bachardy-fellowship-2027-uk,Royal Drawing School: Don Bachardy Fellowship 2027 (UK),Royal Drawing School,грант,2026-11-19,,,не указано,"иллюстрация, архитектура_интерьер, мода, любая",отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,
+id,collected_at,run_id,source_name,source_level,url,title,organizer,type,deadline,fee,prize,rf_access,specializations,status,reason,flags,post_text,moderated_at,published_at,message_id,post_link,kind,image,cover_motif,scheduled_at,queue_mode,editor_chat_id,editor_message_id,discovery_url,official_quote,access_status,access_basis,access_quote,deadline_quote,fee_quote,prize_quote,geography,opportunity_subtype,eligibility,conditions,score,selection_reason,format_key,cancelled_at,release_at,content_expires_on,draft_delivery
+oc6fc459e4,2026-11-17 20:42,run_202611172041,On the Move: open calls,B,https://on-the-move.org/news/european-commission-culture-compass-europe-survey-2026,European Commission: Culture Compass for Europe Survey 2026,European Commission,стажировка,2027-01-15,,,не указано,,отбраковано_авто,не про дизайн,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oc6da12ab5,2026-11-17 20:42,run_202611172041,On the Move: open calls,B,https://on-the-move.org/news/zmina-resilience-co-creation-funding-international-cooperation-projects-call-2-ukraine,ZMINA: Resilience Co-creation Funding of International Cooperation Projects Call #2 Ukraine–Creative Europe Countries,ZMINA,премия,2026-12-04,,,не указано,,отбраковано_авто,не про дизайн,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oc78abe815,2026-11-17 20:42,run_202611172041,On the Move: open calls,B,https://on-the-move.org/news/theatertreffen-2027-international-forum-theatre-professionals-germany,Theatertreffen: 2027 International Forum for Theatre Professionals (Germany),Theatertreffen,конкурс,2026-11-26,,,не указано,,отбраковано_авто,не про дизайн,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oc38410782,2026-11-17 20:42,run_202611172041,On the Move: open calls,B,https://on-the-move.org/news/grafenegg-festival-ink-still-wet-composer-conductor-workshops-2027-usa-austria,"Grafenegg Festival: Ink Still Wet Composer Conductor Workshops 2027 (USA, Austria)",Grafenegg Festival,тендер,2026-11-25,,,не указано,,отбраковано_авто,не про дизайн,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oce5b89534,2026-11-17 20:42,run_202611172041,On the Move: open calls,B,https://on-the-move.org/news/artemis-2027-academy-choir-singers-ukraine-lithuania-latvia-estonia-poland-latvia-lithuania,"ARTEMIS: 2027 Academy for Choir Singers from Ukraine, Lithuania, Latvia, Estonia, Poland (Latvia, Lithuania)",ARTEMIS,тендер,2026-12-04,,,не указано,,отбраковано_авто,не про дизайн,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oc833b7432,2026-11-17 20:42,run_202611172041,On the Move: open calls,B,https://on-the-move.org/news/turba-festival-2027-call-south-american-performing-artists-argentina,TURBA Festival: 2027 Call for South American Performing Artists (Argentina),TURBA Festival,премия,2026-11-30,,,не указано,,отбраковано_авто,не про дизайн,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oc4998e547,2026-11-17 20:42,run_202611172041,On the Move: open calls,B,https://on-the-move.org/news/royal-drawing-school-don-bachardy-fellowship-2027-uk,Royal Drawing School: Don Bachardy Fellowship 2027 (UK),Royal Drawing School,грант,2026-11-19,,,не указано,"иллюстрация, архитектура_интерьер, мода, любая",отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ocbe9e4db6,2026-11-17 20:42,run_202611172041,TransArtists: deadlines,B,https://transartists.org/en/air/villa-lofoten-air,Villa Lofoten AIR,Villa Lofoten AIR,резиденция,2026-11-20,NOK 15.000 per week,,не указано,"графдизайн, иллюстрация, промдизайн, архитектура_интерьер, мода, любая",на_модерации,,"платное участие: проверь, не конкурс ли ради взноса","<b>Villa Lofoten AIR — резиденция для художников и исследователей</b>
 
 Дедлайн: 20 ноября
@@ -20,7 +20,7 @@ Villa Lofoten AIR приглашает художников, учёных и р�
 
 <a href=""https://transartists.org/en/air/villa-lofoten-air"">Подать заявку</a>
 
-#резиденция #графдизайн #иллюстрация #промдизайн #международный",,,,,card,data/covers/ocbe9e4db6.jpg,,,,,
+#резиденция #графдизайн #иллюстрация #промдизайн #международный",,,,,card,data/covers/ocbe9e4db6.jpg,,,,,,,,,,,,,,,,,,,,,,,,
 ocbc901d04,2026-11-17 20:42,run_202611172041,TransArtists: deadlines,B,https://transartists.org/en/air/traces,TRACES,"TRACES (Transdisciplinary Research in Arts, Creation & Science)",резиденция,2026-11-22,,,не указано,"графдизайн, иллюстрация, промдизайн, архитектура_интерьер, мода, любая",на_модерации,,,"<b>TRACES — резиденция Art&amp;Science в Швейцарии</b>
 
 Дедлайн: 22 ноября
@@ -35,7 +35,7 @@ TRACES — резиденция для международных визуаль
 
 <a href=""https://transartists.org/en/air/traces"">Подать заявку</a>
 
-#резиденция #графдизайн #иллюстрация #промдизайн #международный",,,,,card,data/covers/ocbc901d04.jpg,,,,,
+#резиденция #графдизайн #иллюстрация #промдизайн #международный",,,,,card,data/covers/ocbc901d04.jpg,,,,,,,,,,,,,,,,,,,,,,,,
 oc1847ab89,2026-11-17 20:42,run_202611172041,TransArtists: deadlines,B,https://transartists.org/en/air/viborg-kunsthal,Viborg Kunsthal,Viborg Kunsthal,резиденция,2026-11-23,,5.000 DKK в месяц + 3.000 DKK на дополнительные расходы,не указано,"графдизайн, иллюстрация, промдизайн, архитектура_интерьер, мода, любая",ошибка_публикации,Телеграм: Forbidden: bot is not a member of the channel chat,,"<b>Резиденция Viborg Kunsthal</b>
 
 Дедлайн: 23 ноября
@@ -50,7 +50,7 @@ oc1847ab89,2026-11-17 20:42,run_202611172041,TransArtists: deadlines,B,https://t
 
 <a href=""https://transartists.org/en/air/viborg-kunsthal"">Подать заявку</a>
 
-#резиденция #графдизайн #иллюстрация #промдизайн #международный",2026-11-17 20:48,,,,,,,,,,
+#резиденция #графдизайн #иллюстрация #промдизайн #международный",2026-11-17 20:48,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ocafaccc9e,2026-11-17 20:42,run_202611172041,TransArtists: deadlines,B,https://transartists.org/en/air/glasgow-ceramic-studio-mid-career-residency,Glasgow Ceramic Studio Mid-Career Residency,Glasgow Ceramic Studio,резиденция,2026-11-23,,"Гонорар £1,500, бесплатный доступ к студии",не указано,"графдизайн, иллюстрация, промдизайн, архитектура_интерьер, мода, любая",на_модерации,,,"<b>Резиденция Glasgow Ceramic Studio для художников среднего уровня</b>
 
 Дедлайн: 23 ноября
@@ -65,7 +65,7 @@ ocafaccc9e,2026-11-17 20:42,run_202611172041,TransArtists: deadlines,B,https://t
 
 <a href=""https://transartists.org/en/air/glasgow-ceramic-studio-mid-career-residency"">Подать заявку</a>
 
-#резиденция #графдизайн #иллюстрация #промдизайн #международный",,,,,card,data/covers/ocafaccc9e.jpg,,,,,
+#резиденция #графдизайн #иллюстрация #промдизайн #международный",,,,,card,data/covers/ocafaccc9e.jpg,,,,,,,,,,,,,,,,,,,,,,,,
 occed12580,2026-11-17 20:42,run_202611172041,TransArtists: deadlines,B,https://transartists.org/en/air/kristinestad-artists-residency,Kristinestad Artists' Residency,Kristinestad Residency,резиденция,2026-11-29,600 - 750 Euro (оплата художником),,не указано,"графдизайн, иллюстрация, промдизайн, архитектура_интерьер, мода, любая",на_модерации,,"платное участие: проверь, не конкурс ли ради взноса","<b>Резиденция Kristinestad Artists&#x27; Residency</b>
 
 Дедлайн: 29 ноября
@@ -80,7 +80,7 @@ occed12580,2026-11-17 20:42,run_202611172041,TransArtists: deadlines,B,https://t
 
 <a href=""https://transartists.org/en/air/kristinestad-artists-residency"">Подать заявку</a>
 
-#резиденция #графдизайн #иллюстрация #промдизайн #международный",,,,,card,data/covers/occed12580.jpg,,,,,
+#резиденция #графдизайн #иллюстрация #промдизайн #международный",,,,,card,data/covers/occed12580.jpg,,,,,,,,,,,,,,,,,,,,,,,,
 oc1483beb1,2026-11-17 20:42,run_202611172041,On the Move: open calls,B,https://on-the-move.org/news/sharjah-art-foundation-collection-research-fellowship-2027-2029-uae-remote,"Sharjah Art Foundation: Collection Research Fellowship 2027–2029 (UAE, Remote)",Sharjah Art Foundation,грант,2026-11-30,,"стипендия 20,000 AED, поддержка поездок и проживания в ОАЭ",не указано,"иллюстрация, архитектура_интерьер, мода, любая",на_модерации,,,"<b>Sharjah Art Foundation: стипендия для исследователей коллекции 2027–2029 (ОАЭ, удалённо)</b>
 
 Дедлайн: 30 ноября
@@ -95,7 +95,7 @@ oc1483beb1,2026-11-17 20:42,run_202611172041,On the Move: open calls,B,https://o
 
 <a href=""https://on-the-move.org/news/sharjah-art-foundation-collection-research-fellowship-2027-2029-uae-remote"">Подать заявку</a>
 
-#грант #иллюстрация #архитектура_интерьер #мода #международный",,,,,card,data/covers/oc1483beb1.jpg,,,,,
+#грант #иллюстрация #архитектура_интерьер #мода #международный",,,,,card,data/covers/oc1483beb1.jpg,,,,,,,,,,,,,,,,,,,,,,,,
 oce4ea35a,2026-11-17 20:42,run_202611172041,TransArtists: deadlines,B,https://transartists.org/en/air/itinera-arte-international-artist-residency-program,Itinera Arte International Artist Residency Program,Itinera Arte,резиденция,2026-11-30,"€1,100 (individual studio) / €850 (shared studio) for non-Brazilian artists; R$2,500 for Brazilian artists (shared studio)",2 полных стипендии для бразильских художников,не указано,"графдизайн, иллюстрация, промдизайн, архитектура_интерьер, мода, любая",на_модерации,,"платное участие: проверь, не конкурс ли ради взноса","<b>Itinera Arte International Artist Residency Program</b>
 
 Дедлайн: 30 ноября
@@ -110,7 +110,7 @@ oce4ea35a,2026-11-17 20:42,run_202611172041,TransArtists: deadlines,B,https://tr
 
 <a href=""https://transartists.org/en/air/itinera-arte-international-artist-residency-program"">Подать заявку</a>
 
-#резиденция #графдизайн #иллюстрация #промдизайн #международный",,,,,card,data/covers/oce4ea35a.jpg,,,,,
+#резиденция #графдизайн #иллюстрация #промдизайн #международный",,,,,card,data/covers/oce4ea35a.jpg,,,,,,,,,,,,,,,,,,,,,,,,
 ocd3a5c739,2026-11-17 20:42,run_202611172041,TransArtists: deadlines,B,https://transartists.org/en/air/artists-residence-program-st-andrews-castle,Artists in Residence program at St. Andrew's Castle,Artists in Residence programme at St. Andrew’s Castle,резиденция,2026-11-30,,,не указано,"графдизайн, иллюстрация, промдизайн, архитектура_интерьер, мода, любая",на_модерации,,,"<b>Резиденция Artists in Residence в замке Святого Андрея</b>
 
 Дедлайн: 30 ноября
@@ -125,7 +125,7 @@ ocd3a5c739,2026-11-17 20:42,run_202611172041,TransArtists: deadlines,B,https://t
 
 <a href=""https://transartists.org/en/air/artists-residence-program-st-andrews-castle"">Подать заявку</a>
 
-#резиденция #графдизайн #иллюстрация #промдизайн #международный",,,,,card,data/covers/ocd3a5c739.jpg,A transparent glass castle tower with chrome accents symbolizing creative residency,,,,
+#резиденция #графдизайн #иллюстрация #промдизайн #международный",,,,,card,data/covers/ocd3a5c739.jpg,A transparent glass castle tower with chrome accents symbolizing creative residency,,,,,,,,,,,,,,,,,,,,,,,
 oc5609218e,2026-11-17 20:42,run_202611172041,TransArtists: deadlines,B,https://transartists.org/en/air/bernheim-artist-residence-program,Bernheim Artist in Residence Program,Bernheim Arboretum and Research Forest,резиденция,2026-11-30,,стипендия $2500,не указано,"графдизайн, иллюстрация, промдизайн, архитектура_интерьер, мода, любая",на_модерации,,,"<b>Резиденция Bernheim Artist in Residence Program</b>
 
 Дедлайн: 30 ноября
@@ -140,7 +140,7 @@ oc5609218e,2026-11-17 20:42,run_202611172041,TransArtists: deadlines,B,https://t
 
 <a href=""https://transartists.org/en/air/bernheim-artist-residence-program"">Подать заявку</a>
 
-#резиденция #графдизайн #иллюстрация #промдизайн #международный",,,,,card,data/covers/oc5609218e.jpg,"A transparent glass oak leaf sculpture with chrome veins, symbolizing growth and creativity",,,,
+#резиденция #графдизайн #иллюстрация #промдизайн #международный",,,,,card,data/covers/oc5609218e.jpg,"A transparent glass oak leaf sculpture with chrome veins, symbolizing growth and creativity",,,,,,,,,,,,,,,,,,,,,,,
 ocb1c7243b,2026-11-17 20:42,run_202611172041,TransArtists: deadlines,B,https://transartists.org/en/air/wave-farm-research-and-production-program,Wave Farm: Research and Production Program,Wave Farm,резиденция,2026-12-01,,стипендия $1000 или $2000,не указано,"графдизайн, иллюстрация, промдизайн, архитектура_интерьер, мода, любая",опубликовано,,,"<b>Wave Farm: программа исследований и производства</b>
 
 Дедлайн: 1 декабря
@@ -155,7 +155,7 @@ Wave Farm приглашает художников, исследователе�
 
 <a href=""https://transartists.org/en/air/wave-farm-research-and-production-program"">Подать заявку</a>
 
-#резиденция #графдизайн #иллюстрация #промдизайн #международный",2026-11-17 20:51,2026-11-17 20:51,3,https://t.me/opencall_design/3,,,,,,,
+#резиденция #графдизайн #иллюстрация #промдизайн #международный",2026-11-17 20:51,2026-11-17 20:51,3,https://t.me/opencall_design/3,,,,,,,,,,,,,,,,,,,,,,,,,,
 ocf7954b10,2026-11-17 20:55,format_nav,редакция,,,nav,,,,,,,,на_модерации,,,"<b>ОПЕНКОЛЛ: как пользоваться лентой</b>
 
 Конкурсы, гранты, резиденции и тендеры для дизайнеров из России и мира. Каждую карточку сверяем со страницей организатора, дедлайн, взнос и приз всегда в первых строках.
@@ -172,8 +172,8 @@ ocf7954b10,2026-11-17 20:55,format_nav,редакция,,,nav,,,,,,,,на_мод
 Специализация: #графдизайн #иллюстрация #uxui #промдизайн #моушн #3d #шрифт #упаковка
 География: #россия #международный
 
-Нашли опенколл, которого нет в ленте? Пришлите ссылку @opencall_design_bot, проверим и добавим.",,,,,nav,,,,,,
-oc75b71ae7,2026-11-17 20:56,format_poll,редакция,,,poll,,,,,,,,на_модерации,,,"{""question"": ""Подавали заявку на что-то из ленты в этом месяце?"", ""options"": [""Да, уже есть результат"", ""Да, жду ответа"", ""Собираюсь подать"", ""Пока только читаю""]}",,,,,poll,,,,,,
+Нашли опенколл, которого нет в ленте? Пришлите ссылку @opencall_design_bot, проверим и добавим.",,,,,nav,,,,,,,,,,,,,,,,,,,,,,,,,
+oc75b71ae7,2026-11-17 20:56,format_poll,редакция,,,poll,,,,,,,,на_модерации,,,"{""question"": ""Подавали заявку на что-то из ленты в этом месяце?"", ""options"": [""Да, уже есть результат"", ""Да, жду ответа"", ""Собираюсь подать"", ""Пока только читаю""]}",,,,,poll,,,,,,,,,,,,,,,,,,,,,,,,,
 oc4030c81e,2026-11-17 20:56,format_digest,редакция,,,digest,,,,,,,,на_модерации,,в дайджесте есть неопубликованные карточки: ссылки ведут на организатора,"<b>Дедлайны ближайших двух недель</b>
 
 Что закрывается до 1 декабря:
@@ -194,7 +194,7 @@ oc4030c81e,2026-11-17 20:56,format_digest,редакция,,,digest,,,,,,,,на_
 <b>1 декабря</b>
 · <a href=""https://t.me/opencall_design/3"">Wave Farm: программа исследований и производства</a>, резиденция
 
-Сохраните пост, чтобы не пропустить. #дедлайны",,,,,digest,,,,,,
+Сохраните пост, чтобы не пропустить. #дедлайны",,,,,digest,,,,,,,,,,,,,,,,,,,,,,,,,
 oce3359562,2026-11-17 20:57,run_202611172056,TransArtists: deadlines,B,https://transartists.org/en/air/kfw-stiftung-frankfurt-lab,KfW Stiftung & Frankfurt LAB,Frankfurt LAB,резиденция,2026-12-07,,"Стипендия 2.750 евро, проживание, проезд, техническая поддержка",не указано,любая,на_модерации,,,"<b>Резиденция KfW Stiftung &amp; Frankfurt LAB для молодых артистов</b>
 
 Дедлайн: 7 декабря
@@ -209,7 +209,7 @@ oce3359562,2026-11-17 20:57,run_202611172056,TransArtists: deadlines,B,https://t
 
 <a href=""https://transartists.org/en/air/kfw-stiftung-frankfurt-lab"">Подать заявку</a>
 
-#резиденция #международный",,,,,card,data/covers/oce3359562.jpg,"A transparent glass key with chrome edges, symbolizing access and innovation",,,,
+#резиденция #международный",,,,,card,data/covers/oce3359562.jpg,"A transparent glass key with chrome edges, symbolizing access and innovation",,,,,,,,,,,,,,,,,,,,,,,
 oc50123c92,2026-11-17 20:57,run_202611172056,On the Move: open calls,B,https://on-the-move.org/news/interwoven-residencies-early-european-textiles-visual-artists-2027-france-ireland-uk,"Interwoven Residencies in Early European Textiles for Visual Artists 2027 (France, Ireland, UK)",,резиденция,2026-12-15,,"2,000 EUR bursary and 500 EUR production expenses, accommodation, travel, workspace",не указано,"иллюстрация, мода, любая",на_модерации,,,"<b>Резиденции Interwoven по ранним европейским текстилям для визуальных художников 2027</b>
 
 Дедлайн: 15 декабря
@@ -223,11 +223,11 @@ oc50123c92,2026-11-17 20:57,run_202611172056,On the Move: open calls,B,https://o
 
 <a href=""https://on-the-move.org/news/interwoven-residencies-early-european-textiles-visual-artists-2027-france-ireland-uk"">Подать заявку</a>
 
-#резиденция #иллюстрация #мода #международный",,,,,card,data/covers/oc50123c92.jpg,transparent glass loom with chrome threads interlacing,,,,
-ocd7045e31,2026-11-17 20:57,run_202611172056,HSE Creative Open,A,https://design.hse.ru/news/7086,DAФЕС AWARDS,Школа дизайна НИУ ВШЭ,конкурс,2026-10-20,,"денежные призы, поддержка от партнёров номинаций, публикация на платформе",да,"графдизайн, иллюстрация, мода",отбраковано_авто,до дедлайна меньше 3 дней,"дедлайн расходится: агрегатор 2026-12-31, организатор 2026-10-20; расхождения: Дедлайн на странице 2026-10-20, в агрегаторе 2026-12-31",,,,,,,,,,,,
-ocf6d0c3a1,2026-11-18 09:02,run_202611180901,On the Move: open calls,B,https://on-the-move.org/news/mophradat-freelance-new-agents-coordinator-remote,Mophradat: Freelance New Agents Coordinator (Remote),Mophradat,другое,2026-12-11,,,не указано,любая,отбраковано_авто,не про дизайн,,,,,,,,,,,,,
-oca66b24ce,2026-11-18 09:05,run_202611180904,competitions.archi: design,B,https://competitions.archi/competition/reuse-the-theater-falerone/,Reuse the Theater – Falerone,,конкурс,2026-11-19,,,не указано,архитектура_интерьер,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,
-oc278def,2026-11-18 09:05,run_202611180904,competitions.archi: design,B,https://competitions.archi/competition/urban-pocket-park-barcelona-spain-architecture-competition/,"Urban Pocket Park (Barcelona, Spain) – Architecture Competition",,конкурс,2026-11-20,,,не указано,архитектура_интерьер,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,
+#резиденция #иллюстрация #мода #международный",,,,,card,data/covers/oc50123c92.jpg,transparent glass loom with chrome threads interlacing,,,,,,,,,,,,,,,,,,,,,,,
+ocd7045e31,2026-11-17 20:57,run_202611172056,HSE Creative Open,A,https://design.hse.ru/news/7086,DAФЕС AWARDS,Школа дизайна НИУ ВШЭ,конкурс,2026-10-20,,"денежные призы, поддержка от партнёров номинаций, публикация на платформе",да,"графдизайн, иллюстрация, мода",отбраковано_авто,до дедлайна меньше 3 дней,"дедлайн расходится: агрегатор 2026-12-31, организатор 2026-10-20; расхождения: Дедлайн на странице 2026-10-20, в агрегаторе 2026-12-31",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+ocf6d0c3a1,2026-11-18 09:02,run_202611180901,On the Move: open calls,B,https://on-the-move.org/news/mophradat-freelance-new-agents-coordinator-remote,Mophradat: Freelance New Agents Coordinator (Remote),Mophradat,другое,2026-12-11,,,не указано,любая,отбраковано_авто,не про дизайн,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oca66b24ce,2026-11-18 09:05,run_202611180904,competitions.archi: design,B,https://competitions.archi/competition/reuse-the-theater-falerone/,Reuse the Theater – Falerone,,конкурс,2026-11-19,,,не указано,архитектура_интерьер,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oc278def,2026-11-18 09:05,run_202611180904,competitions.archi: design,B,https://competitions.archi/competition/urban-pocket-park-barcelona-spain-architecture-competition/,"Urban Pocket Park (Barcelona, Spain) – Architecture Competition",,конкурс,2026-11-20,,,не указано,архитектура_интерьер,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 oc2d6f37af,2026-11-18 09:05,run_202611180904,competitions.archi: design,B,https://competitions.archi/competition/call-for-papers-dearq-50-architectures-that-linger/,Call for Papers Dearq 50: Architectures that Linger,,конкурс,2026-11-22,,view website,не указано,архитектура_интерьер,на_модерации,,,"<b>Call for Papers Dearq 50: Architectures that Linger</b>
 
 Дедлайн: 22 ноября
@@ -241,7 +241,7 @@ oc2d6f37af,2026-11-18 09:05,run_202611180904,competitions.archi: design,B,https:
 
 <a href=""https://competitions.archi/competition/call-for-papers-dearq-50-architectures-that-linger/"">Подать заявку</a>
 
-#конкурс #архитектура_интерьер #международный",,,,,card,data/covers/oc2d6f37af.jpg,a frosted glass architectural model with chrome accents,,,,
+#конкурс #архитектура_интерьер #международный",,,,,card,data/covers/oc2d6f37af.jpg,a frosted glass architectural model with chrome accents,,,,,,,,,,,,,,,,,,,,,,,
 ocdde770ce,2026-11-18 09:05,run_202611180904,designboom: competitions,B,https://www.designboom.com/competitions/all,2027 NY Architectural & Interior Design Awards,,конкурс,2027-05-12,,,не указано,архитектура_интерьер,на_модерации,,,"<b>2027 NY Architectural &amp; Interior Design Awards</b>
 
 Дедлайн: 12 мая 2027
@@ -255,7 +255,7 @@ ocdde770ce,2026-11-18 09:05,run_202611180904,designboom: competitions,B,https://
 
 <a href=""https://www.designboom.com/competitions/all"">Подать заявку</a>
 
-#конкурс #архитектура_интерьер #международный",,,,,card,data/covers/ocdde770ce.jpg,a frosted glass architectural model with chrome structural elements,,,,
+#конкурс #архитектура_интерьер #международный",,,,,card,data/covers/ocdde770ce.jpg,a frosted glass architectural model with chrome structural elements,,,,,,,,,,,,,,,,,,,,,,,
 oc8b5bf213,2026-11-18 15:32,run_202611181531,On the Move: open calls,B,https://on-the-move.org/news/stockholm-fringe-festival-2027-outdoor-performances-sweden,Stockholm Fringe Festival 2027 Outdoor Performances (Sweden),,премия,2026-11-30,,,не указано,любая,на_модерации,,,"<b>Stockholm Fringe Festival 2027: уличные перформансы в Стокгольме</b>
 
 Дедлайн: 30 ноября
@@ -269,7 +269,7 @@ oc8b5bf213,2026-11-18 15:32,run_202611181531,On the Move: open calls,B,https://o
 
 <a href=""https://on-the-move.org/news/stockholm-fringe-festival-2027-outdoor-performances-sweden"">Подать заявку</a>
 
-#премия #международный",,,,,card,data/covers/oc8b5bf213.jpg,a frosted glass abstract outdoor stage sculpture with chrome accents,,,,
+#премия #международный",,,,,card,data/covers/oc8b5bf213.jpg,a frosted glass abstract outdoor stage sculpture with chrome accents,,,,,,,,,,,,,,,,,,,,,,,
 occ72f86c5,2026-11-18 15:32,run_202611181531,On the Move: open calls,B,https://on-the-move.org/news/ligeti-center-artists-and-scientists-residence-2027-where-sound-shapes-space-germany,Ligeti Center: Artists and Scientists in Residence 2027 ‘Where Sound Shapes Space’ (Germany),,резиденция,2027-01-10,,"Стипендия 1200 EUR в месяц, проживание, рабочее место, техническая поддержка",не указано,любая,на_модерации,,,"<b>Резиденция Ligeti Center 2027 «Where Sound Shapes Space» в Германии</b>
 
 Дедлайн: 10 января 2027
@@ -283,7 +283,7 @@ occ72f86c5,2026-11-18 15:32,run_202611181531,On the Move: open calls,B,https://o
 
 <a href=""https://on-the-move.org/news/ligeti-center-artists-and-scientists-residence-2027-where-sound-shapes-space-germany"">Подать заявку</a>
 
-#резиденция #международный",,,,,card,data/covers/occ72f86c5.jpg,a frosted glass abstract sound wave sculpture with chrome accents,,,,
+#резиденция #международный",,,,,card,data/covers/occ72f86c5.jpg,a frosted glass abstract sound wave sculpture with chrome accents,,,,,,,,,,,,,,,,,,,,,,,
 oc92c36bbe,2026-11-19 14:30,run_202611191429,On the Move: open calls,B,https://on-the-move.org/news/royal-academy-schools-postgraduate-programme-2027-2029-uk,Royal Academy Schools: Postgraduate Programme 2027–2029 (UK),Royal Academy Schools,тендер,2026-12-14,нет,"стипендия минимум 4,000 GBP в год, грант на переезд до 2,000 GBP",не указано,любая,опубликовано,,"расхождения: в агрегаторе не указаны данные о взносе и призах, на странице есть информация о бесплатном обучении и стипендиях","<b>Royal Academy Schools: аспирантура по современному изобразительному искусству 2027: 2029 (Великобритания)</b>
 
 Дедлайн: 14 декабря
@@ -298,7 +298,7 @@ oc92c36bbe,2026-11-19 14:30,run_202611191429,On the Move: open calls,B,https://o
 
 <a href=""https://on-the-move.org/news/royal-academy-schools-postgraduate-programme-2027-2029-uk"">Подать заявку</a>
 
-#тендер #международный",2026-11-19 14:34,2026-11-19 14:34,9,https://t.me/opencall_design/9,card,data/covers/oc92c36bbe.jpg,a frosted glass artist's studio model with chrome details and tools,,,,
+#тендер #международный",2026-11-19 14:34,2026-11-19 14:34,9,https://t.me/opencall_design/9,card,data/covers/oc92c36bbe.jpg,a frosted glass artist's studio model with chrome details and tools,,,,,,,,,,,,,,,,,,,,,,,
 ocab454dba,2026-11-19 14:30,run_202611191429,On the Move: open calls,B,https://on-the-move.org/news/air-insilo-2027-residency-when-hourless-seeps-austria,AIR InSILo: 2027 Residency ‘When the Hourless Seeps’ (Austria),AIR InSILo,резиденция,2026-12-30,,"7-week residence, honorarium up to 2,450 EUR, material costs up to 400 EUR, travel and transport coverage, mentoring, PR support",не указано,любая,опубликовано,,,"<b>Резиденция AIR InSILo 2027 «When the Hourless Seeps» (Австрия)</b>
 
 Дедлайн: 30 декабря
@@ -313,12 +313,12 @@ ocab454dba,2026-11-19 14:30,run_202611191429,On the Move: open calls,B,https://o
 
 <a href=""https://on-the-move.org/news/air-insilo-2027-residency-when-hourless-seeps-austria"">Подать заявку</a>
 
-#резиденция #международный",2026-11-19 14:34,2026-11-19 14:34,10,https://t.me/opencall_design/10,card,data/covers/ocab454dba.jpg,a frosted glass hourglass with chrome frame and flowing sand,,,,
-oca36a024a,2026-11-20 07:00,run_202611200700,competitions.archi: design,B,https://competitions.archi/competition/victoriei-square-timisoara-international-design-competition/,"VICTORIEI SQUARE, TIMIȘOARA INTERNATIONAL DESIGN COMPETITION",The Order of Architects in Romania (OAR),конкурс,2026-10-06,,View website,не указано,архитектура_интерьер,отбраковано_авто,дедлайн прошёл,,,,,,,,,,,,,
-oc23c35207,2026-11-20 07:00,run_202611200700,competitions.archi: design,B,https://competitions.archi/competition/call-for-entries-collective-intelligence-design-responsive-cities-2023-call-for-projects/,Call for Entries: Collective Intelligence Design // Responsive Cities 2023 Call for Projects,The Institute for Advanced Architecture of Catalonia (IAAC) and the Green Skills for Cities partnership,конкурс,2026-09-30,,View website,не указано,архитектура_интерьер,отбраковано_авто,дедлайн прошёл,,,,,,,,,,,,,
-ocb7e53b11,2026-11-20 07:00,run_202611200700,competitions.archi: design,B,https://competitions.archi/competition/gonghang-dong-culture-sport-center-life-soc-complex-project-design-competition-announcement/,Gonghang-Dong Culture & Sport Center Life SOC Complex Project Design Competition Announcement,,конкурс,2026-08-11,,Please see the details below,не указано,архитектура_интерьер,отбраковано_авто,дедлайн прошёл,,,,,,,,,,,,,
-oc88f6d27d,2026-11-20 07:00,run_202611200700,competitions.archi: design,B,https://competitions.archi/competition/creative-communication-awards-c2a/,Creative Communication Awards (C2A),Creative Communication Awards (C2A),конкурс,2026-07-09,,Please see the details below,не указано,"графдизайн, иллюстрация",отбраковано_авто,дедлайн прошёл,,,,,,,,,,,,,
-oc7a57be81,2026-11-20 07:00,run_202611200700,competitions.archi: design,B,https://competitions.archi/competition/the-classroom-of-the-future-next-gen-learning-space/,The Classroom of the Future: Next-Gen Learning Space,,конкурс,2026-07-25,,$2000 USD,не указано,любая,отбраковано_авто,дедлайн прошёл,,,,,,,,,,,,,
+#резиденция #международный",2026-11-19 14:34,2026-11-19 14:34,10,https://t.me/opencall_design/10,card,data/covers/ocab454dba.jpg,a frosted glass hourglass with chrome frame and flowing sand,,,,,,,,,,,,,,,,,,,,,,,
+oca36a024a,2026-11-20 07:00,run_202611200700,competitions.archi: design,B,https://competitions.archi/competition/victoriei-square-timisoara-international-design-competition/,"VICTORIEI SQUARE, TIMIȘOARA INTERNATIONAL DESIGN COMPETITION",The Order of Architects in Romania (OAR),конкурс,2026-10-06,,View website,не указано,архитектура_интерьер,отбраковано_авто,дедлайн прошёл,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oc23c35207,2026-11-20 07:00,run_202611200700,competitions.archi: design,B,https://competitions.archi/competition/call-for-entries-collective-intelligence-design-responsive-cities-2023-call-for-projects/,Call for Entries: Collective Intelligence Design // Responsive Cities 2023 Call for Projects,The Institute for Advanced Architecture of Catalonia (IAAC) and the Green Skills for Cities partnership,конкурс,2026-09-30,,View website,не указано,архитектура_интерьер,отбраковано_авто,дедлайн прошёл,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+ocb7e53b11,2026-11-20 07:00,run_202611200700,competitions.archi: design,B,https://competitions.archi/competition/gonghang-dong-culture-sport-center-life-soc-complex-project-design-competition-announcement/,Gonghang-Dong Culture & Sport Center Life SOC Complex Project Design Competition Announcement,,конкурс,2026-08-11,,Please see the details below,не указано,архитектура_интерьер,отбраковано_авто,дедлайн прошёл,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oc88f6d27d,2026-11-20 07:00,run_202611200700,competitions.archi: design,B,https://competitions.archi/competition/creative-communication-awards-c2a/,Creative Communication Awards (C2A),Creative Communication Awards (C2A),конкурс,2026-07-09,,Please see the details below,не указано,"графдизайн, иллюстрация",отбраковано_авто,дедлайн прошёл,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oc7a57be81,2026-11-20 07:00,run_202611200700,competitions.archi: design,B,https://competitions.archi/competition/the-classroom-of-the-future-next-gen-learning-space/,The Classroom of the Future: Next-Gen Learning Space,,конкурс,2026-07-25,,$2000 USD,не указано,любая,отбраковано_авто,дедлайн прошёл,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ocd8acdad3,2026-11-20 10:00,format_digest,редакция,,,digest,,,,,,,,на_модерации,,в дайджесте есть неопубликованные карточки: ссылки ведут на организатора,"<b>Дедлайны ближайших двух недель</b>
 
 Что закрывается до 4 декабря:
@@ -341,39 +341,39 @@ ocd8acdad3,2026-11-20 10:00,format_digest,редакция,,,digest,,,,,,,,на_
 <b>1 декабря</b>
 · <a href=""https://t.me/opencall_design/3"">Wave Farm: программа исследований и производства</a>, резиденция
 
-Сохраните пост, чтобы не пропустить. #дедлайны",,,,,digest,,,,,,
-oc14c22833,2026-11-20 15:02,run_202611201500,On the Move: open calls,B,https://on-the-move.org/news/cela-fwd-mobility-grant-emerging-literary-artists-and-event-organisers,CELA: Fwd Mobility Grant for Emerging Literary Artists and Event Organisers,CELA,премия,2026-11-30,,,не указано,любая,отбраковано_авто,не про дизайн,,,,,,,,,,,,,
-oc189c57ad,2026-11-20 15:02,run_202611201500,On the Move: open calls,B,https://on-the-move.org/news/saarland-university-post-doctorate-fellowship-reparation-20272028-germany,Saarland University: Post-Doctorate Fellowship on Reparation 2027/2028 (Germany),Saarland University,грант,2026-11-30,,,не указано,любая,отбраковано_авто,не про дизайн,,,,,,,,,,,,,
-occ5d6da39,2026-11-20 15:02,run_202611201500,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/dIQPUffn3CPrlBX_sYz99,Artist in Residence,Charles Allis Art Museum,резиденция,2026-11-22,FREE,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,
-oc73cc94c6,2026-11-20 15:02,run_202611201500,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/99HhpZN8N9o3FkaU3O4vP,Media Art Prize 2027,Sammlung Goetz,грант,2026-11-20T23:59:59,FREE,,не указано,любая,отбраковано_авто,дедлайн не распознан,,,,,,,,,,,,,
-oc6b2c06a1,2026-11-20 15:02,run_202611201500,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/lYMhKG4y3AumcVe89TceV,Drawn To Colour: The Pastel Society,Mall Galleries,опенколл на выставку,2026-11-20T23:59:59,Yes,,не указано,любая,отбраковано_авто,дедлайн не распознан,,,,,,,,,,,,,
-oc5a2aed47,2026-11-20 15:02,run_202611201500,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/6mgcrZQNS8-GWgCnC0ECR,"Monochrome 2027, International Photography Exhibition",The Glasgow Gallery of Photography,опенколл на выставку,2026-11-20T23:59:59,Yes,,не указано,фото,отбраковано_авто,дедлайн не распознан,,,,,,,,,,,,,
-occ98decd5,2026-11-20 15:02,run_202611201500,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/bWGOhIySpvPHaLLcGXJab,2027 Grant Cycle,The Puffin Foundation,грант,2026-11-21T23:59:59,FREE,,не указано,любая,отбраковано_авто,дедлайн не распознан,,,,,,,,,,,,,
-oc3adf3133,2026-11-20 15:02,run_202611201500,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/k-MLpjg2zP3NxIPjVcxwg,Request for Qualifications: Encinitas Skate Park Mural,City of Encinitas,опенколл на выставку,2026-11-21T23:59:59,FREE,,не указано,любая,отбраковано_авто,дедлайн не распознан,,,,,,,,,,,,,
-oc3d3beab7,2026-11-20 15:02,run_202611201500,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/-F8GUrpeHNr-4bSjK8Lw8,Bronx Dance Fund,Bronx Arts,грант,2026-11-21T23:59:59,FREE,,не указано,любая,отбраковано_авто,дедлайн не распознан,,,,,,,,,,,,,
-ocb7b0096f,2026-11-20 15:02,run_202611201500,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/6CHinSEQU-mSB1eP4NLrf,Call for Art: GO GREEN,Art Fluent,опенколл на выставку,2026-11-21T23:59:59,Yes,,не указано,любая,отбраковано_авто,дедлайн не распознан,,,,,,,,,,,,,
-oce24f3af0,2026-11-20 15:02,run_202611201500,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/xdJu7B9KvJEgLHjM-Fbgx,Public Art Opportunities at LIRR Floral Park & Bellerose Stations,MTA Arts & Design,опенколл на выставку,2026-11-21T23:59:59,FREE,,не указано,любая,отбраковано_авто,дедлайн не распознан,,,,,,,,,,,,,
-oc795de031,2026-11-20 15:02,run_202611201500,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/yPYDAnBO6JkMd88bdLowj,Greenway Tunnels Artist Call,Raleigh Arts,опенколл на выставку,2026-11-21T23:59:59,FREE,,не указано,любая,отбраковано_авто,дедлайн не распознан,,,,,,,,,,,,,
-oc33179e9d,2026-11-20 15:02,run_202611201500,Опен Коллс (opencalls.ru),C,https://opencalls.ru/biblioteka,Выставочный сезон,Open Calls,опенколл на выставку,,Без взносов!,30.000 рублей,не указано,любая,отбраковано_авто,нет дедлайна,,,,,,,,,,,,,
-oc58a342b8,2026-11-20 15:02,run_202611201500,Опен Коллс (opencalls.ru),C,https://opencalls.ru/yellow26,Между оранжевым и жёлтым,Open Calls,конкурс,,,,не указано,любая,отбраковано_авто,нет дедлайна,,,,,,,,,,,,,
-oc165be334,2026-11-20 15:02,run_202611201500,Опен Коллс (opencalls.ru),C,https://opencalls.ru/artagent,Художники за работой,Журнал «Арт-агент»,конкурс,,,,не указано,любая,отбраковано_авто,нет дедлайна,,,,,,,,,,,,,
-oc69153f5d,2026-11-20 15:02,run_202611201500,Опен Коллс (opencalls.ru),C,https://opencalls.ru/2027,Проекты из будущего (2027),Open Calls,конкурс,,,,не указано,любая,отбраковано_авто,нет дедлайна,,,,,,,,,,,,,
-oc7bc9e4bd,2026-11-20 15:02,run_202611201500,Опен Коллс (opencalls.ru),C,https://opencalls.ru/opencalls,Конкурсы и опен-коллы,Open Calls,конкурс,,,Деньги и другие награды,не указано,любая,отбраковано_авто,нет дедлайна,,,,,,,,,,,,,
-ocdb67803,2026-11-20 15:02,run_202611201500,Опен Коллс (opencalls.ru),C,https://opencalls.ru/galerist,Выставки,Open Calls,опенколл на выставку,,,,не указано,любая,отбраковано_авто,нет дедлайна,,,,,,,,,,,,,
-oc2e1f4e3d,2026-11-20 15:02,run_202611201500,Опен Коллс (opencalls.ru),C,https://opencalls.ru/albums,Альбомы,Open Calls,опенколл на выставку,,,,не указано,любая,отбраковано_авто,нет дедлайна,,,,,,,,,,,,,
-ocdf79e1a0,2026-11-20 15:02,run_202611201500,Рисунок и дизайн (ТГ),C,https://totum.media/news/tvorcheskii-konkurs-dlya-hudozhnikov-ot-totum.html,Конкурс для художников от Тотум,ООО «ТОТУМ МЕДИА»,конкурс,2026-10-14,бесплатно,выпуск серии открыток работ победителей,да,"иллюстрация, графдизайн",отбраковано_авто,дедлайн прошёл,,,,,,,,,,,,,
-oc50133716,2026-11-20 15:02,run_202611201500,Рисунок и дизайн (ТГ),C,https://abi-award.ru/,"Художественный конкурс «Искусство, вдохновленное наукой»",Компания «Абисенс»,конкурс,2026-10-09,бесплатно,денежный приз 50 000 рублей,да,"иллюстрация, 3d, шрифт",отбраковано_авто,дедлайн прошёл,,,,,,,,,,,,,
-oc479d2534,2026-11-20 15:02,run_202611201500,Рисунок и дизайн (ТГ),C,https://global.ohuhu.com/blogs/news/ohuhu-spooky-doors-2026-create-unlock-win,Творческий конкурс «Жуткие двери — 2026» (Ohuhu Spooky Doors 2026),Ohuhu,конкурс,2026-10-22,бесплатно,наборы маркеров Ohuhu и блокнот для рисования,да,"иллюстрация, графдизайн",отбраковано_авто,дедлайн прошёл,,,,,,,,,,,,,
-oc3c55eed6,2026-11-20 15:02,run_202611201500,Рисунок и дизайн (ТГ),C,https://forms.yandex.ru/u/6aba03fe505690717433a0c3,Открыт конкурс для художников на создание росписей исторических трамваев в Старом Осколе,АНО «Ресурсный центр развития медиакоммуникаций»,конкурс,2026-10-20,бесплатно,"гонорар, бюджет на материалы, транспортные расходы и проживание",да,"графдизайн, шрифт, упаковка",отбраковано_авто,дедлайн прошёл,,,,,,,,,,,,,
-ocdcfe771d,2026-11-20 15:02,run_202611201500,Рисунок и дизайн (ТГ),C,https://рассветы24.рф/,Первая всероссийская премия в области уличного искусства «Рассветы»,Фестиваль «Рассветы»,премия,2026-10-27,бесплатно,не опубликован,да,"графдизайн, шрифт, иллюстрация",отбраковано_авто,дедлайн прошёл,,,,,,,,,,,,,
-ocf1525c8a,2026-11-20 15:02,run_202611201500,Рисунок и дизайн (ТГ),C,,Международный конкурс творческих работ и народных художественных промыслов «Полотно» — 2026,"АНО «Полотно», РГУ им. А. Н. Косыгина, Ассоциация «Народные художественные промыслы России»",конкурс,2026-11-22,бесплатно,"I место — 50 000 ₽, II — 30 000 ₽, III — 10 000 ₽, Гран-при — 100 000 ₽",да,"графдизайн, иллюстрация, мода",отбраковано_авто,нет ссылки на первоисточник,,,,,,,,,,,,,
-oc6db6787d,2026-11-20 15:02,run_202611201500,Артнаграда (ТГ),C,https://youngdesignspb.ru/projects/peterburgskij-zavtrak/,Конкурс «Петербургский завтрак» на создание дизайна фарфоровой посуды,,конкурс,2026-11-15,бесплатно,"призовой фонд, возможность реализации проекта",да,"промдизайн, графдизайн, любая",отбраковано_авто,дедлайн прошёл,,,,,,,,,,,,,
-oc5c1a6c7a,2026-11-20 15:02,run_202611201500,Артнаграда (ТГ),C,https://rc-awards.ru/,Российская национальная премия в сфере креативных индустрий,Арт-кластер «Таврида»,премия,2026-11-20,бесплатно,,да,любая,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,
-oc46db0066,2026-11-20 15:02,run_202611201500,Артнаграда (ТГ),C,,"Международный конкурс молодых художников ""Картина мира""",,конкурс,2027-02-02,бесплатно,,да,"иллюстрация, графдизайн, любая",отбраковано_авто,нет ссылки на первоисточник,,,,,,,,,,,,,
-ocd619cfe9,2026-11-20 15:02,run_202611201500,Карьера The Blueprint (ТГ),C,https://theblueprint.ru/l/cdhKa81,Ozon Camp стажировка по шести направлениям,Ozon,стажировка,,,,да,любая,отбраковано_авто,не про дизайн,,,,,,,,,,,,,
-oc4b7c65d3,2026-11-20 15:02,run_202611201500,Карьера The Blueprint (ТГ),C,https://theblueprint.ru/l/nIles0g,Ведущий дизайнер журнала в издание «Мнение редакции* может не совпадать»,Издание «Мнение редакции* может не совпадать»,тендер,,,,да,"графдизайн, иллюстрация",отбраковано_авто,нет дедлайна,,,,,,,,,,,,,
-oce30582c0,2026-11-20 15:02,run_202611201500,Где выставка (ТГ),C,https://gallery-victoria.ru/events/open-call-na-zimnyuyu-rezidentsiyu-v-masterskikh-galerei-viktoriya/,Опен-кол на зимнюю резиденцию в мастерских Галереи «Виктория» (Самара),Галерея «Виктория» (Самара),резиденция,2026-11-17,,,не указано,"графдизайн, искусство, любая",отбраковано_авто,дедлайн прошёл,,,,,,,,,,,,,
-oc233f5295,2026-11-20 15:02,run_202611201500,Где выставка (ТГ),C,https://t.me/zavodoupravleniye/217,Фестиваль «ART Zavod. Сон» (Екатеринбург),,опенколл на выставку,,,,не указано,любая,отбраковано_авто,нет дедлайна,,,,,,,,,,,,,
+Сохраните пост, чтобы не пропустить. #дедлайны",,,,,digest,,,,,,,,,,,,,,,,,,,,,,,,,
+oc14c22833,2026-11-20 15:02,run_202611201500,On the Move: open calls,B,https://on-the-move.org/news/cela-fwd-mobility-grant-emerging-literary-artists-and-event-organisers,CELA: Fwd Mobility Grant for Emerging Literary Artists and Event Organisers,CELA,премия,2026-11-30,,,не указано,любая,отбраковано_авто,не про дизайн,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oc189c57ad,2026-11-20 15:02,run_202611201500,On the Move: open calls,B,https://on-the-move.org/news/saarland-university-post-doctorate-fellowship-reparation-20272028-germany,Saarland University: Post-Doctorate Fellowship on Reparation 2027/2028 (Germany),Saarland University,грант,2026-11-30,,,не указано,любая,отбраковано_авто,не про дизайн,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+occ5d6da39,2026-11-20 15:02,run_202611201500,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/dIQPUffn3CPrlBX_sYz99,Artist in Residence,Charles Allis Art Museum,резиденция,2026-11-22,FREE,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oc73cc94c6,2026-11-20 15:02,run_202611201500,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/99HhpZN8N9o3FkaU3O4vP,Media Art Prize 2027,Sammlung Goetz,грант,2026-11-20T23:59:59,FREE,,не указано,любая,отбраковано_авто,дедлайн не распознан,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oc6b2c06a1,2026-11-20 15:02,run_202611201500,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/lYMhKG4y3AumcVe89TceV,Drawn To Colour: The Pastel Society,Mall Galleries,опенколл на выставку,2026-11-20T23:59:59,Yes,,не указано,любая,отбраковано_авто,дедлайн не распознан,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oc5a2aed47,2026-11-20 15:02,run_202611201500,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/6mgcrZQNS8-GWgCnC0ECR,"Monochrome 2027, International Photography Exhibition",The Glasgow Gallery of Photography,опенколл на выставку,2026-11-20T23:59:59,Yes,,не указано,фото,отбраковано_авто,дедлайн не распознан,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+occ98decd5,2026-11-20 15:02,run_202611201500,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/bWGOhIySpvPHaLLcGXJab,2027 Grant Cycle,The Puffin Foundation,грант,2026-11-21T23:59:59,FREE,,не указано,любая,отбраковано_авто,дедлайн не распознан,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oc3adf3133,2026-11-20 15:02,run_202611201500,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/k-MLpjg2zP3NxIPjVcxwg,Request for Qualifications: Encinitas Skate Park Mural,City of Encinitas,опенколл на выставку,2026-11-21T23:59:59,FREE,,не указано,любая,отбраковано_авто,дедлайн не распознан,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oc3d3beab7,2026-11-20 15:02,run_202611201500,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/-F8GUrpeHNr-4bSjK8Lw8,Bronx Dance Fund,Bronx Arts,грант,2026-11-21T23:59:59,FREE,,не указано,любая,отбраковано_авто,дедлайн не распознан,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+ocb7b0096f,2026-11-20 15:02,run_202611201500,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/6CHinSEQU-mSB1eP4NLrf,Call for Art: GO GREEN,Art Fluent,опенколл на выставку,2026-11-21T23:59:59,Yes,,не указано,любая,отбраковано_авто,дедлайн не распознан,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oce24f3af0,2026-11-20 15:02,run_202611201500,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/xdJu7B9KvJEgLHjM-Fbgx,Public Art Opportunities at LIRR Floral Park & Bellerose Stations,MTA Arts & Design,опенколл на выставку,2026-11-21T23:59:59,FREE,,не указано,любая,отбраковано_авто,дедлайн не распознан,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oc795de031,2026-11-20 15:02,run_202611201500,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/yPYDAnBO6JkMd88bdLowj,Greenway Tunnels Artist Call,Raleigh Arts,опенколл на выставку,2026-11-21T23:59:59,FREE,,не указано,любая,отбраковано_авто,дедлайн не распознан,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oc33179e9d,2026-11-20 15:02,run_202611201500,Опен Коллс (opencalls.ru),C,https://opencalls.ru/biblioteka,Выставочный сезон,Open Calls,опенколл на выставку,,Без взносов!,30.000 рублей,не указано,любая,отбраковано_авто,нет дедлайна,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oc58a342b8,2026-11-20 15:02,run_202611201500,Опен Коллс (opencalls.ru),C,https://opencalls.ru/yellow26,Между оранжевым и жёлтым,Open Calls,конкурс,,,,не указано,любая,отбраковано_авто,нет дедлайна,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oc165be334,2026-11-20 15:02,run_202611201500,Опен Коллс (opencalls.ru),C,https://opencalls.ru/artagent,Художники за работой,Журнал «Арт-агент»,конкурс,,,,не указано,любая,отбраковано_авто,нет дедлайна,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oc69153f5d,2026-11-20 15:02,run_202611201500,Опен Коллс (opencalls.ru),C,https://opencalls.ru/2027,Проекты из будущего (2027),Open Calls,конкурс,,,,не указано,любая,отбраковано_авто,нет дедлайна,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oc7bc9e4bd,2026-11-20 15:02,run_202611201500,Опен Коллс (opencalls.ru),C,https://opencalls.ru/opencalls,Конкурсы и опен-коллы,Open Calls,конкурс,,,Деньги и другие награды,не указано,любая,отбраковано_авто,нет дедлайна,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+ocdb67803,2026-11-20 15:02,run_202611201500,Опен Коллс (opencalls.ru),C,https://opencalls.ru/galerist,Выставки,Open Calls,опенколл на выставку,,,,не указано,любая,отбраковано_авто,нет дедлайна,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oc2e1f4e3d,2026-11-20 15:02,run_202611201500,Опен Коллс (opencalls.ru),C,https://opencalls.ru/albums,Альбомы,Open Calls,опенколл на выставку,,,,не указано,любая,отбраковано_авто,нет дедлайна,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+ocdf79e1a0,2026-11-20 15:02,run_202611201500,Рисунок и дизайн (ТГ),C,https://totum.media/news/tvorcheskii-konkurs-dlya-hudozhnikov-ot-totum.html,Конкурс для художников от Тотум,ООО «ТОТУМ МЕДИА»,конкурс,2026-10-14,бесплатно,выпуск серии открыток работ победителей,да,"иллюстрация, графдизайн",отбраковано_авто,дедлайн прошёл,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oc50133716,2026-11-20 15:02,run_202611201500,Рисунок и дизайн (ТГ),C,https://abi-award.ru/,"Художественный конкурс «Искусство, вдохновленное наукой»",Компания «Абисенс»,конкурс,2026-10-09,бесплатно,денежный приз 50 000 рублей,да,"иллюстрация, 3d, шрифт",отбраковано_авто,дедлайн прошёл,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oc479d2534,2026-11-20 15:02,run_202611201500,Рисунок и дизайн (ТГ),C,https://global.ohuhu.com/blogs/news/ohuhu-spooky-doors-2026-create-unlock-win,Творческий конкурс «Жуткие двери — 2026» (Ohuhu Spooky Doors 2026),Ohuhu,конкурс,2026-10-22,бесплатно,наборы маркеров Ohuhu и блокнот для рисования,да,"иллюстрация, графдизайн",отбраковано_авто,дедлайн прошёл,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oc3c55eed6,2026-11-20 15:02,run_202611201500,Рисунок и дизайн (ТГ),C,https://forms.yandex.ru/u/6aba03fe505690717433a0c3,Открыт конкурс для художников на создание росписей исторических трамваев в Старом Осколе,АНО «Ресурсный центр развития медиакоммуникаций»,конкурс,2026-10-20,бесплатно,"гонорар, бюджет на материалы, транспортные расходы и проживание",да,"графдизайн, шрифт, упаковка",отбраковано_авто,дедлайн прошёл,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+ocdcfe771d,2026-11-20 15:02,run_202611201500,Рисунок и дизайн (ТГ),C,https://рассветы24.рф/,Первая всероссийская премия в области уличного искусства «Рассветы»,Фестиваль «Рассветы»,премия,2026-10-27,бесплатно,не опубликован,да,"графдизайн, шрифт, иллюстрация",отбраковано_авто,дедлайн прошёл,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+ocf1525c8a,2026-11-20 15:02,run_202611201500,Рисунок и дизайн (ТГ),C,,Международный конкурс творческих работ и народных художественных промыслов «Полотно» — 2026,"АНО «Полотно», РГУ им. А. Н. Косыгина, Ассоциация «Народные художественные промыслы России»",конкурс,2026-11-22,бесплатно,"I место — 50 000 ₽, II — 30 000 ₽, III — 10 000 ₽, Гран-при — 100 000 ₽",да,"графдизайн, иллюстрация, мода",отбраковано_авто,нет ссылки на первоисточник,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oc6db6787d,2026-11-20 15:02,run_202611201500,Артнаграда (ТГ),C,https://youngdesignspb.ru/projects/peterburgskij-zavtrak/,Конкурс «Петербургский завтрак» на создание дизайна фарфоровой посуды,,конкурс,2026-11-15,бесплатно,"призовой фонд, возможность реализации проекта",да,"промдизайн, графдизайн, любая",отбраковано_авто,дедлайн прошёл,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oc5c1a6c7a,2026-11-20 15:02,run_202611201500,Артнаграда (ТГ),C,https://rc-awards.ru/,Российская национальная премия в сфере креативных индустрий,Арт-кластер «Таврида»,премия,2026-11-20,бесплатно,,да,любая,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oc46db0066,2026-11-20 15:02,run_202611201500,Артнаграда (ТГ),C,,"Международный конкурс молодых художников ""Картина мира""",,конкурс,2027-02-02,бесплатно,,да,"иллюстрация, графдизайн, любая",отбраковано_авто,нет ссылки на первоисточник,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+ocd619cfe9,2026-11-20 15:02,run_202611201500,Карьера The Blueprint (ТГ),C,https://theblueprint.ru/l/cdhKa81,Ozon Camp стажировка по шести направлениям,Ozon,стажировка,,,,да,любая,отбраковано_авто,не про дизайн,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oc4b7c65d3,2026-11-20 15:02,run_202611201500,Карьера The Blueprint (ТГ),C,https://theblueprint.ru/l/nIles0g,Ведущий дизайнер журнала в издание «Мнение редакции* может не совпадать»,Издание «Мнение редакции* может не совпадать»,тендер,,,,да,"графдизайн, иллюстрация",отбраковано_авто,нет дедлайна,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oce30582c0,2026-11-20 15:02,run_202611201500,Где выставка (ТГ),C,https://gallery-victoria.ru/events/open-call-na-zimnyuyu-rezidentsiyu-v-masterskikh-galerei-viktoriya/,Опен-кол на зимнюю резиденцию в мастерских Галереи «Виктория» (Самара),Галерея «Виктория» (Самара),резиденция,2026-11-17,,,не указано,"графдизайн, искусство, любая",отбраковано_авто,дедлайн прошёл,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oc233f5295,2026-11-20 15:02,run_202611201500,Где выставка (ТГ),C,https://t.me/zavodoupravleniye/217,Фестиваль «ART Zavod. Сон» (Екатеринбург),,опенколл на выставку,,,,не указано,любая,отбраковано_авто,нет дедлайна,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ocea35c415,2026-11-20 15:02,run_202611201500,Артнаграда (ТГ),C,https://mtubatay-lang-bot-tubatay-69f1.twc1.net/open-call,Опен-колл «Неотатарский сувенир»,,опенколл на выставку,2026-11-29,бесплатно,"пять победителей получат по 10 000 ₽, 10 000 Т-коинов, контракт и мерч-бокс",да,"промдизайн, графдизайн, любая",опубликовано,,,"<b>Опен-колл «Неотатарский сувенир» на дизайн сувениров из Татарстана</b>
 
 Дедлайн: 29 ноября
@@ -387,7 +387,7 @@ ocea35c415,2026-11-20 15:02,run_202611201500,Артнаграда (ТГ),C,https
 
 <a href=""https://mtubatay-lang-bot-tubatay-69f1.twc1.net/open-call"">Подать заявку</a>
 
-#выставка #промдизайн #графдизайн #международный",2026-11-20 15:05,2026-11-20 15:05,12,https://t.me/opencall_design/12,card,data/covers/ocea35c415.jpg,a frosted glass souvenir figurine with chrome ornamental patterns,,,,
+#выставка #промдизайн #графдизайн #международный",2026-11-20 15:05,2026-11-20 15:05,12,https://t.me/opencall_design/12,card,data/covers/ocea35c415.jpg,a frosted glass souvenir figurine with chrome ornamental patterns,,,,,,,,,,,,,,,,,,,,,,,
 ocf348e284,2026-11-20 15:02,run_202611201500,Где выставка (ТГ),C,https://vyksaair.com/opencall2027,Арт-резиденция «Выкса»: «Металл как отправная точка»,,резиденция,2026-11-29,,,да,любая,опубликовано,,"расхождения: rf_access указан как 'не указано' в агрегаторе, на странице указано, что участники из России могут подавать заявки","<b>Арт-резиденция «Выкса»: «Металл как отправная точка»</b>
 
 Дедлайн: 29 ноября
@@ -401,7 +401,7 @@ ocf348e284,2026-11-20 15:02,run_202611201500,Где выставка (ТГ),C,ht
 
 <a href=""https://vyksaair.com/opencall2027"">Подать заявку</a>
 
-#резиденция #международный",2026-11-20 15:05,2026-11-20 15:05,13,https://t.me/opencall_design/13,card,data/covers/ocf348e284.jpg,a frosted glass metal sculpture with chrome accents,,,,
+#резиденция #международный",2026-11-20 15:05,2026-11-20 15:05,13,https://t.me/opencall_design/13,card,data/covers/ocf348e284.jpg,a frosted glass metal sculpture with chrome accents,,,,,,,,,,,,,,,,,,,,,,,
 ocae2978a,2026-11-20 15:02,run_202611201500,Артнаграда (ТГ),C,https://digital-style.art/,Масштабный конкурс для цифровых художников,,конкурс,2026-11-30,бесплатно,призовой фонд 1 350 000 ₽,да,"иллюстрация, графдизайн, любая",опубликовано,,"расхождения: На странице нет информации о дедлайне, взносе, призах и доступности для России","<b>Масштабный конкурс для цифровых художников</b>
 
 Дедлайн: 30 ноября
@@ -415,7 +415,7 @@ ocae2978a,2026-11-20 15:02,run_202611201500,Артнаграда (ТГ),C,https:
 
 <a href=""https://digital-style.art/"">Подать заявку</a>
 
-#конкурс #иллюстрация #графдизайн #международный",2026-11-20 15:05,2026-11-20 15:05,14,https://t.me/opencall_design/14,card,data/covers/ocae2978a.jpg,a frosted glass digital art tablet with chrome stylus,,,,
+#конкурс #иллюстрация #графдизайн #международный",2026-11-20 15:05,2026-11-20 15:05,14,https://t.me/opencall_design/14,card,data/covers/ocae2978a.jpg,a frosted glass digital art tablet with chrome stylus,,,,,,,,,,,,,,,,,,,,,,,
 oc50c19679,2026-11-20 15:02,run_202611201500,Артнаграда (ТГ),C,https://vk.ru/@sketchmarkerrus-instrukciya-po-uchastiu-v-premii-sketch-awards-2026,Sketch Awards — премия для художников-скетчеров,,премия,2026-11-30,бесплатно,"памятная статуэтка, сертификаты на продукцию ЗКХ «Невская палитра»",да,"иллюстрация, графдизайн, любая",опубликовано,,,"<b>Sketch Awards: премия для художников-скетчеров</b>
 
 Дедлайн: 30 ноября
@@ -429,7 +429,7 @@ oc50c19679,2026-11-20 15:02,run_202611201500,Артнаграда (ТГ),C,https
 
 <a href=""https://vk.ru/@sketchmarkerrus-instrukciya-po-uchastiu-v-premii-sketch-awards-2026"">Подать заявку</a>
 
-#премия #иллюстрация #графдизайн #россия",2026-11-20 15:05,2026-11-20 15:05,15,https://t.me/opencall_design/15,card,data/covers/oc50c19679.jpg,a frosted glass award statuette with chrome accents and engraved details,,,,
+#премия #иллюстрация #графдизайн #россия",2026-11-20 15:05,2026-11-20 15:05,15,https://t.me/opencall_design/15,card,data/covers/oc50c19679.jpg,a frosted glass award statuette with chrome accents and engraved details,,,,,,,,,,,,,,,,,,,,,,,
 oc14819f3c,2026-11-20 15:02,run_202611201500,Где выставка (ТГ),C,https://www.instagram.com/p/DfKVqKqoWQ_/?psln=MXE3cmVnNmgwdGJseQ%3D%3D,Большая вещь,Галерея Шмуклер (Москва),опенколл на выставку,2026-11-30,,,не указано,любая,на_модерации,,,"<b>Большая вещь: опенколл на выставку в Галерее Шмуклер</b>
 
 Дедлайн: 30 ноября
@@ -444,8 +444,8 @@ oc14819f3c,2026-11-20 15:02,run_202611201500,Где выставка (ТГ),C,ht
 
 <a href=""https://www.instagram.com/p/DfKVqKqoWQ_/?psln=MXE3cmVnNmgwdGJseQ%3D%3D"">Подать заявку</a>
 
-#выставка #международный",,,,,card,data/covers/oc14819f3c.jpg,a frosted glass exhibition plaque on a chrome stand,,,,
-ocf96c44f6,2026-11-20 15:02,run_202611201500,Где выставка (ТГ),C,https://vk.ru/wall-238654880_259,Open call «Слой за слоем: Плотность времени» (Казань),Галерея креативного кластера «Центр уникального мастерства»,опенколл на выставку,2026-11-30,,,не указано,любая,отбраковано_авто,стоп-лист: «уникальн»,"страница организатора не открылась, факты только из агрегатора; расхождения: нет данных на странице организатора; источник уровня C без сверки",,,,,,,,,,,,
+#выставка #международный",,,,,card,data/covers/oc14819f3c.jpg,a frosted glass exhibition plaque on a chrome stand,,,,,,,,,,,,,,,,,,,,,,,
+ocf96c44f6,2026-11-20 15:02,run_202611201500,Где выставка (ТГ),C,https://vk.ru/wall-238654880_259,Open call «Слой за слоем: Плотность времени» (Казань),Галерея креативного кластера «Центр уникального мастерства»,опенколл на выставку,2026-11-30,,,не указано,любая,отбраковано_авто,стоп-лист: «уникальн»,"страница организатора не открылась, факты только из агрегатора; расхождения: нет данных на странице организатора; источник уровня C без сверки",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 oc5a8bd622,2026-11-20 15:02,run_202611201500,Где выставка (ТГ),C,https://zaman.museum/grantzamandash,Грант «Современник /Замандаш»,,грант,2026-12-01,,"200 тыс. рублей, 2 победителя",не указано,любая,на_модерации,,,"<b>Грант «Современник /Замандаш» для кураторов и художников Поволжья</b>
 
 Дедлайн: 1 декабря
@@ -459,7 +459,7 @@ oc5a8bd622,2026-11-20 15:02,run_202611201500,Где выставка (ТГ),C,ht
 
 <a href=""https://zaman.museum/grantzamandash"">Подать заявку</a>
 
-#грант #международный",,,,,card,data/covers/oc5a8bd622.jpg,a frosted glass abstract sculpture symbolizing contemporary art grant,,,,
+#грант #международный",,,,,card,data/covers/oc5a8bd622.jpg,a frosted glass abstract sculpture symbolizing contemporary art grant,,,,,,,,,,,,,,,,,,,,,,,
 ocf476f0bf,2026-11-20 15:02,run_202611201500,Где выставка (ТГ),C,https://www.instagram.com/p/DewI9X-oYS0/?vrfl=MXRoaTliZWlobmI0ZA%3D%3D,Хроники городов,L’otto gallery (Санкт-Петербург),опенколл на выставку,2026-12-01,,,не указано,любая,на_модерации,,,"<b>Хроники городов</b>
 
 Дедлайн: 1 декабря
@@ -474,7 +474,7 @@ ocf476f0bf,2026-11-20 15:02,run_202611201500,Где выставка (ТГ),C,ht
 
 <a href=""https://www.instagram.com/p/DewI9X-oYS0/?vrfl=MXRoaTliZWlobmI0ZA%3D%3D"">Подать заявку</a>
 
-#выставка #международный",,,,,card,data/covers/ocf476f0bf.jpg,an abstract frosted glass cityscape with chrome accents,,,,
+#выставка #международный",,,,,card,data/covers/ocf476f0bf.jpg,an abstract frosted glass cityscape with chrome accents,,,,,,,,,,,,,,,,,,,,,,,
 oc2da23890,2026-11-20 15:02,run_202611201500,Опен Коллс (opencalls.ru),C,https://opencalls.ru/promo,Художник года,Open Calls,премия,2026-12-10,,42.000 рублей,не указано,любая,на_модерации,,,"<b>Премия Художник года 2026</b>
 
 Дедлайн: 10 декабря
@@ -489,7 +489,7 @@ oc2da23890,2026-11-20 15:02,run_202611201500,Опен Коллс (opencalls.ru),
 
 <a href=""https://opencalls.ru/promo"">Подать заявку</a>
 
-#премия #россия",,,,,card,data/covers/oc2da23890.jpg,a frosted glass artist's palette with chrome paintbrushes,,,,
+#премия #россия",,,,,card,data/covers/oc2da23890.jpg,a frosted glass artist's palette with chrome paintbrushes,,,,,,,,,,,,,,,,,,,,,,,
 oc7ac9516e,2026-11-20 15:02,run_202611201500,Артнаграда (ТГ),C,https://art-ostozhenka.ru/konkurs,"Выставка-конкурс ""Остоженка: вчера сегодня, завтра""",,конкурс,2026-12-10,бесплатно,призовой фонд 200 000 ₽,да,"графдизайн, иллюстрация, любая",опубликовано,,,"<b>Выставка-конкурс &quot;Остоженка: вчера, сегодня, завтра&quot;</b>
 
 Дедлайн: 10 декабря
@@ -503,19 +503,19 @@ oc7ac9516e,2026-11-20 15:02,run_202611201500,Артнаграда (ТГ),C,https
 
 <a href=""https://art-ostozhenka.ru/konkurs"">Подать заявку</a>
 
-#конкурс #графдизайн #иллюстрация #россия",2026-11-20 15:06,2026-11-20 15:06,16,https://t.me/opencall_design/16,card,data/covers/oc7ac9516e.jpg,a frosted glass art easel with a chrome frame holding a painting,,,,
-oc8759d118,2026-11-21 07:01,run_202611210700,competitions.archi: design,B,https://competitions.archi/competition/figures-of-architecture/,Figures of Architecture,,конкурс,2026-11-22,,,не указано,архитектура_интерьер,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,
-oc2898b48f,2026-11-21 07:01,run_202611210700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/LQ3FwVMuVdVpfic9MhDs5,Call for Experimental Theatre and Performing Arts Projects,Festival Opera Prima,опенколл на выставку,2026-11-22,FREE,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,
-ocb58febcc,2026-11-21 07:01,run_202611210700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/Pp5iwNmnjJME6gN5hH2eh,"Real Estate, Writing, & Biographies - Commissioned Writing",Point Pleasant Publishing,премия,2026-11-22,FREE,,не указано,любая,отбраковано_авто,не про дизайн,,,,,,,,,,,,,
-ocfbaf1156,2026-11-21 07:01,run_202611210700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/OEtEK3NJvQY-viweg8CkH,Boutographies Open Call 2027,Les Boutographies,опенколл на выставку,2026-11-22,Yes,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,
-oc4e2f8734,2026-11-21 07:01,run_202611210700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/hFNtAGBNMKTT46RHphiy8,Nyc4pa Call for Entry Architecture,New York Center for Photographic Art,опенколл на выставку,2026-11-22,Yes,,не указано,архитектура_интерьер,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,
-oca3ac8bfb,2026-11-21 07:01,run_202611210700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/VtyrwFAkkUq6YRU2JnGlO,Re:Paris Prize,Van Alen Institute,грант,2026-11-23,FREE,,не указано,архитектура_интерьер,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,
-oce8ec6c77,2026-11-21 07:01,run_202611210700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/maGuHF7be6AA4A24QeP73,Juried Exhibition: What Remains,Susquehanna Art Museum,опенколл на выставку,2026-11-23,Yes,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,
-oca3f31495,2026-11-21 07:01,run_202611210700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/Nb5BMBHS4slIlNqbD2Rop,Art in Manufacturing Open Call,Festival of Making,резиденция,2026-11-23,FREE,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,
-oceecefa28,2026-11-21 07:01,run_202611210700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/uSdT8tsZUnEm9dk--UjDJ,World Sports Photography Awards 2027,World Sports Photography Awards,грант,2026-11-23,FREE,,не указано,фото,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,
-occ210b2d,2026-11-21 07:01,run_202611210700,Карьера The Blueprint (ТГ),C,https://theblueprint.ru/l/tZpkx3z,Институт музыкальных инициатив (ИМИ) ищет редактора-новостника,Институт музыкальных инициатив (ИМИ),тендер,,,,да,любая,отбраковано_авто,не про дизайн,,,,,,,,,,,,,
-oc7ad12cd3,2026-11-21 07:01,run_202611210700,Карьера The Blueprint (ТГ),C,https://theblueprint.ru/l/18iR2kO,Мегафон ищет дизайнера презентаций,Мегафон,тендер,,,,да,графдизайн,отбраковано_авто,нет дедлайна,,,,,,,,,,,,,
-oce417dd,2026-11-21 07:01,run_202611210700,Карьера The Blueprint (ТГ),C,https://theblueprint.ru/l/SY5jdOC,Музей Транспорта Москвы ищет специалиста по интернет-маркетингу,Музей Транспорта Москвы,тендер,,,,да,любая,отбраковано_авто,не про дизайн,,,,,,,,,,,,,
+#конкурс #графдизайн #иллюстрация #россия",2026-11-20 15:06,2026-11-20 15:06,16,https://t.me/opencall_design/16,card,data/covers/oc7ac9516e.jpg,a frosted glass art easel with a chrome frame holding a painting,,,,,,,,,,,,,,,,,,,,,,,
+oc8759d118,2026-11-21 07:01,run_202611210700,competitions.archi: design,B,https://competitions.archi/competition/figures-of-architecture/,Figures of Architecture,,конкурс,2026-11-22,,,не указано,архитектура_интерьер,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oc2898b48f,2026-11-21 07:01,run_202611210700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/LQ3FwVMuVdVpfic9MhDs5,Call for Experimental Theatre and Performing Arts Projects,Festival Opera Prima,опенколл на выставку,2026-11-22,FREE,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+ocb58febcc,2026-11-21 07:01,run_202611210700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/Pp5iwNmnjJME6gN5hH2eh,"Real Estate, Writing, & Biographies - Commissioned Writing",Point Pleasant Publishing,премия,2026-11-22,FREE,,не указано,любая,отбраковано_авто,не про дизайн,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+ocfbaf1156,2026-11-21 07:01,run_202611210700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/OEtEK3NJvQY-viweg8CkH,Boutographies Open Call 2027,Les Boutographies,опенколл на выставку,2026-11-22,Yes,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oc4e2f8734,2026-11-21 07:01,run_202611210700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/hFNtAGBNMKTT46RHphiy8,Nyc4pa Call for Entry Architecture,New York Center for Photographic Art,опенколл на выставку,2026-11-22,Yes,,не указано,архитектура_интерьер,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oca3ac8bfb,2026-11-21 07:01,run_202611210700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/VtyrwFAkkUq6YRU2JnGlO,Re:Paris Prize,Van Alen Institute,грант,2026-11-23,FREE,,не указано,архитектура_интерьер,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oce8ec6c77,2026-11-21 07:01,run_202611210700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/maGuHF7be6AA4A24QeP73,Juried Exhibition: What Remains,Susquehanna Art Museum,опенколл на выставку,2026-11-23,Yes,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oca3f31495,2026-11-21 07:01,run_202611210700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/Nb5BMBHS4slIlNqbD2Rop,Art in Manufacturing Open Call,Festival of Making,резиденция,2026-11-23,FREE,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oceecefa28,2026-11-21 07:01,run_202611210700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/uSdT8tsZUnEm9dk--UjDJ,World Sports Photography Awards 2027,World Sports Photography Awards,грант,2026-11-23,FREE,,не указано,фото,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+occ210b2d,2026-11-21 07:01,run_202611210700,Карьера The Blueprint (ТГ),C,https://theblueprint.ru/l/tZpkx3z,Институт музыкальных инициатив (ИМИ) ищет редактора-новостника,Институт музыкальных инициатив (ИМИ),тендер,,,,да,любая,отбраковано_авто,не про дизайн,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oc7ad12cd3,2026-11-21 07:01,run_202611210700,Карьера The Blueprint (ТГ),C,https://theblueprint.ru/l/18iR2kO,Мегафон ищет дизайнера презентаций,Мегафон,тендер,,,,да,графдизайн,отбраковано_авто,нет дедлайна,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oce417dd,2026-11-21 07:01,run_202611210700,Карьера The Blueprint (ТГ),C,https://theblueprint.ru/l/SY5jdOC,Музей Транспорта Москвы ищет специалиста по интернет-маркетингу,Музей Транспорта Москвы,тендер,,,,да,любая,отбраковано_авто,не про дизайн,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 oce3d64a8d,2026-11-21 07:01,run_202611210700,Где выставка (ТГ),C,https://mishakepkin.ru/contest,Конкурс уличной фотографии: Все на улицу II (Москва),,конкурс,2026-12-01,"1 фотография бесплатно, от 2 до 5 фотографий – 500 ₽","Камеры, плёнка, мастер-классы, сертификаты",да,фото,опубликовано,,"расхождения: fee и prize в агрегаторе не указаны, rf_access не указан","<b>Конкурс уличной фотографии Все на улицу II в Москве</b>
 
 Дедлайн: 1 декабря
@@ -529,7 +529,7 @@ oce3d64a8d,2026-11-21 07:01,run_202611210700,Где выставка (ТГ),C,ht
 
 <a href=""https://mishakepkin.ru/contest"">Подать заявку</a>
 
-#конкурс #фото #россия",2026-11-21 10:24,2026-11-21 10:24,17,https://t.me/opencall_design/17,card,data/covers/oce3d64a8d.jpg,a frosted glass vintage camera with chrome details and film rolls,,,,
+#конкурс #фото #россия",2026-11-21 10:24,2026-11-21 10:24,17,https://t.me/opencall_design/17,card,data/covers/oce3d64a8d.jpg,a frosted glass vintage camera with chrome details and film rolls,,,,,,,,,,,,,,,,,,,,,,,
 ocaf31937a,2026-11-21 07:01,run_202611210700,Где выставка (ТГ),C,https://radiancecca.com/open_call_2027,"Исследовательская резиденция ЦСИ Сияние для кураторов, исследователей и архитекторов (Апатиты)",ЦСИ Сияние,резиденция,2026-12-11,,,не указано,"архитектура_интерьер, искусство, любая",опубликовано,,,"<b>Исследовательская резиденция ЦСИ Сияние для кураторов, исследователей и архитекторов в Апатитах</b>
 
 Дедлайн: 11 декабря
@@ -544,7 +544,7 @@ ocaf31937a,2026-11-21 07:01,run_202611210700,Где выставка (ТГ),C,ht
 
 <a href=""https://radiancecca.com/open_call_2027"">Подать заявку</a>
 
-#резиденция #архитектура_интерьер #искусство #международный",2026-11-21 10:24,2026-11-21 10:24,18,https://t.me/opencall_design/18,card,data/covers/ocaf31937a.jpg,a frosted glass architectural model with chrome accents,,,,
+#резиденция #архитектура_интерьер #искусство #международный",2026-11-21 10:24,2026-11-21 10:24,18,https://t.me/opencall_design/18,card,data/covers/ocaf31937a.jpg,a frosted glass architectural model with chrome accents,,,,,,,,,,,,,,,,,,,,,,,
 oc85cceaa,2026-11-21 07:01,run_202611210700,Рисунок и дизайн (ТГ),C,https://ges-2.org/art-residency-programme-2027-open-call,Опен-колл на участие в Программе резиденций «ГЭС-2»,"ЧУК ""Музей ""Виктория-Искусство Быть Современным""",резиденция,2026-12-13,бесплатно,"гонорар, оплата транспортных расходов, проживание, финансовая поддержка проекта",да,"иллюстрация, графдизайн, мода",опубликовано,,,"<b>Программа художественных резиденций «ГЭС-2» 2027</b>
 
 Дедлайн: 13 декабря
@@ -559,7 +559,7 @@ oc85cceaa,2026-11-21 07:01,run_202611210700,Рисунок и дизайн (ТГ
 
 <a href=""https://ges-2.org/art-residency-programme-2027-open-call"">Подать заявку</a>
 
-#резиденция #иллюстрация #графдизайн #мода #международный",2026-11-29 11:05,2026-11-29 11:05,61,https://t.me/opencall_design/61,card,data/covers/oc85cceaa.jpg,a frosted glass artist's studio model with chrome architectural elements,,,,
+#резиденция #иллюстрация #графдизайн #мода #международный",2026-11-29 11:05,2026-11-29 11:05,61,https://t.me/opencall_design/61,card,data/covers/oc85cceaa.jpg,a frosted glass artist's studio model with chrome architectural elements,,,,,,,,,,,,,,,,,,,,,,,
 oc2f89fac7,2026-11-21 07:01,run_202611210700,Где выставка (ТГ),C,https://argusphotocontest.ru/about,АРГУС-2026: Фотография среди искусств,,конкурс,2026-12-25,,,да,"фото, искусство, любая",опубликовано,,"расхождения: rf_access: агрегатор - не указано, на странице - да","<b>АРГУС-2026: Фотоконкурс о фотографии среди искусств</b>
 
 Дедлайн: 25 декабря
@@ -573,7 +573,7 @@ oc2f89fac7,2026-11-21 07:01,run_202611210700,Где выставка (ТГ),C,ht
 
 <a href=""https://argusphotocontest.ru/about"">Подать заявку</a>
 
-#конкурс #фото #искусство #россия",2026-11-28 13:51,2026-11-28 13:51,57,https://t.me/opencall_design/57,card,data/covers/oc2f89fac7.jpg,a frosted glass camera lens with chrome details and artistic light reflections,,,,
+#конкурс #фото #искусство #россия",2026-11-28 13:51,2026-11-28 13:51,57,https://t.me/opencall_design/57,card,data/covers/oc2f89fac7.jpg,a frosted glass camera lens with chrome details and artistic light reflections,,,,,,,,,,,,,,,,,,,,,,,
 ocac9c4f28,2026-11-21 07:01,run_202611210700,Где выставка (ТГ),C,https://www.instagram.com/p/Dfw8GNaEfIn/?img_index=1,"Open call для цифровых художников: Что за дверью? (Клуб «Культура», Москва)",Клуб «Культура»,опенколл на выставку,2026-12-25,,,не указано,любая,опубликовано,,"расхождения: нет информации на странице организатора, данные из агрегатора не подтверждены","<b>Open call для цифровых художников: Что за дверью? (Клуб «Культура», Москва)</b>
 
 Дедлайн: 25 декабря
@@ -588,7 +588,7 @@ ocac9c4f28,2026-11-21 07:01,run_202611210700,Где выставка (ТГ),C,ht
 
 <a href=""https://www.instagram.com/p/Dfw8GNaEfIn/?img_index=1"">Подать заявку</a>
 
-#выставка #международный",2026-11-28 10:43,2026-11-28 10:43,56,https://t.me/opencall_design/56,card,data/covers/ocac9c4f28.jpg,a frosted glass door with chrome hinges and a glowing keyhole,,,,
+#выставка #международный",2026-11-28 10:43,2026-11-28 10:43,56,https://t.me/opencall_design/56,card,data/covers/ocac9c4f28.jpg,a frosted glass door with chrome hinges and a glowing keyhole,,,,,,,,,,,,,,,,,,,,,,,
 ocb7c61e48,2026-11-21 07:01,run_202611210700,Артнаграда (ТГ),C,http://konkurs-vp.ru/,Конкурс на разработку территориального бренда Верхней Пышмы,,конкурс,2026-12-29,бесплатное участие,"денежный призовой фонд, включая 400.000 рублей за I место",да,"графдизайн, промдизайн",опубликовано,,,"<b>Конкурс на разработку территориального бренда Верхней Пышмы</b>
 
 Дедлайн: 29 декабря
@@ -602,7 +602,7 @@ ocb7c61e48,2026-11-21 07:01,run_202611210700,Артнаграда (ТГ),C,http:
 
 <a href=""http://konkurs-vp.ru/"">Подать заявку</a>
 
-#конкурс #графдизайн #промдизайн #россия",2026-11-21 13:57,2026-11-21 13:57,19,https://t.me/opencall_design/19,card,data/covers/ocb7c61e48.jpg,a frosted glass city emblem with chrome industrial elements,,,,
+#конкурс #графдизайн #промдизайн #россия",2026-11-21 13:57,2026-11-21 13:57,19,https://t.me/opencall_design/19,card,data/covers/ocb7c61e48.jpg,a frosted glass city emblem with chrome industrial elements,,,,,,,,,,,,,,,,,,,,,,,
 oc7606b7f3,2026-11-21 07:01,run_202611210700,Где выставка (ТГ),C,https://intervalsfest.com/open-call,INTERVALS 2027 (Нижний Новгород),,конкурс,2027-01-10,,"гонорары до 200 000 рублей, оплата проезда и проживания, аккредитация",не указано,"мода, мода, любая",опубликовано,,,"<b>INTERVALS 2027: конкурс мультимедийного искусства в Нижнем Новгороде</b>
 
 Дедлайн: 10 января 2027
@@ -616,7 +616,7 @@ oc7606b7f3,2026-11-21 07:01,run_202611210700,Где выставка (ТГ),C,ht
 
 <a href=""https://intervalsfest.com/open-call"">Подать заявку</a>
 
-#конкурс #мода #мода #международный",2026-11-28 10:42,2026-11-28 10:42,55,https://t.me/opencall_design/55,card,data/covers/oc7606b7f3.jpg,a frosted glass multimedia installation with chrome digital elements,,,,
+#конкурс #мода #мода #международный",2026-11-28 10:42,2026-11-28 10:42,55,https://t.me/opencall_design/55,card,data/covers/oc7606b7f3.jpg,a frosted glass multimedia installation with chrome digital elements,,,,,,,,,,,,,,,,,,,,,,,
 oc1e120fcb,2026-11-21 07:01,run_202611210700,Опен Коллс (opencalls.ru),C,https://opencalls.ru/2026,Творческий 2026-й,Open Calls,премия,2026-12-10,от 550 до 1800 рублей в зависимости от срока и количества работ,"призовой фонд 42 000 рублей, публикация в журнале «Арт-агент», онлайн-выставка, абонементы на конкурсы",да,любая,опубликовано,,"дедлайн расходится: агрегатор 2027-01-13, организатор 2026-12-10; расхождения: Дедлайн в агрегаторе 2027-01-13, на странице 2026-12-10; взнос и призы указаны на странице, в агрегаторе пусто; доступность для РФ уточнена на странице; платное участие: проверь, не конкурс ли ради взноса","<b>Премия «Творческий 2026-й» для художников и фотохудожников</b>
 
 Дедлайн: 10 декабря
@@ -631,7 +631,7 @@ oc1e120fcb,2026-11-21 07:01,run_202611210700,Опен Коллс (opencalls.ru),
 
 <a href=""https://opencalls.ru/2026"">Подать заявку</a>
 
-#премия #россия",2026-11-21 19:08,2026-11-21 19:08,24,https://t.me/opencall_design/24,card,data/covers/oc1e120fcb.jpg,a frosted glass horse statuette with chrome accents,,,,
+#премия #россия",2026-11-21 19:08,2026-11-21 19:08,24,https://t.me/opencall_design/24,card,data/covers/oc1e120fcb.jpg,a frosted glass horse statuette with chrome accents,,,,,,,,,,,,,,,,,,,,,,,
 oc7a05b909,2026-11-21 07:01,run_202611210700,Опен Коллс (opencalls.ru),C,https://opencalls.ru/symbol27,Сила символа (2027),Open Calls,конкурс,2027-01-13,1200-1800 рублей (в зависимости от срока и количества работ),"30.000, 20.000 рублей и публикации",да,любая,опубликовано,,"расхождения: Взнос указан на странице, в агрегаторе пусто; доступ для РФ подтвержден; призы детализированы на странице; платное участие: проверь, не конкурс ли ради взноса","<b>Сила символа (2027): конкурс метафорического искусства</b>
 
 Дедлайн: 13 января 2027
@@ -646,7 +646,7 @@ oc7a05b909,2026-11-21 07:01,run_202611210700,Опен Коллс (opencalls.ru),
 
 <a href=""https://opencalls.ru/symbol27"">Подать заявку</a>
 
-#конкурс #россия",2026-11-21 19:07,2026-11-21 19:07,22,https://t.me/opencall_design/22,card,data/covers/oc7a05b909.jpg,an abstract glass symbol sculpture with frosted and chrome elements,,,,
+#конкурс #россия",2026-11-21 19:07,2026-11-21 19:07,22,https://t.me/opencall_design/22,card,data/covers/oc7a05b909.jpg,an abstract glass symbol sculpture with frosted and chrome elements,,,,,,,,,,,,,,,,,,,,,,,
 oc5a9e57d8,2026-11-21 07:01,run_202611210700,Где выставка (ТГ),C,https://t.me/mcsi_ul/2042,Kонкурс выставочных проектов МЦСИ — 2027 (Ульяновск),Молодёжный центр современного искусства,конкурс,2027-01-15,,,не указано,любая,опубликовано,,,"<b>Конкурс выставочных проектов МЦСИ: 2027 (Ульяновск)</b>
 
 Дедлайн: 15 января 2027
@@ -661,11 +661,11 @@ oc5a9e57d8,2026-11-21 07:01,run_202611210700,Где выставка (ТГ),C,ht
 
 <a href=""https://t.me/mcsi_ul/2042"">Подать заявку</a>
 
-#конкурс #международный",2026-11-27 09:50,2026-11-27 09:50,50,https://t.me/opencall_design/50,card,data/covers/oc5a9e57d8.jpg,a frosted glass exhibition stand with chrome structural elements,,,,
-oca9e34990,2026-11-21 15:01,run_202611211500,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/FRCIypO5wtLTeWXIrokwt,Nicosia Monastery of Arts Residency 2027,MON-ART,резиденция,2026-11-23,FREE,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,
-oceb035b8b,2026-11-21 15:01,run_202611211500,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/81I9L4vLaPX03rT8FU_L9,Community Art Grants,Lower Adirondack Regional Arts Council,грант,2026-11-23,FREE,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,
-oc10b98a96,2026-11-21 15:01,run_202611211500,Карьера The Blueprint (ТГ),C,https://theblueprint.ru/l/UAX72eh,Альфа-Банк ищет стажера в управление стратегии развития клиентской базы,Альфа-Банк,стажировка,,,,не указано,любая,отбраковано_авто,не про дизайн,,,,,,,,,,,,,
-oc53607576,2026-11-21 15:01,run_202611211500,Карьера The Blueprint (ТГ),C,https://theblueprint.ru/l/dAsjPIp,O'stin ищет дизайнера одежды,O'stin,тендер,,,,не указано,"графдизайн, мода",отбраковано_авто,нет дедлайна,,,,,,,,,,,,,
+#конкурс #международный",2026-11-27 09:50,2026-11-27 09:50,50,https://t.me/opencall_design/50,card,data/covers/oc5a9e57d8.jpg,a frosted glass exhibition stand with chrome structural elements,,,,,,,,,,,,,,,,,,,,,,,
+oca9e34990,2026-11-21 15:01,run_202611211500,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/FRCIypO5wtLTeWXIrokwt,Nicosia Monastery of Arts Residency 2027,MON-ART,резиденция,2026-11-23,FREE,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oceb035b8b,2026-11-21 15:01,run_202611211500,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/81I9L4vLaPX03rT8FU_L9,Community Art Grants,Lower Adirondack Regional Arts Council,грант,2026-11-23,FREE,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oc10b98a96,2026-11-21 15:01,run_202611211500,Карьера The Blueprint (ТГ),C,https://theblueprint.ru/l/UAX72eh,Альфа-Банк ищет стажера в управление стратегии развития клиентской базы,Альфа-Банк,стажировка,,,,не указано,любая,отбраковано_авто,не про дизайн,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oc53607576,2026-11-21 15:01,run_202611211500,Карьера The Blueprint (ТГ),C,https://theblueprint.ru/l/dAsjPIp,O'stin ищет дизайнера одежды,O'stin,тендер,,,,не указано,"графдизайн, мода",отбраковано_авто,нет дедлайна,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 oc220856ff,2026-11-21 15:01,run_202611211500,Где выставка (ТГ),C,https://openklub.ru/events/1b9165c0-10ad-3fab-b9d0-43a4924d56e6,"Групповая выставка “Хрупкий век” (Галерея Открытый клуб, Москва)",Галерея Открытый клуб,опенколл на выставку,2027-02-28,,,не указано,любая,опубликовано,,,"<b>Групповая выставка «Хрупкий век» в Галерее Открытый клуб, Москва</b>
 
 Дедлайн: 28 февраля 2027
@@ -680,7 +680,7 @@ oc220856ff,2026-11-21 15:01,run_202611211500,Где выставка (ТГ),C,ht
 
 <a href=""https://openklub.ru/events/1b9165c0-10ad-3fab-b9d0-43a4924d56e6"">Подать заявку</a>
 
-#выставка #россия",2026-11-21 19:08,2026-11-21 19:08,23,https://t.me/opencall_design/23,card,data/covers/oc220856ff.jpg,a frosted glass fragile hourglass with chrome frame,,,,
+#выставка #россия",2026-11-21 19:08,2026-11-21 19:08,23,https://t.me/opencall_design/23,card,data/covers/oc220856ff.jpg,a frosted glass fragile hourglass with chrome frame,,,,,,,,,,,,,,,,,,,,,,,
 occ5323e01,2026-11-21 15:01,run_202611211500,competitions.archi: design,B,https://competitions.archi/competition/best-thesis-award-2026-architecture-global-excellence-recognition/,Best Thesis Award 2026: Architecture — Global Excellence Recognition,,конкурс,2026-11-25,10% скидка с купоном NF7FJ8N9,"признание, медийное освещение, сертификат",не указано,архитектура_интерьер,опубликовано,,"расхождения: В агрегаторе не указаны дедлайн, взнос и призы, на странице они есть; платное участие: проверь, не конкурс ли ради взноса","<b>Best Thesis Award 2026: Architecture: международное признание выпускных проектов</b>
 
 Дедлайн: 25 ноября
@@ -694,7 +694,7 @@ occ5323e01,2026-11-21 15:01,run_202611211500,competitions.archi: design,B,https:
 
 <a href=""https://competitions.archi/competition/best-thesis-award-2026-architecture-global-excellence-recognition/"">Подать заявку</a>
 
-#конкурс #архитектура_интерьер #международный",2026-11-28 19:07,2026-11-28 19:07,59,https://t.me/opencall_design/59,card,data/covers/occ5323e01.jpg,a frosted glass architectural model on a chrome base,,,,
+#конкурс #архитектура_интерьер #международный",2026-11-28 19:07,2026-11-28 19:07,59,https://t.me/opencall_design/59,card,data/covers/occ5323e01.jpg,a frosted glass architectural model on a chrome base,,,,,,,,,,,,,,,,,,,,,,,
 ocef5fea79,2026-11-21 15:01,run_202611211500,On the Move: open calls,B,https://on-the-move.org/news/idensitatcentro-huarte-transversal-aesthetics-2027-research-and-production-residencies-spain,IDENSITAT/Centro Huarte: Transversal Aesthetics 2027 Research and Production Residencies (Spain),IDENSITAT/Centro Huarte,резиденция,2026-11-30,бесплатно,2500 EUR + до 1500 EUR на производство + проживание + до 400 EUR на транспорт,не указано,любая,опубликовано,,"расхождения: В агрегаторе не указаны дедлайн, взнос и призы; на странице организатора взнос отсутствует, призы и дедлайн указаны","<b>Резиденции IDENSITAT/Centro Huarte: Transversal Aesthetics 2027 в Испании</b>
 
 Дедлайн: 30 ноября
@@ -709,7 +709,7 @@ ocef5fea79,2026-11-21 15:01,run_202611211500,On the Move: open calls,B,https://o
 
 <a href=""https://on-the-move.org/news/idensitatcentro-huarte-transversal-aesthetics-2027-research-and-production-residencies-spain"">Подать заявку</a>
 
-#резиденция #международный",2026-11-27 09:50,2026-11-27 09:50,49,https://t.me/opencall_design/49,card,data/covers/ocef5fea79.jpg,a frosted glass river flowing through a chrome urban landscape sculpture,,,,
+#резиденция #международный",2026-11-27 09:50,2026-11-27 09:50,49,https://t.me/opencall_design/49,card,data/covers/ocef5fea79.jpg,a frosted glass river flowing through a chrome urban landscape sculpture,,,,,,,,,,,,,,,,,,,,,,,
 oc6df8828,2026-11-21 15:01,run_202611211500,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/4zMqvLrPgJQcfxDCEIPid,The Publication Award in Contemporary Architecture,MIT Museum,грант,2026-11-30,FREE,"$10,000 production subsidy plus $5,000 author grant",не указано,архитектура_интерьер,опубликовано,,расхождения: prize отсутствует в агрегаторе,"<b>The Publication Award in Contemporary Architecture от MIT Museum</b>
 
 Дедлайн: 30 ноября
@@ -724,7 +724,7 @@ oc6df8828,2026-11-21 15:01,run_202611211500,ArtConnect: opportunities,C,https://
 
 <a href=""https://www.artconnect.com/opportunity/4zMqvLrPgJQcfxDCEIPid"">Подать заявку</a>
 
-#грант #архитектура_интерьер #международный",2026-11-23 13:58,2026-11-23 13:58,29,https://t.me/opencall_design/29,card,data/covers/oc6df8828.jpg,a frosted glass architectural book with chrome edges and spine,,,,
+#грант #архитектура_интерьер #международный",2026-11-23 13:58,2026-11-23 13:58,29,https://t.me/opencall_design/29,card,data/covers/oc6df8828.jpg,a frosted glass architectural book with chrome edges and spine,,,,,,,,,,,,,,,,,,,,,,,
 oc4d04e4bc,2026-11-21 15:01,run_202611211500,On the Move: open calls,B,https://on-the-move.org/news/eon-stiftung-mensch-maschine-visit-residency-programme-2027-germany-poland,"E.ON Stiftung: Mensch Maschine VISIT Residency Programme 2027 (Germany, Poland)",E.ON Stiftung,резиденция,2026-12-01,,"20,000 EUR grant",не указано,любая,опубликовано,,,"<b>Резиденция Mensch Maschine VISIT 2027 (Германия, Польша) от E.ON Stiftung</b>
 
 Дедлайн: 1 декабря
@@ -739,7 +739,7 @@ oc4d04e4bc,2026-11-21 15:01,run_202611211500,On the Move: open calls,B,https://o
 
 <a href=""https://on-the-move.org/news/eon-stiftung-mensch-maschine-visit-residency-programme-2027-germany-poland"">Подать заявку</a>
 
-#резиденция #международный",2026-11-22 11:04,2026-11-22 11:04,25,https://t.me/opencall_design/25,card,data/covers/oc4d04e4bc.jpg,a frosted glass mechanical human figure with chrome energy circuits,,,,
+#резиденция #международный",2026-11-22 11:04,2026-11-22 11:04,25,https://t.me/opencall_design/25,card,data/covers/oc4d04e4bc.jpg,a frosted glass mechanical human figure with chrome energy circuits,,,,,,,,,,,,,,,,,,,,,,,
 occ626112c,2026-11-21 15:01,run_202611211500,TransArtists: deadlines,B,https://transartists.org/en/air/adirondack-experience,Adirondack Experience,ADKX,резиденция,2026-12-11,,$5000 plus up to $500 travel and $250 materials allowance,не указано,любая,опубликовано,,,"<b>Резиденция Adirondack Experience для художников</b>
 
 Дедлайн: 11 декабря
@@ -754,7 +754,7 @@ occ626112c,2026-11-21 15:01,run_202611211500,TransArtists: deadlines,B,https://t
 
 <a href=""https://transartists.org/en/air/adirondack-experience"">Подать заявку</a>
 
-#резиденция #международный",2026-11-22 11:05,2026-11-22 11:05,26,https://t.me/opencall_design/26,card,data/covers/occ626112c.jpg,a frosted glass artist's studio with chrome tools and art supplies,,,,
+#резиденция #международный",2026-11-22 11:05,2026-11-22 11:05,26,https://t.me/opencall_design/26,card,data/covers/occ626112c.jpg,a frosted glass artist's studio with chrome tools and art supplies,,,,,,,,,,,,,,,,,,,,,,,
 oc62b245f9,2026-11-21 15:01,run_202611211500,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/DeQpfaItIifq5nmFXTg-0,International Short Film Competition,Sony Future Filmmaker Awards,опенколл на выставку,2026-12-15,FREE,не указано,не указано,любая,опубликовано,,,"<b>Международный конкурс короткометражных фильмов Sony Future Filmmaker Awards</b>
 
 Дедлайн: 15 декабря
@@ -769,11 +769,11 @@ oc62b245f9,2026-11-21 15:01,run_202611211500,ArtConnect: opportunities,C,https:/
 
 <a href=""https://www.artconnect.com/opportunity/DeQpfaItIifq5nmFXTg-0"">Подать заявку</a>
 
-#выставка #международный",2026-11-22 11:05,2026-11-22 11:05,27,https://t.me/opencall_design/27,card,data/covers/oc62b245f9.jpg,a frosted glass film reel with chrome highlights and matte glass filmstrip,,,,
-oc12fc037a,2026-11-22 07:01,run_202611220700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/O4YXpsBgBlJxXTuSOJjKm,Artist Support Program 2027,Jack Straw Cultural Center,резиденция,2026-11-25,FREE,,нет,любая,отбраковано_авто,недоступно из России,,,,,,,,,,,,,
-oc2dc66ea,2026-11-22 07:01,run_202611220700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/cUPP6wVqpHs87ugRbZMAW,Exhibition Projects and Curatorial Research Trips,Fluxus Art Projects,грант,2026-11-25,FREE,,нет,любая,отбраковано_авто,недоступно из России,,,,,,,,,,,,,
-ocf28b49e7,2026-11-22 07:01,run_202611220700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/W0Onv8HouktW7A_xpmpJy,Designer Now 2027: The International Exhibition at CICA,CICA Museum,опенколл на выставку,2026-11-25,Yes,,нет,"графдизайн, иллюстрация, промдизайн",отбраковано_авто,недоступно из России,,,,,,,,,,,,,
-oc5d6d9cc0,2026-11-22 07:01,run_202611220700,Рисунок и дизайн (ТГ),C,https://www.manikha-obrazy.ru/,Конкурс графического дизайна «Маниха. Образы 1.0»,организаторы конкурса «Маниха. Образы 1.0»,конкурс,2026-11-13,бесплатно,"именные сертификаты участникам, дипломы финалистам и победителям",да,"графдизайн, иллюстрация, упаковка",отбраковано_авто,дедлайн прошёл,,,,,,,,,,,,,
+#выставка #международный",2026-11-22 11:05,2026-11-22 11:05,27,https://t.me/opencall_design/27,card,data/covers/oc62b245f9.jpg,a frosted glass film reel with chrome highlights and matte glass filmstrip,,,,,,,,,,,,,,,,,,,,,,,
+oc12fc037a,2026-11-22 07:01,run_202611220700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/O4YXpsBgBlJxXTuSOJjKm,Artist Support Program 2027,Jack Straw Cultural Center,резиденция,2026-11-25,FREE,,нет,любая,отбраковано_авто,недоступно из России,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oc2dc66ea,2026-11-22 07:01,run_202611220700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/cUPP6wVqpHs87ugRbZMAW,Exhibition Projects and Curatorial Research Trips,Fluxus Art Projects,грант,2026-11-25,FREE,,нет,любая,отбраковано_авто,недоступно из России,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+ocf28b49e7,2026-11-22 07:01,run_202611220700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/W0Onv8HouktW7A_xpmpJy,Designer Now 2027: The International Exhibition at CICA,CICA Museum,опенколл на выставку,2026-11-25,Yes,,нет,"графдизайн, иллюстрация, промдизайн",отбраковано_авто,недоступно из России,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oc5d6d9cc0,2026-11-22 07:01,run_202611220700,Рисунок и дизайн (ТГ),C,https://www.manikha-obrazy.ru/,Конкурс графического дизайна «Маниха. Образы 1.0»,организаторы конкурса «Маниха. Образы 1.0»,конкурс,2026-11-13,бесплатно,"именные сертификаты участникам, дипломы финалистам и победителям",да,"графдизайн, иллюстрация, упаковка",отбраковано_авто,дедлайн прошёл,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 oc51579e4f,2026-11-22 15:01,run_202611221500,Артнаграда (ТГ),C,https://opencalls.ru/animals27,"""Анималистика: это любовь"" (2027)",,конкурс,2027-02-15,"платно, от 550 до 1700 рублей в зависимости от срока и количества работ","денежные награды (35000 рублей), публикация в журнале «Арт-Агент», персональная выставка в «Галеристе»",да,"иллюстрация, графдизайн, любая",опубликовано,,"расхождения: Взнос указан как бесплатный в агрегаторе, на странице организатора — платный с разными тарифами.; платное участие: проверь, не конкурс ли ради взноса","<b>Конкурс «Анималистика: это любовь» (2027)</b>
 
 Дедлайн: 15 февраля 2027
@@ -787,14 +787,14 @@ oc51579e4f,2026-11-22 15:01,run_202611221500,Артнаграда (ТГ),C,https
 
 <a href=""https://opencalls.ru/animals27"">Подать заявку</a>
 
-#конкурс #иллюстрация #графдизайн #россия",2026-11-22 15:03,2026-11-22 15:03,28,https://t.me/opencall_design/28,card,data/covers/oc51579e4f.jpg,a frosted glass animal figurine on a chrome pedestal,,,,
-oc8feaf2b4,2026-11-23 07:02,run_202611230700,competitions.archi: design,B,https://competitions.archi/competition/best-thesis-award-2026-planning-future-cities-urbanism/,Best Thesis Award 2026: Planning – Future Cities & Urbanism,,конкурс,2026-11-25,,,не указано,архитектура_интерьер,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,
-oc39bee6f3,2026-11-23 07:02,run_202611230700,competitions.archi: design,B,https://competitions.archi/competition/un-design-award-2/,un Design Award,,конкурс,2026-11-25,,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,
-occb9c4745,2026-11-23 07:02,run_202611230700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/H4v9GemJ-3GQ0jpd41ZLT,Experimental Art is Not Meant to be Popular (Article),Point Pleasant Publishing,премия,2026-11-25,FREE,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,
-oc753262bc,2026-11-23 07:02,run_202611230700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/o8Byy0GJ0EvVaS6p0NPNo,Private Writing Lessons,Point Pleasant Publishing,премия,2026-11-25,Yes,,не указано,любая,отбраковано_авто,не про дизайн,,,,,,,,,,,,,
-oced35e4d0,2026-11-23 07:02,run_202611230700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/B8gugdYD80RmcZGOgMf33,Experimental Visual Art for Hardcover Book Editions & Online,Point Pleasant Publishing,опенколл на выставку,2026-11-25,FREE,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,
-oc50ffc642,2026-11-23 15:02,run_202611231500,Карьера The Blueprint (ТГ),C,https://theblueprint.ru/l/cqESvP2,Медиа-менеджер (ТВ / Offline Media) в Lamoda,Lamoda,другое,,,,да,любая,отбраковано_авто,не про дизайн,,,,,,,,,,,,,
-occcff8066,2026-11-23 15:02,run_202611231500,Карьера The Blueprint (ТГ),C,https://theblueprint.ru/l/91mJMgc,Аналитик бизнес-процессов в бренд косметики The ACT,The ACT,другое,,,,да,любая,отбраковано_авто,не про дизайн,,,,,,,,,,,,,
+#конкурс #иллюстрация #графдизайн #россия",2026-11-22 15:03,2026-11-22 15:03,28,https://t.me/opencall_design/28,card,data/covers/oc51579e4f.jpg,a frosted glass animal figurine on a chrome pedestal,,,,,,,,,,,,,,,,,,,,,,,
+oc8feaf2b4,2026-11-23 07:02,run_202611230700,competitions.archi: design,B,https://competitions.archi/competition/best-thesis-award-2026-planning-future-cities-urbanism/,Best Thesis Award 2026: Planning – Future Cities & Urbanism,,конкурс,2026-11-25,,,не указано,архитектура_интерьер,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oc39bee6f3,2026-11-23 07:02,run_202611230700,competitions.archi: design,B,https://competitions.archi/competition/un-design-award-2/,un Design Award,,конкурс,2026-11-25,,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+occb9c4745,2026-11-23 07:02,run_202611230700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/H4v9GemJ-3GQ0jpd41ZLT,Experimental Art is Not Meant to be Popular (Article),Point Pleasant Publishing,премия,2026-11-25,FREE,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oc753262bc,2026-11-23 07:02,run_202611230700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/o8Byy0GJ0EvVaS6p0NPNo,Private Writing Lessons,Point Pleasant Publishing,премия,2026-11-25,Yes,,не указано,любая,отбраковано_авто,не про дизайн,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oced35e4d0,2026-11-23 07:02,run_202611230700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/B8gugdYD80RmcZGOgMf33,Experimental Visual Art for Hardcover Book Editions & Online,Point Pleasant Publishing,опенколл на выставку,2026-11-25,FREE,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oc50ffc642,2026-11-23 15:02,run_202611231500,Карьера The Blueprint (ТГ),C,https://theblueprint.ru/l/cqESvP2,Медиа-менеджер (ТВ / Offline Media) в Lamoda,Lamoda,другое,,,,да,любая,отбраковано_авто,не про дизайн,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+occcff8066,2026-11-23 15:02,run_202611231500,Карьера The Blueprint (ТГ),C,https://theblueprint.ru/l/91mJMgc,Аналитик бизнес-процессов в бренд косметики The ACT,The ACT,другое,,,,да,любая,отбраковано_авто,не про дизайн,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 oc9c4c87cc,2026-11-23 15:02,run_202611231500,Артнаграда (ТГ),C,https://aacademy19.com/flowing-sculpture,Перетекающая скульптура — практический курс по скульптуре и инсталляциям,Арт-академия AA19,стажировка,2026-12-19,55 000 руб.,возможность выставить работу на групповой выставке,да,"архитектура_интерьер, мода, любая",опубликовано,,"платное участие: проверь, не конкурс ли ради взноса","<b>Перетекающая скульптура: практический курс по скульптуре и инсталляциям</b>
 
 Дедлайн: 19 декабря
@@ -809,8 +809,8 @@ oc9c4c87cc,2026-11-23 15:02,run_202611231500,Артнаграда (ТГ),C,https
 
 <a href=""https://aacademy19.com/flowing-sculpture"">Подать заявку</a>
 
-#стажировка #архитектура_интерьер #мода #международный",2026-11-23 19:55,2026-11-23 19:55,30,https://t.me/opencall_design/30,card,data/covers/oc9c4c87cc.jpg,a flowing abstract sculpture made of frosted glass and chrome,,,,
-oc8f1f9619,2026-11-23 15:02,run_202611231500,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/eJGaqNLFkb8-h_KFOkA31,dm Award: Connecting Worlds,Karlsruhe UNESCO City of Media Arts,премия,2026-11-25,FREE,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,"дедлайн расходится: агрегатор 2026-11-26, организатор 2026-11-25; расхождения: deadline mismatch: aggregator 2026-11-26 vs page 2026-11-25",,,,,,,,,,,,
+#стажировка #архитектура_интерьер #мода #международный",2026-11-23 19:55,2026-11-23 19:55,30,https://t.me/opencall_design/30,card,data/covers/oc9c4c87cc.jpg,a flowing abstract sculpture made of frosted glass and chrome,,,,,,,,,,,,,,,,,,,,,,,
+oc8f1f9619,2026-11-23 15:02,run_202611231500,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/eJGaqNLFkb8-h_KFOkA31,dm Award: Connecting Worlds,Karlsruhe UNESCO City of Media Arts,премия,2026-11-25,FREE,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,"дедлайн расходится: агрегатор 2026-11-26, организатор 2026-11-25; расхождения: deadline mismatch: aggregator 2026-11-26 vs page 2026-11-25",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ocb39d5002,2026-11-23 15:02,run_202611231500,On the Move: open calls,B,https://on-the-move.org/news/mophradat-new-agents-programme-2027-practitioners-arab-world-remote-greece,"Mophradat: New Agents Programme 2027 for Practitioners from the Arab World (Remote, Greece)",Mophradat,резиденция,2026-12-06,,"стипендия 6000 USD, покрытие расходов на поездку и бюджет публичного события",не указано,любая,опубликовано,,,"<b>Mophradat: New Agents Programme 2027 для практиков из арабского мира (удалённо, Греция)</b>
 
 Дедлайн: 6 декабря
@@ -825,7 +825,7 @@ ocb39d5002,2026-11-23 15:02,run_202611231500,On the Move: open calls,B,https://o
 
 <a href=""https://on-the-move.org/news/mophradat-new-agents-programme-2027-practitioners-arab-world-remote-greece"">Подать заявку</a>
 
-#резиденция #международный",2026-11-23 19:55,2026-11-23 19:55,31,https://t.me/opencall_design/31,card,data/covers/ocb39d5002.jpg,a frosted glass globe with chrome network connections,,,,
+#резиденция #международный",2026-11-23 19:55,2026-11-23 19:55,31,https://t.me/opencall_design/31,card,data/covers/ocb39d5002.jpg,a frosted glass globe with chrome network connections,,,,,,,,,,,,,,,,,,,,,,,
 oc652a8ed7,2026-11-23 15:02,run_202611231500,On the Move: open calls,B,https://on-the-move.org/news/asymmetry-2027-curatorial-fellowship-sculpturecenter-usa,Asymmetry: 2027 Curatorial Fellowship at the SculptureCenter (USA),Asymmetry,грант,2026-12-06,,"Salary $55,000 first year, $60,000 second year, plus benefits",не указано,любая,опубликовано,,"расхождения: Приз не указан в агрегаторе, есть на странице: зарплата и соцпакет","<b>Стажировка куратора 2027 в SculptureCenter (США) от Asymmetry</b>
 
 Дедлайн: 6 декабря
@@ -840,7 +840,7 @@ oc652a8ed7,2026-11-23 15:02,run_202611231500,On the Move: open calls,B,https://o
 
 <a href=""https://on-the-move.org/news/asymmetry-2027-curatorial-fellowship-sculpturecenter-usa"">Подать заявку</a>
 
-#грант #международный",2026-11-23 19:55,2026-11-23 19:55,32,https://t.me/opencall_design/32,card,data/covers/oc652a8ed7.jpg,a frosted glass abstract sculpture on a chrome pedestal,,,,
+#грант #международный",2026-11-23 19:55,2026-11-23 19:55,32,https://t.me/opencall_design/32,card,data/covers/oc652a8ed7.jpg,a frosted glass abstract sculpture on a chrome pedestal,,,,,,,,,,,,,,,,,,,,,,,
 oc59f98c4c,2026-11-23 15:02,run_202611231500,On the Move: open calls,B,https://on-the-move.org/news/expertise-france-fusion-residency-ii-artists-ghana-togo-and-cote-divoire-ghana,"Expertise France: Fusion Residency II for Artists from Ghana, Togo and Côte d’Ivoire (Ghana)",Expertise France,резиденция,2026-12-06,,,не указано,любая,опубликовано,,,"<b>Fusion Residency II для художников из Ганы, Того и Кот-д’Ивуара</b>
 
 Дедлайн: 6 декабря
@@ -855,7 +855,7 @@ oc59f98c4c,2026-11-23 15:02,run_202611231500,On the Move: open calls,B,https://o
 
 <a href=""https://on-the-move.org/news/expertise-france-fusion-residency-ii-artists-ghana-togo-and-cote-divoire-ghana"">Подать заявку</a>
 
-#резиденция #международный",2026-11-25 14:11,2026-11-25 14:11,42,https://t.me/opencall_design/42,card,data/covers/oc59f98c4c.jpg,a frosted glass artist palette with chrome paintbrushes,,,,
+#резиденция #международный",2026-11-25 14:11,2026-11-25 14:11,42,https://t.me/opencall_design/42,card,data/covers/oc59f98c4c.jpg,a frosted glass artist palette with chrome paintbrushes,,,,,,,,,,,,,,,,,,,,,,,
 oc6b1afbbf,2026-11-23 15:02,run_202611231500,On the Move: open calls,B,https://on-the-move.org/news/alexander-von-humboldt-foundation-humboldt-residency-programme-2027-germany,Alexander von Humboldt Foundation: Humboldt Residency Programme 2027 (Germany),Alexander von Humboldt Foundation,резиденция,2026-12-14,,"ежемесячное пособие, покрытие проезда, проживание, бюджет на мероприятия",не указано,любая,опубликовано,,,"<b>Программа резиденции Гумбольдта 2027 в Германии</b>
 
 Дедлайн: 14 декабря
@@ -870,7 +870,7 @@ oc6b1afbbf,2026-11-23 15:02,run_202611231500,On the Move: open calls,B,https://o
 
 <a href=""https://on-the-move.org/news/alexander-von-humboldt-foundation-humboldt-residency-programme-2027-germany"">Подать заявку</a>
 
-#резиденция #международный",2026-11-24 13:28,2026-11-24 13:28,35,https://t.me/opencall_design/35,card,data/covers/oc6b1afbbf.jpg,a frosted glass globe with chrome waves and oceanic horizon lines,,,,
+#резиденция #международный",2026-11-24 13:28,2026-11-24 13:28,35,https://t.me/opencall_design/35,card,data/covers/oc6b1afbbf.jpg,a frosted glass globe with chrome waves and oceanic horizon lines,,,,,,,,,,,,,,,,,,,,,,,
 ocfeda69e1,2026-11-23 15:02,run_202611231500,TransArtists: deadlines,B,https://transartists.org/en/air/residence-dartiste-art-ecology,Résidence D'Artiste : Art & Ecology,Résidence D'Artiste,резиденция,2026-12-15,€25,,не указано,любая,опубликовано,,"расхождения: fee указан на странице, отсутствует в агрегаторе; платное участие: проверь, не конкурс ли ради взноса","<b>Резиденция Hôtel d’Artiste: искусство и экология в горах Юры</b>
 
 Дедлайн: 15 декабря
@@ -885,12 +885,12 @@ ocfeda69e1,2026-11-23 15:02,run_202611231500,TransArtists: deadlines,B,https://t
 
 <a href=""https://transartists.org/en/air/residence-dartiste-art-ecology"">Подать заявку</a>
 
-#резиденция #международный",2026-11-24 09:15,2026-11-24 09:15,34,https://t.me/opencall_design/34,card,data/covers/ocfeda69e1.jpg,a frosted glass artist studio with chrome easels and paintbrushes,,,,
-oc8777864c,2026-11-24 07:02,run_202611240700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/nFQW3HycS98ZRXpTJ3-5B,Green & Stone: Works On Paper 2027,The Gallery at Green and Stone,опенколл на выставку,2026-11-26,Yes,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,
-oc8106dd90,2026-11-24 07:02,run_202611240700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/dXahxXQDKN4nv0Gg8r-n2,BREEDBEELD project financing film 2026,BREEDBEELD,грант,2026-11-26,FREE,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,
-ocd7771a51,2026-11-24 07:02,run_202611240700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/HKOVTdi1-tiSKmw_rB6tO,AUTOPORTRAIT 2026 Portrait Prize - PLAY,Kuala Lumpur Photo Awards (KLPA),грант,2026-11-26,Yes,,не указано,фото,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,
-ocf537eaf,2026-11-24 07:02,run_202611240700,Карьера The Blueprint (ТГ),C,https://theblueprint.ru/l/0DboWd1,Ozon ищет стажера продуктового дизайнера,Ozon,стажировка,,,,да,"промдизайн, uxui, любая",отбраковано_авто,нет дедлайна,,,,,,,,,,,,,
-oc58a73db6,2026-11-24 07:02,run_202611240700,Карьера The Blueprint (ТГ),C,https://theblueprint.ru/l/RiqZ2VQ,Sela ищет дизайнера женской одежды,Sela,тендер,,,,да,"мода, графдизайн, любая",отбраковано_авто,нет дедлайна,,,,,,,,,,,,,
+#резиденция #международный",2026-11-24 09:15,2026-11-24 09:15,34,https://t.me/opencall_design/34,card,data/covers/ocfeda69e1.jpg,a frosted glass artist studio with chrome easels and paintbrushes,,,,,,,,,,,,,,,,,,,,,,,
+oc8777864c,2026-11-24 07:02,run_202611240700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/nFQW3HycS98ZRXpTJ3-5B,Green & Stone: Works On Paper 2027,The Gallery at Green and Stone,опенколл на выставку,2026-11-26,Yes,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oc8106dd90,2026-11-24 07:02,run_202611240700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/dXahxXQDKN4nv0Gg8r-n2,BREEDBEELD project financing film 2026,BREEDBEELD,грант,2026-11-26,FREE,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+ocd7771a51,2026-11-24 07:02,run_202611240700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/HKOVTdi1-tiSKmw_rB6tO,AUTOPORTRAIT 2026 Portrait Prize - PLAY,Kuala Lumpur Photo Awards (KLPA),грант,2026-11-26,Yes,,не указано,фото,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+ocf537eaf,2026-11-24 07:02,run_202611240700,Карьера The Blueprint (ТГ),C,https://theblueprint.ru/l/0DboWd1,Ozon ищет стажера продуктового дизайнера,Ozon,стажировка,,,,да,"промдизайн, uxui, любая",отбраковано_авто,нет дедлайна,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oc58a73db6,2026-11-24 07:02,run_202611240700,Карьера The Blueprint (ТГ),C,https://theblueprint.ru/l/RiqZ2VQ,Sela ищет дизайнера женской одежды,Sela,тендер,,,,да,"мода, графдизайн, любая",отбраковано_авто,нет дедлайна,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 oc22c8a7c,2026-11-24 07:02,run_202611240700,Где выставка (ТГ),C,https://polart.tilda.ws/,Полярная арт-резиденция PolArt (Норильск),Музей Норильска,резиденция,2027-01-15,,"Индивидуальный грант до 150000 рублей, стипендия 50000 рублей",да,любая,опубликовано,,"расхождения: rf_access в агрегаторе не указано, на странице доступно для российских участников; призы уточнены на странице","<b>Полярная арт-резиденция PolArt в Норильске</b>
 
 Дедлайн: 15 января 2027
@@ -905,8 +905,8 @@ oc22c8a7c,2026-11-24 07:02,run_202611240700,Где выставка (ТГ),C,htt
 
 <a href=""https://polart.tilda.ws/"">Подать заявку</a>
 
-#резиденция #международный",2026-11-24 09:15,2026-11-24 09:15,33,https://t.me/opencall_design/33,card,data/covers/oc22c8a7c.jpg,a frosted glass polar star sculpture on a chrome base,,,,
-oc9f032eaf,2026-11-24 15:02,run_202611241500,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/nlwx4O_kJnfjHPLd8PPI-,Project Funding for Public Art Munich 2027,Stadt Muenchen,грант,2026-11-26,FREE,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,
+#резиденция #международный",2026-11-24 09:15,2026-11-24 09:15,33,https://t.me/opencall_design/33,card,data/covers/oc22c8a7c.jpg,a frosted glass polar star sculpture on a chrome base,,,,,,,,,,,,,,,,,,,,,,,
+oc9f032eaf,2026-11-24 15:02,run_202611241500,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/nlwx4O_kJnfjHPLd8PPI-,Project Funding for Public Art Munich 2027,Stadt Muenchen,грант,2026-11-26,FREE,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ocbe1f674,2026-11-24 15:02,run_202611241500,Артнаграда (ТГ),C,https://t.me/clubkultura/2147,OPEN CALL для цифровых художников в ночной клуб «Культура»,Ночной клуб «Культура»,опенколл на выставку,2026-12-25,,"Оплачиваемое сотрудничество с клубом, ротация работ с указанием авторства, посты о финалистах",не указано,"иллюстрация, мода, любая",опубликовано,,,"<b>OPEN CALL для цифровых художников в ночной клуб «Культура»</b>
 
 Дедлайн: 25 декабря
@@ -921,7 +921,7 @@ ocbe1f674,2026-11-24 15:02,run_202611241500,Артнаграда (ТГ),C,https:
 
 <a href=""https://t.me/clubkultura/2147"">Подать заявку</a>
 
-#выставка #иллюстрация #мода #международный",2026-11-24 19:00,2026-11-24 19:00,36,https://t.me/opencall_design/36,card,data/covers/ocbe1f674.jpg,a frosted glass digital art frame with chrome edges,,,,
+#выставка #иллюстрация #мода #международный",2026-11-24 19:00,2026-11-24 19:00,36,https://t.me/opencall_design/36,card,data/covers/ocbe1f674.jpg,a frosted glass digital art frame with chrome edges,,,,,,,,,,,,,,,,,,,,,,,
 oc34feabe2,2026-11-24 15:02,run_202611241500,On the Move: open calls,B,https://on-the-move.org/news/berkeley-repertory-theatre-2027-summer-residency-lab-usa,Berkeley Repertory Theatre: 2027 Summer Residency Lab (USA),Berkeley Repertory Theatre,резиденция,2026-12-01,,,не указано,любая,опубликовано,,,"<b>Резиденция Berkeley Repertory Theatre: Летняя лаборатория 2027</b>
 
 Дедлайн: 1 декабря
@@ -936,7 +936,7 @@ oc34feabe2,2026-11-24 15:02,run_202611241500,On the Move: open calls,B,https://o
 
 <a href=""https://on-the-move.org/news/berkeley-repertory-theatre-2027-summer-residency-lab-usa"">Подать заявку</a>
 
-#резиденция #международный",2026-11-24 19:00,2026-11-24 19:00,37,https://t.me/opencall_design/37,card,data/covers/oc34feabe2.jpg,a frosted glass theatre stage model with chrome accents,,,,
+#резиденция #международный",2026-11-24 19:00,2026-11-24 19:00,37,https://t.me/opencall_design/37,card,data/covers/oc34feabe2.jpg,a frosted glass theatre stage model with chrome accents,,,,,,,,,,,,,,,,,,,,,,,
 ocbd9ee7e5,2026-11-24 15:02,run_202611241500,On the Move: open calls,B,https://on-the-move.org/news/studio17-residency-2027-norway,Studio17: Residency 2027 (Norway),Studio17,резиденция,2026-12-01,,"20,000 NOK per artist",не указано,любая,опубликовано,,,"<b>Резиденция Studio17 2027 в Норвегии</b>
 
 Дедлайн: 1 декабря
@@ -951,7 +951,7 @@ Studio17 приглашает дуэты художников на резиде�
 
 <a href=""https://on-the-move.org/news/studio17-residency-2027-norway"">Подать заявку</a>
 
-#резиденция #международный",2026-11-24 19:00,2026-11-24 19:00,38,https://t.me/opencall_design/38,card,data/covers/ocbd9ee7e5.jpg,a frosted glass artist apartment model with chrome accents,,,,
+#резиденция #международный",2026-11-24 19:00,2026-11-24 19:00,38,https://t.me/opencall_design/38,card,data/covers/ocbd9ee7e5.jpg,a frosted glass artist apartment model with chrome accents,,,,,,,,,,,,,,,,,,,,,,,
 ocb9f506d2,2026-11-24 15:02,run_202611241500,TransArtists: deadlines,B,https://transartists.org/en/air/land-enchantment-residency,Land of Enchantment: The residency,Land of Enchantment,резиденция,2026-12-15,From 20-35 euro's a night,,не указано,любая,опубликовано,,"расхождения: deadline в агрегаторе совпадает с одним из дедлайнов на странице; fee в агрегаторе пустое, на странице указана плата за ночь; платное участие: проверь, не конкурс ли ради взноса","<b>Резиденция Land of Enchantment</b>
 
 Дедлайн: 15 декабря
@@ -966,7 +966,7 @@ ocb9f506d2,2026-11-24 15:02,run_202611241500,TransArtists: deadlines,B,https://t
 
 <a href=""https://transartists.org/en/air/land-enchantment-residency"">Подать заявку</a>
 
-#резиденция #международный",2026-11-25 09:29,2026-11-25 09:29,41,https://t.me/opencall_design/41,card,data/covers/ocb9f506d2.jpg,a frosted glass eco home surrounded by chrome forest and ocean cliffs,,,,
+#резиденция #международный",2026-11-25 09:29,2026-11-25 09:29,41,https://t.me/opencall_design/41,card,data/covers/ocb9f506d2.jpg,a frosted glass eco home surrounded by chrome forest and ocean cliffs,,,,,,,,,,,,,,,,,,,,,,,
 ocfea79c76,2026-11-24 15:02,run_202611241500,TransArtists: deadlines,B,https://transartists.org/en/air/triangle-arts-association,Triangle Arts Association,Triangle Arts Association,резиденция,2026-12-15,€10,,не указано,любая,опубликовано,,"расхождения: fee указан как €10 на странице, в агрегаторе пусто; платное участие: проверь, не конкурс ли ради взноса","<b>Резиденция Triangle Arts Association в Нью-Йорке</b>
 
 Дедлайн: 15 декабря
@@ -981,10 +981,10 @@ ocfea79c76,2026-11-24 15:02,run_202611241500,TransArtists: deadlines,B,https://t
 
 <a href=""https://transartists.org/en/air/triangle-arts-association"">Подать заявку</a>
 
-#резиденция #международный",2026-11-25 09:29,2026-11-25 09:29,40,https://t.me/opencall_design/40,card,data/covers/ocfea79c76.jpg,a frosted glass artist studio with chrome fixtures and matte glass walls,,,,
-occb8ec54b,2026-11-25 07:02,run_202611250700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/KbHOf_qroP9TC2ug3LRC_,Monograph Solo Art Books with Written Analysis,Point Pleasant Publishing,опенколл на выставку,2026-11-27,Yes,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,
-ocfffc5d0e,2026-11-25 07:02,run_202611250700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/aCJxkXWz8FEvG5E6IA3He,Snowball Art Award,Ann Wolff Foundation,конкурс,2026-11-27,FREE,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,
-occf717ee1,2026-11-25 07:02,run_202611250700,Карьера The Blueprint (ТГ),C,https://theblueprint.ru/l/vMT7zFd,Творческое объединение и креативная платформа Blessed Mess ищет графического дизайнера,Blessed Mess,тендер,,,,да,графдизайн,отбраковано_авто,нет дедлайна,,,,,,,,,,,,,
+#резиденция #международный",2026-11-25 09:29,2026-11-25 09:29,40,https://t.me/opencall_design/40,card,data/covers/ocfea79c76.jpg,a frosted glass artist studio with chrome fixtures and matte glass walls,,,,,,,,,,,,,,,,,,,,,,,
+occb8ec54b,2026-11-25 07:02,run_202611250700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/KbHOf_qroP9TC2ug3LRC_,Monograph Solo Art Books with Written Analysis,Point Pleasant Publishing,опенколл на выставку,2026-11-27,Yes,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+ocfffc5d0e,2026-11-25 07:02,run_202611250700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/aCJxkXWz8FEvG5E6IA3He,Snowball Art Award,Ann Wolff Foundation,конкурс,2026-11-27,FREE,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+occf717ee1,2026-11-25 07:02,run_202611250700,Карьера The Blueprint (ТГ),C,https://theblueprint.ru/l/vMT7zFd,Творческое объединение и креативная платформа Blessed Mess ищет графического дизайнера,Blessed Mess,тендер,,,,да,графдизайн,отбраковано_авто,нет дедлайна,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 oc8a86c45d,2026-11-25 07:02,run_202611250700,Где выставка (ТГ),C,https://vk.ru/wall-10343855_16360,"Домострой 2.0 (Художественный музей имени Ф.А. Коваленко, Краснодар)",Художественный музей имени Ф.А. Коваленко,опенколл на выставку,2026-12-13,,,не указано,любая,опубликовано,,"страница организатора не открылась, факты только из агрегатора; расхождения: На странице организатора нет информации о дедлайне, взносе, призах и доступности для участников из России, в отличие от агрегатора, где дедлайн 2026-12-13 указан.; источник уровня C без сверки","<b>Домострой 2.0: опенколл на выставку в Художественном музее имени Ф.А. Коваленко</b>
 
 Дедлайн: 13 декабря
@@ -999,14 +999,14 @@ oc8a86c45d,2026-11-25 07:02,run_202611250700,Где выставка (ТГ),C,ht
 
 <a href=""https://vk.ru/wall-10343855_16360"">Подать заявку</a>
 
-#выставка #россия",2026-11-25 09:29,2026-11-25 09:29,39,https://t.me/opencall_design/39,card,data/covers/oc8a86c45d.jpg,a frosted glass house model with chrome digital circuit patterns,,,,
-oc2089052b,2026-11-25 07:02,run_202611250700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/yHxsJkieahyHq4LXfni3x,Artists in Residence 2027-2028,Casa de Velázquez,резиденция,2026-11-27,FREE,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,"дедлайн расходится: агрегатор 2026-11-28, организатор 2026-11-27; расхождения: deadline в агрегаторе 2026-11-28, на странице 2026-11-27",,,,,,,,,,,,
-oc41b1a92c,2026-11-25 07:02,run_202611250700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/C7Fh8vI3lJc2Vedaxkp3R,PhotoIreland FUTURES Talents 2027,PhotoIreland,опенколл на выставку,2026-11-27,FREE,Rewards not specified,не указано,фото,отбраковано_авто,до дедлайна меньше 3 дней,"дедлайн расходится: агрегатор 2026-11-29, организатор 2026-11-27; расхождения: Deadline в агрегаторе 2026-11-29, на странице 2026-11-27",,,,,,,,,,,,
-oceea7f95f,2026-11-25 07:02,run_202611250700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/mEtbNn5FFRGD-b0moxpAW,Darkness,Collect Art,опенколл на выставку,2026-11-27,Yes,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,"дедлайн расходится: агрегатор 2026-11-29, организатор 2026-11-27; расхождения: deadline в агрегаторе 2026-11-29, на странице 2026-11-27",,,,,,,,,,,,
-ocebe45bab,2026-11-25 15:01,run_202611251500,Артнаграда (ТГ),C,https://artagmag.ru/zayavka,"Журнал ""АРТ-АГЕНТ"" — приём заявок в первый номер 2027 года","Журнал ""АРТ-АГЕНТ""",опенколл на выставку,,,,не указано,"иллюстрация, графдизайн, любая",отбраковано_авто,нет дедлайна,,,,,,,,,,,,,
-oc8225693c,2026-11-25 15:01,run_202611251500,Артнаграда (ТГ),C,https://michaelsgallery.art/opencall,"OPEN CALL СВЕТ — живопись, графика, фотография, скульптура",,опенколл на выставку,2026-11-25,,,не указано,"графдизайн, фото, иллюстрация",отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,
-oc803c4fcc,2026-11-25 15:01,run_202611251500,Карьера The Blueprint (ТГ),C,https://theblueprint.ru/l/xRbBsuk,Love Republic ищет ведущего дизайнера аксессуаров,Love Republic,тендер,,,,да,графдизайн,отбраковано_авто,нет дедлайна,,,,,,,,,,,,,
-oc65672158,2026-11-25 15:01,run_202611251500,Карьера The Blueprint (ТГ),C,https://theblueprint.ru/l/Z8e0Fiy,Форум-фестиваль социального театра «Особый взгляд. Регионы» объявляет опен-колл на участие в театральной программе,Форум-фестиваль социального театра «Особый взгляд. Регионы»,опенколл на выставку,,,,да,любая,отбраковано_авто,нет дедлайна,,,,,,,,,,,,,
+#выставка #россия",2026-11-25 09:29,2026-11-25 09:29,39,https://t.me/opencall_design/39,card,data/covers/oc8a86c45d.jpg,a frosted glass house model with chrome digital circuit patterns,,,,,,,,,,,,,,,,,,,,,,,
+oc2089052b,2026-11-25 07:02,run_202611250700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/yHxsJkieahyHq4LXfni3x,Artists in Residence 2027-2028,Casa de Velázquez,резиденция,2026-11-27,FREE,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,"дедлайн расходится: агрегатор 2026-11-28, организатор 2026-11-27; расхождения: deadline в агрегаторе 2026-11-28, на странице 2026-11-27",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oc41b1a92c,2026-11-25 07:02,run_202611250700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/C7Fh8vI3lJc2Vedaxkp3R,PhotoIreland FUTURES Talents 2027,PhotoIreland,опенколл на выставку,2026-11-27,FREE,Rewards not specified,не указано,фото,отбраковано_авто,до дедлайна меньше 3 дней,"дедлайн расходится: агрегатор 2026-11-29, организатор 2026-11-27; расхождения: Deadline в агрегаторе 2026-11-29, на странице 2026-11-27",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oceea7f95f,2026-11-25 07:02,run_202611250700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/mEtbNn5FFRGD-b0moxpAW,Darkness,Collect Art,опенколл на выставку,2026-11-27,Yes,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,"дедлайн расходится: агрегатор 2026-11-29, организатор 2026-11-27; расхождения: deadline в агрегаторе 2026-11-29, на странице 2026-11-27",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+ocebe45bab,2026-11-25 15:01,run_202611251500,Артнаграда (ТГ),C,https://artagmag.ru/zayavka,"Журнал ""АРТ-АГЕНТ"" — приём заявок в первый номер 2027 года","Журнал ""АРТ-АГЕНТ""",опенколл на выставку,,,,не указано,"иллюстрация, графдизайн, любая",отбраковано_авто,нет дедлайна,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oc8225693c,2026-11-25 15:01,run_202611251500,Артнаграда (ТГ),C,https://michaelsgallery.art/opencall,"OPEN CALL СВЕТ — живопись, графика, фотография, скульптура",,опенколл на выставку,2026-11-25,,,не указано,"графдизайн, фото, иллюстрация",отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oc803c4fcc,2026-11-25 15:01,run_202611251500,Карьера The Blueprint (ТГ),C,https://theblueprint.ru/l/xRbBsuk,Love Republic ищет ведущего дизайнера аксессуаров,Love Republic,тендер,,,,да,графдизайн,отбраковано_авто,нет дедлайна,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oc65672158,2026-11-25 15:01,run_202611251500,Карьера The Blueprint (ТГ),C,https://theblueprint.ru/l/Z8e0Fiy,Форум-фестиваль социального театра «Особый взгляд. Регионы» объявляет опен-колл на участие в театральной программе,Форум-фестиваль социального театра «Особый взгляд. Регионы»,опенколл на выставку,,,,да,любая,отбраковано_авто,нет дедлайна,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 oc2066076f,2026-11-25 15:01,run_202611251500,On the Move: open calls,B,https://on-the-move.org/news/communaute-de-communes-des-deux-rives-residency-photography-france,Communauté de communes des Deux Rives: Residency in Photography (France),Communauté de communes des Deux Rives,резиденция,2026-11-30,,"максимальный бюджет 18 000 EUR, проживание предоставляется",не указано,фото,опубликовано,,,"<b>Резиденция по фотографии Communauté de communes des Deux Rives (Франция)</b>
 
 Дедлайн: 30 ноября
@@ -1021,7 +1021,7 @@ oc2066076f,2026-11-25 15:01,run_202611251500,On the Move: open calls,B,https://o
 
 <a href=""https://on-the-move.org/news/communaute-de-communes-des-deux-rives-residency-photography-france"">Подать заявку</a>
 
-#резиденция #фото #международный",2026-11-25 18:04,2026-11-25 18:04,43,https://t.me/opencall_design/43,card,data/covers/oc2066076f.jpg,a frosted glass camera lens on a chrome base,,,,
+#резиденция #фото #международный",2026-11-25 18:04,2026-11-25 18:04,43,https://t.me/opencall_design/43,card,data/covers/oc2066076f.jpg,a frosted glass camera lens on a chrome base,,,,,,,,,,,,,,,,,,,,,,,
 oc5c15be49,2026-11-25 15:01,run_202611251500,On the Move: open calls,B,https://on-the-move.org/news/cca-wri-research-fellowship-2027-vacancy-canada,CCA-WRI Research Fellowship 2027 on ‘Vacancy’ (Canada),CCA-WRI,резиденция,2026-11-30,,"Residency at CCA Montréal, travel support, monthly stipend 5,000 CAD",не указано,любая,опубликовано,,,"<b>Исследовательская стипендия CCA-WRI 2027 по теме «Вакантность» (Канада)</b>
 
 Дедлайн: 30 ноября
@@ -1036,7 +1036,7 @@ oc5c15be49,2026-11-25 15:01,run_202611251500,On the Move: open calls,B,https://o
 
 <a href=""https://on-the-move.org/news/cca-wri-research-fellowship-2027-vacancy-canada"">Подать заявку</a>
 
-#резиденция #международный",2026-11-25 18:04,2026-11-25 18:04,44,https://t.me/opencall_design/44,card,data/covers/oc5c15be49.jpg,a frosted glass architectural model with chrome structural elements,,,,
+#резиденция #международный",2026-11-25 18:04,2026-11-25 18:04,44,https://t.me/opencall_design/44,card,data/covers/oc5c15be49.jpg,a frosted glass architectural model with chrome structural elements,,,,,,,,,,,,,,,,,,,,,,,
 occ4aa2a2,2026-11-25 15:01,run_202611251500,On the Move: open calls,B,https://on-the-move.org/news/new-orleans-jazz-heritage-archive-fellowship-research-grant-2027-usa,New Orleans Jazz & Heritage Archive: Fellowship Research Grant 2027 (USA),New Orleans Jazz & Heritage Archive,грант,2026-12-15,,"5,000 USD",да,любая,опубликовано,,"расхождения: rf_access в агрегаторе не указан, на странице доступ для участников из России подтверждён","<b>Грант на исследовательскую стипендию New Orleans Jazz &amp; Heritage Archive 2027</b>
 
 Дедлайн: 15 декабря
@@ -1051,12 +1051,12 @@ occ4aa2a2,2026-11-25 15:01,run_202611251500,On the Move: open calls,B,https://on
 
 <a href=""https://on-the-move.org/news/new-orleans-jazz-heritage-archive-fellowship-research-grant-2027-usa"">Подать заявку</a>
 
-#грант #международный",2026-11-26 09:44,2026-11-26 09:44,46,https://t.me/opencall_design/46,card,data/covers/occ4aa2a2.jpg,a frosted glass archive box with chrome musical notes and heritage symbols,,,,
-ocabf1c955,2026-11-26 07:02,run_202611260700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/BxaVE4WuDI2hH_NKYY2Uh,"Exhibition in Madrid, Spain",Visual Art Group,опенколл на выставку,2026-11-27,FREE,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,
-ocf20d7727,2026-11-26 07:02,run_202611260700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/P0CcseDzjyfpOf3a-B6-X,"Exhibition in Paris, France",Visual Art Group,опенколл на выставку,2026-11-27,FREE,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,
-oc4c2474de,2026-11-26 07:02,run_202611260700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/9E7t3DM8AzvJu_tiOtaXI,"Exhibition in Vienna, Austria",Visual Art Group,опенколл на выставку,2026-11-27,FREE,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,
-ocb0fb593,2026-11-26 07:02,run_202611260700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/UFnrgm9pRpGLQO6hHRMR0,"Publication in Art Magazine, Times Square billboard showcase",Visual Art Group,опенколл на выставку,2026-11-27,Yes,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,
-oc999ca5e1,2026-11-26 07:02,run_202611260700,Артнаграда (ТГ),C,https://vk.ru/away.php?to=http%3A%2F%2Fartagmag.ru%2Fzayavka&utf=1,"Журнал ""АРТ-АГЕНТ"". Открыт приём заявок в первый номер 2027 года","Журнал ""АРТ-АГЕНТ""",опенколл на выставку,,,,да,"иллюстрация, графдизайн, любая",отбраковано_авто,нет дедлайна,,,,,,,,,,,,,
+#грант #международный",2026-11-26 09:44,2026-11-26 09:44,46,https://t.me/opencall_design/46,card,data/covers/occ4aa2a2.jpg,a frosted glass archive box with chrome musical notes and heritage symbols,,,,,,,,,,,,,,,,,,,,,,,
+ocabf1c955,2026-11-26 07:02,run_202611260700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/BxaVE4WuDI2hH_NKYY2Uh,"Exhibition in Madrid, Spain",Visual Art Group,опенколл на выставку,2026-11-27,FREE,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+ocf20d7727,2026-11-26 07:02,run_202611260700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/P0CcseDzjyfpOf3a-B6-X,"Exhibition in Paris, France",Visual Art Group,опенколл на выставку,2026-11-27,FREE,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oc4c2474de,2026-11-26 07:02,run_202611260700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/9E7t3DM8AzvJu_tiOtaXI,"Exhibition in Vienna, Austria",Visual Art Group,опенколл на выставку,2026-11-27,FREE,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+ocb0fb593,2026-11-26 07:02,run_202611260700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/UFnrgm9pRpGLQO6hHRMR0,"Publication in Art Magazine, Times Square billboard showcase",Visual Art Group,опенколл на выставку,2026-11-27,Yes,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oc999ca5e1,2026-11-26 07:02,run_202611260700,Артнаграда (ТГ),C,https://vk.ru/away.php?to=http%3A%2F%2Fartagmag.ru%2Fzayavka&utf=1,"Журнал ""АРТ-АГЕНТ"". Открыт приём заявок в первый номер 2027 года","Журнал ""АРТ-АГЕНТ""",опенколл на выставку,,,,да,"иллюстрация, графдизайн, любая",отбраковано_авто,нет дедлайна,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 oc771f2e74,2026-11-26 07:02,run_202611260700,Артнаграда (ТГ),C,https://vk.ru/wall-225809483_752,Коллективная выставка современного искусства «В порядке вещей»,ЦКИ СамГТУ «АрхСЛОН»,опенколл на выставку,2026-12-07,,,да,"иллюстрация, графдизайн, любая",опубликовано,,"страница организатора не открылась, факты только из агрегатора; расхождения: нет данных на странице организатора для сверки дедлайна, взноса, призов и доступа из РФ; источник уровня C без сверки","<b>Коллективная выставка современного искусства «В порядке вещей»</b>
 
 Дедлайн: 7 декабря
@@ -1071,7 +1071,7 @@ oc771f2e74,2026-11-26 07:02,run_202611260700,Артнаграда (ТГ),C,https
 
 <a href=""https://vk.ru/wall-225809483_752"">Подать заявку</a>
 
-#выставка #иллюстрация #графдизайн #россия",2026-11-26 09:44,2026-11-26 09:44,45,https://t.me/opencall_design/45,card,data/covers/oc771f2e74.jpg,a frosted glass abstract sculpture with chrome accents,,,,
+#выставка #иллюстрация #графдизайн #россия",2026-11-26 09:44,2026-11-26 09:44,45,https://t.me/opencall_design/45,card,data/covers/oc771f2e74.jpg,a frosted glass abstract sculpture with chrome accents,,,,,,,,,,,,,,,,,,,,,,,
 oc62a215c9,2026-11-26 07:02,run_202611260700,Где выставка (ТГ),C,https://event.advita.ru/svoevremennosthttps://event.advita.ru/svoevremennost,Фестиваль видео-арта «Своевременность» (Санкт-Петербург),благотворительный фонд AdVita,конкурс,2026-12-27,,,не указано,любая,опубликовано,,"страница организатора не открылась, факты только из агрегатора; источник уровня C без сверки","<b>Фестиваль видео-арта «Своевременность» (Санкт-Петербург)</b>
 
 Дедлайн: 27 декабря
@@ -1086,9 +1086,9 @@ oc62a215c9,2026-11-26 07:02,run_202611260700,Где выставка (ТГ),C,ht
 
 <a href=""https://event.advita.ru/svoevremennosthttps://event.advita.ru/svoevremennost"">Подать заявку</a>
 
-#конкурс #россия",2026-11-28 10:42,2026-11-28 10:42,54,https://t.me/opencall_design/54,card,data/covers/oc62a215c9.jpg,a frosted glass video camera with chrome accents and abstract light patterns,,,,
-oc64b51e77,2026-11-26 15:02,run_202611261500,On the Move: open calls,B,https://on-the-move.org/news/eit-culture-creativity-redpro-project-manager-job-remote,EIT Culture & Creativity: RED&Pro Project Manager Job (Remote),EIT Culture & Creativity,другое,2026-12-10,,,не указано,любая,отбраковано_авто,не про дизайн,,,,,,,,,,,,,
-oc8ac8cf39,2026-11-26 15:02,run_202611261500,Карьера The Blueprint (ТГ),C,https://theblueprint.ru/l/3go8mXA,Культурная институция «Мира» - открытый конкурс для графических дизайнеров,Культурная институция «Мира»,конкурс,,,,да,графдизайн,отбраковано_авто,нет дедлайна,,,,,,,,,,,,,
+#конкурс #россия",2026-11-28 10:42,2026-11-28 10:42,54,https://t.me/opencall_design/54,card,data/covers/oc62a215c9.jpg,a frosted glass video camera with chrome accents and abstract light patterns,,,,,,,,,,,,,,,,,,,,,,,
+oc64b51e77,2026-11-26 15:02,run_202611261500,On the Move: open calls,B,https://on-the-move.org/news/eit-culture-creativity-redpro-project-manager-job-remote,EIT Culture & Creativity: RED&Pro Project Manager Job (Remote),EIT Culture & Creativity,другое,2026-12-10,,,не указано,любая,отбраковано_авто,не про дизайн,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oc8ac8cf39,2026-11-26 15:02,run_202611261500,Карьера The Blueprint (ТГ),C,https://theblueprint.ru/l/3go8mXA,Культурная институция «Мира» - открытый конкурс для графических дизайнеров,Культурная институция «Мира»,конкурс,,,,да,графдизайн,отбраковано_авто,нет дедлайна,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 oc2f5b3ca4,2026-11-26 15:02,run_202611261500,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/mJi7-Su0sOG_6WMysZFVN,TRANSCENDENCE /4th edition,Boomer Gallery,опенколл на выставку,2026-12-04,"FREE, £189 fee for selected artists",,не указано,любая,опубликовано,,"дедлайн расходится: агрегатор 2026-12-03, организатор 2026-12-04; расхождения: Deadline on page is 2026-12-04, aggregator has 2026-12-03; fee on page mentions £189 fee for selected artists, aggregator says FREE","<b>TRANSCENDENCE /4th edition: опенколл на выставку в Boomer Gallery</b>
 
 Дедлайн: 4 декабря
@@ -1103,11 +1103,11 @@ oc2f5b3ca4,2026-11-26 15:02,run_202611261500,ArtConnect: opportunities,C,https:/
 
 <a href=""https://www.artconnect.com/opportunity/mJi7-Su0sOG_6WMysZFVN"">Подать заявку</a>
 
-#выставка #международный",2026-11-26 23:01,2026-11-26 23:01,47,https://t.me/opencall_design/47,card,data/covers/oc2f5b3ca4.jpg,a frosted glass exhibition trophy with chrome accents and layered textures,,,,
-oc3a87bdd8,2026-11-27 07:02,run_202611270700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/C1bv0k-Mt2PDulrcvCH-R,Open Call for Photographers — Visual Poetry Journal,Visual Art Group,опенколл на выставку,2026-11-28,Yes,,не указано,фото,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,
-oc82f5f034,2026-11-27 07:02,run_202611270700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/Fryc0lfu6_88NZACD5Oq9,The James Parker “Open Door” Grant,Artspace,грант,2026-11-28,FREE,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,
-occ660b253,2026-11-27 07:02,run_202611270700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/BrV4V80Ve3OEDPXsPxPJA,"PHOTOGRAPHER, VIDEOGRAPHER — Calling the Next Generation",BLINK BRLN,опенколл на выставку,2026-11-28,FREE,,не указано,"фото, мода",отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,
-oc52349d82,2026-11-27 07:02,run_202611270700,Рисунок и дизайн (ТГ),C,,«Форма будущего: от эскиза к производству» — конкурс для молодых дизайнеров,федеральный конкурс «Дизайн Молодых»,конкурс,2026-10-31,,"1-е место — 50 000 ₽, 2-е — 30 000 ₽, 3-е — 20 000 ₽, дипломы",да,мода,отбраковано_авто,нет ссылки на первоисточник,,,,,,,,,,,,,
+#выставка #международный",2026-11-26 23:01,2026-11-26 23:01,47,https://t.me/opencall_design/47,card,data/covers/oc2f5b3ca4.jpg,a frosted glass exhibition trophy with chrome accents and layered textures,,,,,,,,,,,,,,,,,,,,,,,
+oc3a87bdd8,2026-11-27 07:02,run_202611270700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/C1bv0k-Mt2PDulrcvCH-R,Open Call for Photographers — Visual Poetry Journal,Visual Art Group,опенколл на выставку,2026-11-28,Yes,,не указано,фото,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oc82f5f034,2026-11-27 07:02,run_202611270700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/Fryc0lfu6_88NZACD5Oq9,The James Parker “Open Door” Grant,Artspace,грант,2026-11-28,FREE,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+occ660b253,2026-11-27 07:02,run_202611270700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/BrV4V80Ve3OEDPXsPxPJA,"PHOTOGRAPHER, VIDEOGRAPHER — Calling the Next Generation",BLINK BRLN,опенколл на выставку,2026-11-28,FREE,,не указано,"фото, мода",отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oc52349d82,2026-11-27 07:02,run_202611270700,Рисунок и дизайн (ТГ),C,,«Форма будущего: от эскиза к производству» — конкурс для молодых дизайнеров,федеральный конкурс «Дизайн Молодых»,конкурс,2026-10-31,,"1-е место — 50 000 ₽, 2-е — 30 000 ₽, 3-е — 20 000 ₽, дипломы",да,мода,отбраковано_авто,нет ссылки на первоисточник,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 oc39706c26,2026-11-27 07:02,run_202611270700,Где выставка (ТГ),C,https://aspace.assembly.ru/open-call-exhibitions,Open call: Художникам Петербурга (Пространство А),Пространство А,опенколл на выставку,2026-11-30,,,не указано,любая,опубликовано,,"страница организатора не открылась, факты только из агрегатора; источник уровня C без сверки","<b>Опенколл для художников Петербурга в Пространстве А</b>
 
 Дедлайн: 30 ноября
@@ -1122,7 +1122,7 @@ oc39706c26,2026-11-27 07:02,run_202611270700,Где выставка (ТГ),C,ht
 
 <a href=""https://aspace.assembly.ru/open-call-exhibitions"">Подать заявку</a>
 
-#выставка #россия",2026-11-27 09:50,2026-11-27 09:50,48,https://t.me/opencall_design/48,card,data/covers/oc39706c26.jpg,a frosted glass exhibition pedestal with chrome accents,,,,
+#выставка #россия",2026-11-27 09:50,2026-11-27 09:50,48,https://t.me/opencall_design/48,card,data/covers/oc39706c26.jpg,a frosted glass exhibition pedestal with chrome accents,,,,,,,,,,,,,,,,,,,,,,,
 oc1d0be45d,2026-11-27 10:00,format_digest,редакция,,,digest,,,,,,,,опубликовано,,в дайджесте есть неопубликованные карточки: ссылки ведут на организатора,"<b>Дедлайны ближайших двух недель</b>
 
 Что закрывается до 11 декабря:
@@ -1145,8 +1145,8 @@ oc1d0be45d,2026-11-27 10:00,format_digest,редакция,,,digest,,,,,,,,оп�
 · <a href=""https://t.me/opencall_design/43"">Резиденция по фотографии Communauté de communes des Deux Rives (Франция)</a>, резиденция
 · <a href=""https://t.me/opencall_design/44"">Исследовательская стипендия CCA-WRI 2027 по теме «Вакантность» (Канада)</a>, резиденция
 
-Сохраните пост, чтобы не пропустить. #дедлайны",2026-11-27 14:06,2026-11-27 14:06,51,https://t.me/opencall_design/51,digest,,,,,,
-oc22831203,2026-11-27 15:03,run_202611271500,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/y-7wL3boIzcDuHYeRDc56,EVENT COORDINATOR — Calling the Next Generation,BLINK BRLN,опенколл на выставку,2026-11-27,FREE,,не указано,любая,отбраковано_авто,не про дизайн,,,,,,,,,,,,,
+Сохраните пост, чтобы не пропустить. #дедлайны",2026-11-27 14:06,2026-11-27 14:06,51,https://t.me/opencall_design/51,digest,,,,,,,,,,,,,,,,,,,,,,,,,
+oc22831203,2026-11-27 15:03,run_202611271500,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/y-7wL3boIzcDuHYeRDc56,EVENT COORDINATOR — Calling the Next Generation,BLINK BRLN,опенколл на выставку,2026-11-27,FREE,,не указано,любая,отбраковано_авто,не про дизайн,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 oc6428ccd5,2026-11-27 15:03,run_202611271500,On the Move: open calls,B,https://on-the-move.org/news/mbzuai-site-specific-artwork-commission-2027-uae,MBZUAI: Site-specific Artwork Commission 2027 (UAE),MBZUAI,тендер,2026-12-18,,"до 250,000 USD",не указано,любая,опубликовано,,,"<b>MBZUAI: тендер на создание арт-объекта для кампуса в ОАЭ 2027</b>
 
 Дедлайн: 18 декабря
@@ -1161,7 +1161,7 @@ Mohamed bin Zayed University of Artificial Intelligence приглашает х�
 
 <a href=""https://on-the-move.org/news/mbzuai-site-specific-artwork-commission-2027-uae"">Подать заявку</a>
 
-#тендер #международный",2026-11-27 19:05,2026-11-27 19:05,52,https://t.me/opencall_design/52,card,data/covers/oc6428ccd5.jpg,a frosted glass suspended sculpture with chrome accents,,,,
+#тендер #международный",2026-11-27 19:05,2026-11-27 19:05,52,https://t.me/opencall_design/52,card,data/covers/oc6428ccd5.jpg,a frosted glass suspended sculpture with chrome accents,,,,,,,,,,,,,,,,,,,,,,,
 oc78f39b5c,2026-11-27 15:03,run_202611271500,On the Move: open calls,B,https://on-the-move.org/news/european-commission-experts-new-european-bauhaus-prizes-2027,European Commission: Experts for the New European Bauhaus Prizes 2027,European Commission,другое,2026-12-21,450 EUR per day,,не указано,любая,опубликовано,,"расхождения: fee указан на странице, в агрегаторе пусто; платное участие: проверь, не конкурс ли ради взноса","<b>Европейская комиссия: эксперты для New European Bauhaus Prizes 2027</b>
 
 Дедлайн: 21 декабря
@@ -1176,18 +1176,18 @@ oc78f39b5c,2026-11-27 15:03,run_202611271500,On the Move: open calls,B,https://o
 
 <a href=""https://on-the-move.org/news/european-commission-experts-new-european-bauhaus-prizes-2027"">Подать заявку</a>
 
-#опенколл #международный",2026-11-27 19:05,2026-11-27 19:05,53,https://t.me/opencall_design/53,card,data/covers/oc78f39b5c.jpg,a frosted glass award statuette with chrome accents,,,,
-oc9bb34fb6,2026-11-28 07:03,run_202611280700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/_woF2y-Sn5kulmZ-QevZ-,Creative Residency Program Fellowship,Chulitna Lodge Wilderness Retreat,резиденция,2026-11-29,Yes,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,
-oc2d711e80,2026-11-28 07:03,run_202611280700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/xobkXMw_QcYtjk_oWILDC,Open Call: 2026 Artist Residency & Studio Programs,STUDIOS 94,опенколл на выставку,2026-11-29,Yes,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,
-oc8000a42e,2026-11-28 07:03,run_202611280700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/ZymLpPp2C1XVp4fQtWdu8,Kathmandu international artists in residency 2027,Space A,резиденция,2026-11-29,Yes,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,
-ocf3081d8,2026-11-28 07:03,run_202611280700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/aqjrDFNf_fYW6YQ5nzsKG,Casasanvito Residency Call – June 2027,Casasanvito,резиденция,2026-11-30,Yes,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,
-oc34131aca,2026-11-28 07:03,run_202611280700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/xFZB6BR2Cebc9fqexbt1p,Artists and Writers call: resistance,Kreatif Magazine,опенколл на выставку,2026-11-30,FREE,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,
-oca9a2ce19,2026-11-28 07:03,run_202611280700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/8CnxF_OwSdY0GmSxw6L63,Artist Residency,Q Bank Gallery,резиденция,2026-11-30,Yes,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,
-oc2a74bd14,2026-11-28 07:03,run_202611280700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/vvyPnAOtmbuajko0IMzT-,Michael Marks Poet in Residence,British School at Rome,резиденция,2026-11-30,FREE,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,
-oce4b98b19,2026-11-28 07:03,run_202611280700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/UPVI636fzv1XyDRhgKHTy,Ubah Rumah Residency,Ubah Rumah Residency,резиденция,2026-11-30,FREE,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,
-oc9040f235,2026-11-28 07:03,run_202611280700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/rc59zVKigA29FkW4fjYZ9,AUFTAKT Visual Arts Funding,Arts Foundation NRW,грант,2026-11-30,FREE,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,
-oc44c7350b,2026-11-28 07:03,run_202611280700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/DQQarFKemNE9tmTzfNafm,Call for Projects,Wise Women,опенколл на выставку,2026-11-30,FREE,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,
-oce1f1084,2026-11-28 15:03,run_202611281500,Где выставка (ТГ),C,,"Большая вещь (Галерея Шмуклер, Москва)",Галерея Шмуклер,опенколл на выставку,2026-11-30,,,не указано,любая,отбраковано_авто,нет ссылки на первоисточник,,,,,,,,,,,,,
+#опенколл #международный",2026-11-27 19:05,2026-11-27 19:05,53,https://t.me/opencall_design/53,card,data/covers/oc78f39b5c.jpg,a frosted glass award statuette with chrome accents,,,,,,,,,,,,,,,,,,,,,,,
+oc9bb34fb6,2026-11-28 07:03,run_202611280700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/_woF2y-Sn5kulmZ-QevZ-,Creative Residency Program Fellowship,Chulitna Lodge Wilderness Retreat,резиденция,2026-11-29,Yes,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oc2d711e80,2026-11-28 07:03,run_202611280700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/xobkXMw_QcYtjk_oWILDC,Open Call: 2026 Artist Residency & Studio Programs,STUDIOS 94,опенколл на выставку,2026-11-29,Yes,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oc8000a42e,2026-11-28 07:03,run_202611280700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/ZymLpPp2C1XVp4fQtWdu8,Kathmandu international artists in residency 2027,Space A,резиденция,2026-11-29,Yes,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+ocf3081d8,2026-11-28 07:03,run_202611280700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/aqjrDFNf_fYW6YQ5nzsKG,Casasanvito Residency Call – June 2027,Casasanvito,резиденция,2026-11-30,Yes,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oc34131aca,2026-11-28 07:03,run_202611280700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/xFZB6BR2Cebc9fqexbt1p,Artists and Writers call: resistance,Kreatif Magazine,опенколл на выставку,2026-11-30,FREE,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oca9a2ce19,2026-11-28 07:03,run_202611280700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/8CnxF_OwSdY0GmSxw6L63,Artist Residency,Q Bank Gallery,резиденция,2026-11-30,Yes,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oc2a74bd14,2026-11-28 07:03,run_202611280700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/vvyPnAOtmbuajko0IMzT-,Michael Marks Poet in Residence,British School at Rome,резиденция,2026-11-30,FREE,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oce4b98b19,2026-11-28 07:03,run_202611280700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/UPVI636fzv1XyDRhgKHTy,Ubah Rumah Residency,Ubah Rumah Residency,резиденция,2026-11-30,FREE,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oc9040f235,2026-11-28 07:03,run_202611280700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/rc59zVKigA29FkW4fjYZ9,AUFTAKT Visual Arts Funding,Arts Foundation NRW,грант,2026-11-30,FREE,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oc44c7350b,2026-11-28 07:03,run_202611280700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/DQQarFKemNE9tmTzfNafm,Call for Projects,Wise Women,опенколл на выставку,2026-11-30,FREE,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oce1f1084,2026-11-28 15:03,run_202611281500,Где выставка (ТГ),C,,"Большая вещь (Галерея Шмуклер, Москва)",Галерея Шмуклер,опенколл на выставку,2026-11-30,,,не указано,любая,отбраковано_авто,нет ссылки на первоисточник,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 oc2c8f384e,2026-11-28 15:03,run_202611281500,Где выставка (ТГ),C,https://kapustacor.ru/?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAac2NhNqOCnb1rxLnUCDbideDo6ms2tj72hLh2QWoaKwzXrPvQTIQEMTuiDpCA_aem_34tBMzpfULImU_VzDBqNXA#rec1996618972,"После темноты (KAPUSTACOR, Новосибирск)",KAPUSTACOR,опенколл на выставку,2027-01-15,,,не указано,любая,опубликовано,,,"<b>Опенколл «После темноты» в галерее KAPUSTACOR, Новосибирск</b>
 
 Дедлайн: 15 января 2027
@@ -1202,20 +1202,20 @@ oc2c8f384e,2026-11-28 15:03,run_202611281500,Где выставка (ТГ),C,ht
 
 <a href=""https://kapustacor.ru/?utm_source=ig&amp;utm_medium=social&amp;utm_content=link_in_bio&amp;fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAac2NhNqOCnb1rxLnUCDbideDo6ms2tj72hLh2QWoaKwzXrPvQTIQEMTuiDpCA_aem_34tBMzpfULImU_VzDBqNXA#rec1996618972"">Подать заявку</a>
 
-#выставка #россия",2026-11-28 19:06,2026-11-28 19:06,58,https://t.me/opencall_design/58,card,data/covers/oc2c8f384e.jpg,a frosted glass light bulb glowing softly on a chrome base,,,,
-oca8677077,2026-11-29 07:02,run_202611290700,competitions.archi: design,B,https://competitions.archi/competition/call-for-nominations-dia-al-azzawi-prize-for-public-art-2026/,Call for nominations: Dia al-Azzawi Prize for Public Art 2026,,конкурс,2026-11-30,,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,
-oc87cf07aa,2026-11-29 07:02,run_202611290700,competitions.archi: design,B,https://competitions.archi/competition/call-for-nominations-the-middle-eastern-architectural-personality-of-the-year-the-mohamed-makiya-prize-for-architecture-2026/,Call for nominations: The Middle Eastern Architectural Personality of the Year – The Mohamed Makiya Prize for Architecture 2026,,конкурс,2026-11-30,,,не указано,архитектура_интерьер,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,
-ocad5af4d0,2026-11-29 07:02,run_202611290700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/kwwnGa3n0FhycK8XFIn4N,November Salon Art Prize Online Art Competition,"Streamline Publishing, Inc.",грант,2026-11-30,Yes,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,
-oc22a547a3,2026-11-29 15:02,run_202611291500,Карьера The Blueprint (ТГ),C,https://theblueprint.ru/l/AOnTRy8,МТС ищет руководителя центра социальных и благотворительных программ,МТС,тендер,,,,да,любая,отбраковано_авто,не про дизайн,,,,,,,,,,,,,
-oc1868b073,2026-11-29 15:02,run_202611291500,Карьера The Blueprint (ТГ),C,https://theblueprint.ru/l/abjEv9l,Lamoda ищет дизайнера-конструктора спортивной обуви,Lamoda,тендер,,,,да,"мода, мода, мода",отбраковано_авто,нет дедлайна,,,,,,,,,,,,,
-oceebf66b4,2026-11-29 15:02,run_202611291500,Карьера The Blueprint (ТГ),C,https://theblueprint.ru/l/MSG4FwL,Третьяковская галерея ищет старшего научного сотрудника отдела рукописей,Третьяковская галерея,тендер,,,,да,любая,отбраковано_авто,не про дизайн,,,,,,,,,,,,,
-oc8fcaa973,2026-11-29 15:02,run_202611291500,Карьера The Blueprint (ТГ),C,https://theblueprint.ru/l/Hd7e9s4,Точка Банк ищет старшего бренд-менеджера,Точка Банк,тендер,,,,да,любая,отбраковано_авто,не про дизайн,,,,,,,,,,,,,
-oc88570504,2026-11-29 15:02,run_202611291500,Карьера The Blueprint (ТГ),C,https://theblueprint.ru/l/51yuifc,Радиостанция «Серебряный дождь» ищет ведущего линейного эфира (диджей),Радиостанция «Серебряный дождь»,тендер,,,,да,любая,отбраковано_авто,не про дизайн,,,,,,,,,,,,,
-ocf882b2d,2026-11-29 15:02,run_202611291500,Карьера The Blueprint (ТГ),C,https://theblueprint.ru/l/OleDvCH,Beat Film Festival ищет директора по партнерствам,Beat Film Festival,тендер,,,,да,любая,отбраковано_авто,не про дизайн,,,,,,,,,,,,,
-oc5fbef41a,2026-11-29 15:02,run_202611291500,Карьера The Blueprint (ТГ),C,https://theblueprint.ru/l/GYF6sbD,Lamoda ищет маркетингового редактора,Lamoda,тендер,,,,да,любая,отбраковано_авто,не про дизайн,,,,,,,,,,,,,
-oc5c734f32,2026-11-30 07:02,run_202611300700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/vSROOZLHtNx5mE42Lm53P,The Kiosk Project Art Space 2027 Open Call,Kiosk Project Art Space,опенколл на выставку,2026-11-30T23:00:00,FREE,,не указано,любая,отбраковано_авто,дедлайн не распознан,,,,,,,,,,,,,
-oc46e35344,2026-11-30 07:02,run_202611300700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/RhJ47M_nH58aGOj5jZ_08,In Focus: Photobook Feature,Der Greif,опенколл на выставку,2026-11-30T23:00:00,Yes,,не указано,любая,отбраковано_авто,дедлайн не распознан,,,,,,,,,,,,,
-oc4bd92ce3,2026-11-30 07:02,run_202611300700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/LDtoqX9JRDKhv6FgGRRP4,2027 Residency at Titanik Think Tank,SODAS 2123,резиденция,2026-11-30T23:00:00,FREE,,не указано,любая,отбраковано_авто,дедлайн не распознан,,,,,,,,,,,,,
+#выставка #россия",2026-11-28 19:06,2026-11-28 19:06,58,https://t.me/opencall_design/58,card,data/covers/oc2c8f384e.jpg,a frosted glass light bulb glowing softly on a chrome base,,,,,,,,,,,,,,,,,,,,,,,
+oca8677077,2026-11-29 07:02,run_202611290700,competitions.archi: design,B,https://competitions.archi/competition/call-for-nominations-dia-al-azzawi-prize-for-public-art-2026/,Call for nominations: Dia al-Azzawi Prize for Public Art 2026,,конкурс,2026-11-30,,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oc87cf07aa,2026-11-29 07:02,run_202611290700,competitions.archi: design,B,https://competitions.archi/competition/call-for-nominations-the-middle-eastern-architectural-personality-of-the-year-the-mohamed-makiya-prize-for-architecture-2026/,Call for nominations: The Middle Eastern Architectural Personality of the Year – The Mohamed Makiya Prize for Architecture 2026,,конкурс,2026-11-30,,,не указано,архитектура_интерьер,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+ocad5af4d0,2026-11-29 07:02,run_202611290700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/kwwnGa3n0FhycK8XFIn4N,November Salon Art Prize Online Art Competition,"Streamline Publishing, Inc.",грант,2026-11-30,Yes,,не указано,любая,отбраковано_авто,до дедлайна меньше 3 дней,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oc22a547a3,2026-11-29 15:02,run_202611291500,Карьера The Blueprint (ТГ),C,https://theblueprint.ru/l/AOnTRy8,МТС ищет руководителя центра социальных и благотворительных программ,МТС,тендер,,,,да,любая,отбраковано_авто,не про дизайн,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oc1868b073,2026-11-29 15:02,run_202611291500,Карьера The Blueprint (ТГ),C,https://theblueprint.ru/l/abjEv9l,Lamoda ищет дизайнера-конструктора спортивной обуви,Lamoda,тендер,,,,да,"мода, мода, мода",отбраковано_авто,нет дедлайна,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oceebf66b4,2026-11-29 15:02,run_202611291500,Карьера The Blueprint (ТГ),C,https://theblueprint.ru/l/MSG4FwL,Третьяковская галерея ищет старшего научного сотрудника отдела рукописей,Третьяковская галерея,тендер,,,,да,любая,отбраковано_авто,не про дизайн,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oc8fcaa973,2026-11-29 15:02,run_202611291500,Карьера The Blueprint (ТГ),C,https://theblueprint.ru/l/Hd7e9s4,Точка Банк ищет старшего бренд-менеджера,Точка Банк,тендер,,,,да,любая,отбраковано_авто,не про дизайн,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oc88570504,2026-11-29 15:02,run_202611291500,Карьера The Blueprint (ТГ),C,https://theblueprint.ru/l/51yuifc,Радиостанция «Серебряный дождь» ищет ведущего линейного эфира (диджей),Радиостанция «Серебряный дождь»,тендер,,,,да,любая,отбраковано_авто,не про дизайн,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+ocf882b2d,2026-11-29 15:02,run_202611291500,Карьера The Blueprint (ТГ),C,https://theblueprint.ru/l/OleDvCH,Beat Film Festival ищет директора по партнерствам,Beat Film Festival,тендер,,,,да,любая,отбраковано_авто,не про дизайн,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oc5fbef41a,2026-11-29 15:02,run_202611291500,Карьера The Blueprint (ТГ),C,https://theblueprint.ru/l/GYF6sbD,Lamoda ищет маркетингового редактора,Lamoda,тендер,,,,да,любая,отбраковано_авто,не про дизайн,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oc5c734f32,2026-11-30 07:02,run_202611300700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/vSROOZLHtNx5mE42Lm53P,The Kiosk Project Art Space 2027 Open Call,Kiosk Project Art Space,опенколл на выставку,2026-11-30T23:00:00,FREE,,не указано,любая,отбраковано_авто,дедлайн не распознан,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oc46e35344,2026-11-30 07:02,run_202611300700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/RhJ47M_nH58aGOj5jZ_08,In Focus: Photobook Feature,Der Greif,опенколл на выставку,2026-11-30T23:00:00,Yes,,не указано,любая,отбраковано_авто,дедлайн не распознан,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+oc4bd92ce3,2026-11-30 07:02,run_202611300700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/LDtoqX9JRDKhv6FgGRRP4,2027 Residency at Titanik Think Tank,SODAS 2123,резиденция,2026-11-30T23:00:00,FREE,,не указано,любая,отбраковано_авто,дедлайн не распознан,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 oc313c0dd6,2026-11-30 07:02,run_202611300700,ArtConnect: opportunities,C,https://www.artconnect.com/opportunity/S79y01ryMdlLBTsKIwpcK,"FALL * $1,800.00 Innovate Grants for Art + Photo",Innovate Grant,грант,2026-12-16,Yes,"$1,800.00",не указано,"графдизайн, фото, любая",на_модерации,,"платное участие: проверь, не конкурс ли ради взноса","<b>Гранты Innovate по $1,800 для художников и фотографов осенью 2026</b>
 
 Дедлайн: 16 декабря
@@ -1230,4 +1230,13 @@ Innovate Grant предлагает два гранта по $1,800 для ви�
 
 <a href=""https://www.artconnect.com/opportunity/S79y01ryMdlLBTsKIwpcK"">Подать заявку</a>
 
-#грант #графдизайн #фото #международный",,,,,card,data/covers/oc313c0dd6.jpg,a frosted glass award statuette with chrome accents,,,,
+#грант #графдизайн #фото #международный",,,,,card,data/covers/oc313c0dd6.jpg,a frosted glass award statuette with chrome accents,,,,,,,,,,,,,,,,,,,,,,,
+oc20337b60,2026-11-30 11:00,format_update,редакция,,,ОПЕНКОЛЛ 1.1,,,,,,,,на_модерации,,,"<b>ОПЕНКОЛЛ 1.1</b>
+
+Обновили правила отбора конкурсов. В первую очередь ищем возможности для дизайнеров из России, в том числе у локальных брендов, студий и культурных организаций.
+
+В карточке по-прежнему сразу видны дедлайн, взнос и приз. Добавили более подробную проверку подачи, оплаты и получения приза. Если условия для участников из России спорные, отмечаем это прямо в карточке.
+
+К карточкам добавляем тематические подборки и разборы победивших проектов. По пятницам собираем дедлайны на ближайшие две недели, когда есть подходящие возможности.
+
+Расскажите в опросе, чего вам сейчас больше всего не хватает при поиске конкурсов.",,,,,update,style/editorial/update-1.1-editorial.jpg,,,,788149145,421,,,,,,,,,,,,,,,1.1-2026-11-30,,,,sent
