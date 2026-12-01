@@ -112,6 +112,11 @@ def example_card():
     for b in sum(drafts.editor_markup(card)["inline_keyboard"], []):
         assert len(b["callback_data"].encode()) <= 64
     assert card["kind"] == "card" and card["cover_motif"] == ""
+    eligibility = "Агентства, студии, бренды и основатели; отдельные категории для студентов и Design for Good."
+    grouped = collect.build_card(row, ORGANIZER_PAGE,
+                                 dict(GEN, segment="найти заказ для команды", eligibility=eligibility))
+    assert "Кому: студиям и командам" in grouped["post_text"]
+    assert "Design for Good" not in grouped["post_text"] and grouped["eligibility"] == eligibility
     unknown = collect.build_card(row, ORGANIZER_PAGE, dict(GEN, access_quote="цитаты нет"))
     assert unknown["access_status"] == "требует уточнения" and unknown["rf_access"] == "не указано"
     assert collect.build_card(row, ORGANIZER_PAGE, dict(GEN, page_rf_access="нет"))["access_status"] == "требует уточнения"
