@@ -474,12 +474,19 @@ def main():
 
     # сначала пишем лог, потом шлём черновики: так статус не потеряется при сбое Телеграма
     replacements = {r["id"] for r in rejected + cards}
-    write_csv("log.csv", [r for r in log_rows if r["id"] not in replacements or r.get("reason") not in RETRYABLE]
-              + rejected + cards, LOG_FIELDS)
+    saved_rows = [r for r in log_rows if r["id"] not in replacements or r.get("reason") not in RETRYABLE]
+    saved_rows += rejected + cards
+    write_csv("log.csv", saved_rows, LOG_FIELDS)
     for c in to_mod:
         res = send_draft(c)
         if not res.get("ok"):
             print("не отправлен черновик", c["id"], res.get("description"))
+            continue
+        message = res.get("result") or {}
+        if message.get("message_id") and (message.get("chat") or {}).get("id"):
+            c.update(editor_message_id=str(message["message_id"]), editor_chat_id=str(message["chat"]["id"]),
+                     draft_delivery="sent")
+            write_csv("log.csv", saved_rows, LOG_FIELDS)
 
     append_csv("runs.csv", [{
         "run_id": run_id, "run_at": now_msk(), "sources_total": len(sources), "sources_failed": len(failed),
