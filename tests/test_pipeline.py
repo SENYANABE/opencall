@@ -117,6 +117,13 @@ def example_card():
                                  dict(GEN, segment="найти заказ для команды", eligibility=eligibility))
     assert "Кому: студиям и командам" in grouped["post_text"]
     assert "Design for Good" not in grouped["post_text"] and grouped["eligibility"] == eligibility
+    group_conditions = "Возраст от 18 лет, проживание в Москве"
+    preview_messages = []
+    def capture_draft(method, **payload):
+        preview_messages.append(payload["text"])
+        return {"ok": True}
+    drafts.send_draft(dict(grouped, conditions=group_conditions), chat_id="1", send=capture_draft)
+    assert "Кому: студиям и командам" in preview_messages[0] and group_conditions not in preview_messages[0]
     unknown = collect.build_card(row, ORGANIZER_PAGE, dict(GEN, access_quote="цитаты нет"))
     assert unknown["access_status"] == "требует уточнения" and unknown["rf_access"] == "не указано"
     assert collect.build_card(row, ORGANIZER_PAGE, dict(GEN, page_rf_access="нет"))["access_status"] == "требует уточнения"

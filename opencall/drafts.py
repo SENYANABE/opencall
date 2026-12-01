@@ -77,8 +77,6 @@ def send_draft(row, chat_id=None, send=tg, send_photo=tg_photo):
         service.append(f"Источник: {esc(row.get('source_name'))} (уровень {esc(row.get('source_level') or '?')})")
         if row.get("access_basis"):
             service.append("Доступ из России: " + esc(row["access_basis"][:350]))
-        if row.get("conditions"):
-            service.append("Условия: " + esc(row["conditions"][:700]))
     service.append(f"Флаги: {esc(row.get('flags') or 'нет')}")
     img = image_path(row)
     text = "\n".join(service) + "\n\n- - - - - - - - - -\n\n" + preview_text(row)
