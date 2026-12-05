@@ -46,10 +46,15 @@ def editor_markup(row):
     publish_label = "Условия сверены · опубликовать" if review else "Опубликовать сейчас"
     kb = [[{"text": queue_label, "callback_data": f"que:{rid}"},
            {"text": publish_label, "callback_data": f"pub:{rid}"}]]
-    if row.get("kind", "card") == "card":
+    if (row.get("kind") or "card") == "card":
         if image_path(row):
             kb.append([{"text": "В очередь без обложки", "callback_data": f"quetxt:{rid}"},
                        {"text": "Сейчас без обложки", "callback_data": f"pubtxt:{rid}"}])
+        else:
+            kb = [[{"text": "Сделать обложку", "callback_data": f"cover:{rid}"}],
+                  [{"text": queue_label + " текстом", "callback_data": f"quetxt:{rid}"},
+                   {"text": "Условия сверены · выпустить текстом" if review else "Опубликовать текстом",
+                    "callback_data": f"pubtxt:{rid}"}]]
         kb += [
             [{"text": "Не по теме", "callback_data": f"rej:{rid}:topic"},
              {"text": "Ошибка в данных", "callback_data": f"rej:{rid}:data"}],
@@ -84,7 +89,9 @@ def send_draft(row, chat_id=None, send=tg, send_photo=tg_photo):
     if img and visible_len(text) <= CAPTION_LIMIT:
         return send_photo(chat_id, img, caption=text, parse_mode="HTML", reply_markup=markup)
     if img:
-        send_photo(chat_id, img, caption=f"Обложка к черновику {row['id']}")
+        photo = send_photo(chat_id, img, caption=f"Обложка к черновику {row['id']}")
+        if not photo.get("ok"):
+            return photo
     return send("sendMessage", chat_id=chat_id, text=text, parse_mode="HTML", reply_markup=markup,
                 link_preview_options={"is_disabled": True})
 

@@ -9,7 +9,6 @@ from lib import (LOG_FIELDS, RF, RUN_FIELDS, SEGMENTS, SPECS, TYPES, append_csv,
                  fmt_date_ru, html_to_text, is_iso, norm_title, norm_url, now_msk, openai_json, read_csv,
                  read_sources, short_id, tg, today_msk, write_csv)
 from audience import snapshot
-from covers import generate_cover
 from drafts import send_draft
 from editorial import CONFIG, CONFIRMED, POLICY, REVIEW, UNAVAILABLE, evidence_in_page, rank_verified, ranking_score
 from stats import write_stats
@@ -403,19 +402,6 @@ def make_card(row, fetch=None, generate=None):
     return build_card(dict(row, url=url, discovery_url=row["url"]), page_text, result)
 
 
-# ---------- 4. обложки ----------
-def add_covers(cards, make=None):
-    """Генерирует обложки для карточек на модерации. Сбой обложки не блокирует карточку."""
-    make = make or generate_cover
-    for c in cards:
-        path, err = make(c, c.get("cover_motif", ""))
-        if path:
-            c["image"] = path
-        else:
-            c["flags"] = "; ".join(f for f in [c.get("flags"), err] if f)
-    return cards
-
-
 def report_editor(found, dups, rejected, sent, late, failed):
     """Короткий отчёт редактору после каждого сбора, чтобы тишина не выглядела как поломка."""
     chat = os.environ.get("TG_EDITOR_CHAT_ID")
@@ -468,9 +454,6 @@ def main():
         print(json.dumps({"failed": failed, "duplicates": duplicates, "cut": cut,
                           "drafts": to_mod, "rejected": rejected + late_rejects}, ensure_ascii=False, indent=2))
         return
-
-    if os.environ.get("COVERS", "1") != "0":
-        add_covers(to_mod)
 
     # сначала пишем лог, потом шлём черновики: так статус не потеряется при сбое Телеграма
     replacements = {r["id"] for r in rejected + cards}

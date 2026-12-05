@@ -218,16 +218,12 @@ def test_covers_and_formats():
     out = Image.open(io.BytesIO(covers.crop_4x5(buf.getvalue())))
     assert out.size == (1024, 1280)
     card = example_card()
-    # обложка: фейковый генератор кладёт файл
-    def fake(row, motif=""):
-        covers.COVERS.mkdir(parents=True, exist_ok=True)
-        p = covers.COVERS / f"{row['id']}.jpg"; p.write_bytes(covers.crop_4x5(buf.getvalue()))
-        return str(p.relative_to(lib.DATA.parent)), ""
-    collect.add_covers([card], make=fake)
+    covers.COVERS.mkdir(parents=True, exist_ok=True)
+    path = covers.COVERS / f"{card['id']}.jpg"
+    path.write_bytes(covers.crop_4x5(buf.getvalue()))
+    card["image"] = str(path.relative_to(lib.DATA.parent))
     assert drafts.image_path(card)
     assert any(b["callback_data"].startswith("pubtxt:") for b in sum(drafts.editor_markup(card)["inline_keyboard"], []))
-    bad = collect.add_covers([dict(card, image="")], make=lambda r, m="": ("", "обложка: нужна верификация"))[0]
-    assert "верификация" in bad["flags"]
     # публикация с фото и без
     calls = []
     sp = lambda chat, path, **kw: calls.append(("photo", kw.get("caption", ""))) or {"ok": True, "result": {"message_id": 1, "chat": {"username": "c"}}}
@@ -346,7 +342,44 @@ def test_queue():
     # убрать из очереди
     assert moderate.handle_callback(cq("unq:oc2", 6), rows, "1", send) and other["status"] == "на_модерации"
     assert "Очередь пуста" in moderate.queue_text(rows)
-    assert any(b["callback_data"].startswith("que:") for b in sum(drafts.editor_markup(other)["inline_keyboard"], []))
+    assert any(b["callback_data"].startswith("quetxt:") for b in sum(drafts.editor_markup(other)["inline_keyboard"], []))
+
+
+def test_editor_requests_cover_before_publishing():
+    card = dict(example_card(), id="cover-test", editor_message_id="3")
+    cover = covers.COVERS / f"{card['id']}.jpg"
+    buttons = sum(drafts.editor_markup(card)["inline_keyboard"], [])
+    assert {b["callback_data"].split(":")[0] for b in buttons} >= {"cover", "pubtxt", "quetxt"}
+    calls = []
+
+    def send(method, **params):
+        calls.append((method, params))
+        return {"ok": True, "result": {"message_id": 9, "chat": {"username": "channel"}}}
+
+    def generate(row, motif):
+        cover.parent.mkdir(parents=True, exist_ok=True)
+        cover.write_bytes(b"preview image")
+        return str(cover.relative_to(lib.DATA.parent)), ""
+
+    def message(action, mid=5):
+        return {"id": "q", "data": f"{action}:{card['id']}", "from": {"id": 1},
+                "message": {"chat": {"id": 1}, "message_id": mid}}
+
+    with patch.object(moderate, "generate_cover", side_effect=generate) as build:
+        with patch.object(moderate, "send_draft", side_effect=[
+                {"ok": False}, {"ok": True, "result": {"message_id": 6}}]) as draft:
+            assert moderate.handle_callback(message("cover"), [card], "1", send)
+            assert card["status"] == "на_модерации" and card["editor_message_id"] == "5"
+            assert moderate.handle_callback(message("cover"), [card], "1", send)
+            assert card["editor_message_id"] == "6"
+            assert not moderate.handle_callback(message("cover"), [card], "1", send)
+            assert build.call_count == 1 and draft.call_count == 2
+        assert all(params.get("chat_id") != "@opencall_design" for _, params in calls)
+        assert moderate.handle_callback(message("pub", 6), [card], "1", send,
+                                        send_photo=lambda chat, path, **params: send("photo", chat_id=chat))
+        assert card["status"] == "опубликовано"
+        assert ("photo", {"chat_id": "@opencall_design"}) in calls
+        assert not moderate.handle_callback(message("cover", 6), [card], "1", send)
 
 
 def card_title_ok(d):
@@ -360,6 +393,7 @@ if __name__ == "__main__":
     test_audience()
     test_format_delivery()
     test_covers_and_formats()
+    test_editor_requests_cover_before_publishing()
     test_html()
     test_moderation()
     print("ВСЕ ТЕСТЫ ПРОШЛИ")
