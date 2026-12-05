@@ -9,7 +9,8 @@ import sys
 import time
 
 from lib import DATA, LOG_FIELDS, SUGGESTION_FIELDS, append_csv, days_until, is_iso, now_msk, read_csv, tg, tg_photo, write_csv
-from drafts import editor_markup, publish, send_draft
+from covers import COVERS, generate_cover
+from drafts import editor_markup, image_path, publish, send_draft
 from editorial import CONFIG
 from stats import write_stats
 
@@ -60,6 +61,49 @@ def post_link(result):
     return f"https://t.me/c/{str(chat.get('id', '')).replace('-100', '', 1)}/{result['message_id']}"
 
 
+def is_expired(row):
+    dates = (row.get("deadline"), row.get("content_expires_on"))
+    return row.get("cancelled_at") or any(is_iso(date) and days_until(date) < 0 for date in dates)
+
+
+def request_cover(cq, row, chat_id, message_id, send, send_photo, checkpoint):
+    if (row.get("kind") or "card") != "card" or row["status"] != "на_модерации" or is_expired(row):
+        send("answerCallbackQuery", callback_query_id=cq["id"], text="Обложка доступна для актуального черновика")
+        return False
+    if os.environ.get("OPENCALL_DRY_RUN") == "1":
+        send("answerCallbackQuery", callback_query_id=cq["id"], text="Пробный режим: генерация отключена")
+        return False
+    if image_path(row) and row.get("editor_message_id") and row["editor_message_id"] != str(message_id):
+        send("answerCallbackQuery", callback_query_id=cq["id"], text="Обложка уже в редакторском чате")
+        return False
+
+    send("answerCallbackQuery", callback_query_id=cq["id"], text="Готовлю предпросмотр обложки")
+    changed = False
+    if not image_path(row):
+        saved = COVERS / f"{row['id']}.jpg"
+        if saved.is_file():
+            path, error = str(saved.relative_to(DATA.parent)), ""
+        else:
+            path, error = generate_cover(row, row.get("cover_motif", ""))
+        if not path:
+            send("sendMessage", chat_id=chat_id, text=f"Обложка не готова. Можно повторить или выпустить текстом. {error}")
+            return False
+        row.update(image=path, editor_chat_id=str(chat_id), editor_message_id=str(message_id))
+        changed = True
+        if checkpoint:
+            checkpoint()
+
+    preview = send_draft(row, chat_id=chat_id, send=send, send_photo=send_photo or tg_photo)
+    if not preview.get("ok"):
+        send("sendMessage", chat_id=chat_id, text="Обложка сохранена. Нажми «Сделать обложку» ещё раз, чтобы получить предпросмотр.")
+        return changed
+    row.update(editor_chat_id=str(chat_id), editor_message_id=str(preview["result"]["message_id"]))
+    if checkpoint:
+        checkpoint()
+    send("editMessageReplyMarkup", chat_id=chat_id, message_id=message_id, reply_markup={"inline_keyboard": []})
+    return True
+
+
 def handle_callback(cq, rows, editor_id, send=tg, send_photo=None, checkpoint=None):
     """Меняет rows на месте. Возвращает True, если лог изменился."""
     parts = str(cq.get("data", "")).split(":")
@@ -68,7 +112,7 @@ def handle_callback(cq, rows, editor_id, send=tg, send_photo=None, checkpoint=No
     if str((cq.get("from") or {}).get("id")) != str(editor_id):
         send("answerCallbackQuery", callback_query_id=cq["id"], text="Модерация доступна только редактору")
         return False
-    if len(parts) < 2 or parts[0] not in ("pub", "pubtxt", "rej", "que", "quetxt", "unq"):
+    if len(parts) < 2 or parts[0] not in ("pub", "pubtxt", "rej", "que", "quetxt", "unq", "cover"):
         send("answerCallbackQuery", callback_query_id=cq["id"])
         return False
 
@@ -76,6 +120,11 @@ def handle_callback(cq, rows, editor_id, send=tg, send_photo=None, checkpoint=No
     if not row:
         send("answerCallbackQuery", callback_query_id=cq["id"], text="Карточка не найдена в логе")
         return False
+    if parts[0] == "cover":
+        if str(chat_id) != str(editor_id) or not message_id:
+            send("answerCallbackQuery", callback_query_id=cq["id"], text="Открой черновик в личном чате с ботом")
+            return False
+        return request_cover(cq, row, chat_id, message_id, send, send_photo, checkpoint)
     if parts[0] == "unq":
         if row["status"] != "в_очереди":
             send("answerCallbackQuery", callback_query_id=cq["id"], text="Уже не в очереди: " + row["status"])
@@ -102,7 +151,8 @@ def handle_callback(cq, rows, editor_id, send=tg, send_photo=None, checkpoint=No
         ack = "В очереди: выйдет " + slot
         markup = {"inline_keyboard": [[{"text": "В очереди: " + slot, "callback_data": "noop"}],
                                       [{"text": "Убрать из очереди", "callback_data": "unq:" + row["id"]},
-                                       {"text": "Опубликовать сейчас", "callback_data": "pub:" + row["id"]}]]}
+                                       {"text": "Опубликовать сейчас", "callback_data":
+                                        ("pubtxt:" if row["queue_mode"] == "text" else "pub:") + row["id"]}]]}
     elif parts[0] == "rej":
         reason = REASONS.get(parts[2] if len(parts) > 2 else "", "отклонено редактором")
         row.update(status="отклонено", reason=reason)
@@ -123,9 +173,7 @@ def do_publish(row, with_image, send=tg, send_photo=None, checkpoint=None):
     if not CONFIG["formats"].get(kind, {}).get("enabled", True):
         row.update(status="на_модерации", scheduled_at="", reason="рубрика отключена")
         return "Рубрика отключена", editor_markup(row)
-    deadline = row.get("deadline")
-    expires = row.get("content_expires_on")
-    if row.get("cancelled_at") or (is_iso(deadline) and days_until(deadline) < 0) or (is_iso(expires) and days_until(expires) < 0):
+    if is_expired(row):
         row.update(status="отклонено", reason="срок вышел или возможность отменена")
         return "Материал устарел", {"inline_keyboard": []}
     if os.environ.get("OPENCALL_DRY_RUN") == "1":
@@ -158,8 +206,9 @@ def do_publish(row, with_image, send=tg, send_photo=None, checkpoint=None):
     row.update(status="ошибка_публикации", reason="Телеграм: " + description)
     if checkpoint:
         checkpoint()
+    retry = ("pub:" if with_image else "pubtxt:") + row["id"]
     return ("Ошибка публикации: " + description,
-            {"inline_keyboard": [[{"text": "Повторить публикацию", "callback_data": "pub:" + row["id"]}]]})
+            {"inline_keyboard": [[{"text": "Повторить публикацию", "callback_data": retry}]]})
 
 
 def publish_due(rows, send=tg, send_photo=None, now=None, checkpoint=None):
